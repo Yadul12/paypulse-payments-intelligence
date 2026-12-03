@@ -1,0 +1,40 @@
+{
+  "is_synthetic": true,
+  "notice": "100% synthetic dataset generated for PayPulse Digital Payments & Transaction Intelligence. Anomaly cohorts represent unusual statistical patterns, NOT confirmed fraud.",
+  "random_seed": 42,
+  "date_window": {
+    "start": "2025-12-01",
+    "end": "2026-11-30"
+  },
+  "clean_target_counts": {
+    "payment_methods": 7,
+    "customers": 10000,
+    "merchants": 1000,
+    "transactions": 150000,
+    "payment_attempts": 189102,
+    "refunds": 5423,
+    "transaction_status_history": 435238
+  },
+  "raw_counts": {
+    "payment_methods": 7,
+    "customers": 10000,
+    "merchants": 1000,
+    "transactions": 151785,
+    "payment_attempts": 189102,
+    "refunds": 5483,
+    "transaction_status_history": 435238
+  },
+  "injected_quality_issues": {
+    "dirty_status_casing_whitespace": 1450,
+    "dirty_channel_casing_whitespace": 980,
+    "missing_channel": 520,
+    "missing_device_type": 610,
+    "missing_failure_reason_on_failed": 420,
+    "exact_duplicate_transactions": 1200,
+    "reference_id_duplicate_transactions": 320,
+    "invalid_amount_rows": 180,
+    "out_of_range_future_timestamp_rows": 85,
+    "refund_inverted_timestamps": 95,
+    "refund_exact_duplicates": 60
+  }
+}

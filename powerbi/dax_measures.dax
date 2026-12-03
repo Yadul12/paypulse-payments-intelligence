@@ -1,0 +1,213 @@
+// =============================================================================
+// PayPulse: Digital Payments & Transaction Intelligence
+// Power BI DAX Measure Library (Table: _Measures)
+// Mathematical parity verified against PostgreSQL vw_executive_kpis
+// =============================================================================
+
+// -----------------------------------------------------------------------------
+// 1. Core Volume & Value KPIs
+// -----------------------------------------------------------------------------
+
+Total Transaction Value =
+SUM ( Fact_Transactions[amount] )
+
+Total Transaction Count =
+COUNTROWS ( Fact_Transactions )
+
+Successful Transaction Count =
+CALCULATE (
+    COUNTROWS ( Fact_Transactions ),
+    Fact_Transactions[status] = "SUCCESS"
+)
+
+Failed Transaction Count =
+CALCULATE (
+    COUNTROWS ( Fact_Transactions ),
+    Fact_Transactions[status] = "FAILED"
+)
+
+Reversed Transaction Count =
+CALCULATE (
+    COUNTROWS ( Fact_Transactions ),
+    Fact_Transactions[status] = "REVERSED"
+)
+
+Pending Transaction Count =
+CALCULATE (
+    COUNTROWS ( Fact_Transactions ),
+    Fact_Transactions[status] = "PENDING"
+)
+
+Successful Transaction Value =
+CALCULATE (
+    SUM ( Fact_Transactions[amount] ),
+    Fact_Transactions[status] = "SUCCESS"
+)
+
+Failed Transaction Value =
+CALCULATE (
+    SUM ( Fact_Transactions[amount] ),
+    Fact_Transactions[status] = "FAILED"
+)
+
+Reversed Transaction Value =
+CALCULATE (
+    SUM ( Fact_Transactions[amount] ),
+    Fact_Transactions[status] = "REVERSED"
+)
+
+Average Transaction Value =
+DIVIDE (
+    [Total Transaction Value],
+    [Total Transaction Count],
+    0
+)
+
+// -----------------------------------------------------------------------------
+// 2. Payment Reliability & Status Rates
+// -----------------------------------------------------------------------------
+
+Success Rate =
+DIVIDE (
+    [Successful Transaction Count],
+    [Total Transaction Count],
+    0
+)
+
+Failure Rate =
+DIVIDE (
+    [Failed Transaction Count],
+    [Total Transaction Count],
+    0
+)
+
+Reversal Rate =
+DIVIDE (
+    [Reversed Transaction Count],
+    [Total Transaction Count],
+    0
+)
+
+// -----------------------------------------------------------------------------
+// 3. Refund Economics & Financial Leakage
+// -----------------------------------------------------------------------------
+
+Processed Refund Count =
+CALCULATE (
+    COUNTROWS ( Fact_Refunds ),
+    Fact_Refunds[refund_status] = "PROCESSED"
+)
+
+Total Refund Value =
+CALCULATE (
+    SUM ( Fact_Refunds[refund_amount] ),
+    Fact_Refunds[refund_status] = "PROCESSED"
+)
+
+// Refund Rate defined identically to PostgreSQL vw_executive_kpis:
+// Processed Refund Count divided by Successful Transaction Count
+Refund Rate =
+DIVIDE (
+    [Processed Refund Count],
+    [Successful Transaction Count],
+    0
+)
+
+Refund Value Rate =
+DIVIDE (
+    [Total Refund Value],
+    [Successful Transaction Value],
+    0
+)
+
+Combined Failed & Reversed Value =
+[Failed Transaction Value] + [Reversed Transaction Value]
+
+Total Gross Payment Leakage =
+[Failed Transaction Value] + [Reversed Transaction Value] + [Total Refund Value]
+
+Total Processing Fees =
+SUM ( Fact_Transactions[processing_fee_usd] )
+
+// -----------------------------------------------------------------------------
+// 4. Entity Activity & Merchant Concentration
+// -----------------------------------------------------------------------------
+
+Unique Customers =
+DISTINCTCOUNT ( Fact_Transactions[customer_id] )
+
+Active Merchants =
+DISTINCTCOUNT ( Fact_Transactions[merchant_id] )
+
+Merchant Contribution Percentage =
+DIVIDE (
+    [Total Transaction Value],
+    CALCULATE (
+        [Total Transaction Value],
+        ALLSELECTED ( Dim_Merchant )
+    ),
+    0
+)
+
+Merchant Settled Contribution % =
+DIVIDE (
+    [Successful Transaction Value],
+    CALCULATE (
+        [Successful Transaction Value],
+        ALLSELECTED ( Dim_Merchant )
+    ),
+    0
+)
+
+// -----------------------------------------------------------------------------
+// 5. Time Intelligence & Growth Measures
+// -----------------------------------------------------------------------------
+
+Prior Month Transaction Value =
+CALCULATE (
+    [Total Transaction Value],
+    DATEADD ( Dim_Date[full_date], -1, MONTH )
+)
+
+Month-over-Month Transaction Growth =
+VAR CurrentVal = [Total Transaction Value]
+VAR PriorVal   = [Prior Month Transaction Value]
+RETURN
+    IF (
+        NOT ISBLANK ( PriorVal ) && PriorVal > 0,
+        DIVIDE ( CurrentVal - PriorVal, PriorVal ),
+        BLANK ()
+    )
+
+Prior Month Transaction Count =
+CALCULATE (
+    [Total Transaction Count],
+    DATEADD ( Dim_Date[full_date], -1, MONTH )
+)
+
+MoM Transaction Volume Growth =
+VAR CurrentCnt = [Total Transaction Count]
+VAR PriorCnt   = [Prior Month Transaction Count]
+RETURN
+    IF (
+        NOT ISBLANK ( PriorCnt ) && PriorCnt > 0,
+        DIVIDE ( CurrentCnt - PriorCnt, PriorCnt ),
+        BLANK ()
+    )
+
+Rolling 7-Day Failure Rate =
+VAR MaxDate = MAX ( Dim_Date[full_date] )
+RETURN
+    CALCULATE (
+        [Failure Rate],
+        DATESINPERIOD ( Dim_Date[full_date], MaxDate, -7, DAY )
+    )
+
+Cumulative TPV =
+CALCULATE (
+    [Total Transaction Value],
+    FILTER (
+        ALLSELECTED ( Dim_Date[full_date] ),
+        Dim_Date[full_date] <= MAX ( Dim_Date[full_date] )
+    )
+)

@@ -1,0 +1,22 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    container_name: paypulse_postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: ${PGDATABASE:-paypulse}
+      POSTGRES_USER: ${PGUSER:-paypulse_user}
+      POSTGRES_PASSWORD: ${PGPASSWORD:-paypulse_pass}
+    ports:
+      - "${PGPORT:-5432}:5432"
+    volumes:
+      - paypulse_pgdata:/var/lib/postgresql/data
+      - ./sql/01_schema.sql:/docker-entrypoint-initdb.d/01_schema.sql:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${PGUSER:-paypulse_user} -d ${PGDATABASE:-paypulse}"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+volumes:
+  paypulse_pgdata:

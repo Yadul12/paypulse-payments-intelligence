@@ -1,0 +1,2359 @@
+{
+  "03_analytical_queries.sql": [
+    {
+      "id": "Q01",
+      "title": "Executive Platform KPI Summary (Volume, Value, Rates)",
+      "row_count": 1,
+      "columns": [
+        "total_transactions",
+        "successful_transactions",
+        "failed_transactions",
+        "reversed_transactions",
+        "pending_transactions",
+        "success_rate_pct",
+        "failure_rate_pct",
+        "reversal_rate_pct",
+        "total_transaction_value",
+        "settled_transaction_value",
+        "failed_transaction_value",
+        "reversed_transaction_value",
+        "avg_transaction_value",
+        "median_transaction_value",
+        "total_processing_fees",
+        "processed_refunds",
+        "total_refund_value",
+        "refund_rate_pct",
+        "unique_customers",
+        "active_merchants"
+      ],
+      "elapsed_ms": 278.3,
+      "sample_rows": [
+        {
+          "total_transactions": "150000",
+          "successful_transactions": "127398",
+          "failed_transactions": "19036",
+          "reversed_transactions": "2876",
+          "pending_transactions": "690",
+          "success_rate_pct": "84.93",
+          "failure_rate_pct": "12.69",
+          "reversal_rate_pct": "1.92",
+          "total_transaction_value": "26288475.71",
+          "settled_transaction_value": "22189208.06",
+          "failed_transaction_value": "3501433.74",
+          "reversed_transaction_value": "477559.16",
+          "avg_transaction_value": "175.26",
+          "median_transaction_value": "90.96",
+          "total_processing_fees": "331966.22",
+          "processed_refunds": "4964",
+          "total_refund_value": "943076.26",
+          "refund_rate_pct": "3.90",
+          "unique_customers": "9737",
+          "active_merchants": "1000"
+        }
+      ]
+    },
+    {
+      "id": "Q02",
+      "title": "Transaction Status Breakdown with Share of Volume and Value",
+      "row_count": 4,
+      "columns": [
+        "status",
+        "txn_count",
+        "volume_share_pct",
+        "total_value_usd",
+        "value_share_pct",
+        "avg_ticket_usd",
+        "avg_attempts",
+        "financial_classification"
+      ],
+      "elapsed_ms": 41.8,
+      "sample_rows": [
+        {
+          "status": "SUCCESS",
+          "txn_count": "127398",
+          "volume_share_pct": "84.93",
+          "total_value_usd": "22189208.06",
+          "value_share_pct": "84.41",
+          "avg_ticket_usd": "174.17",
+          "avg_attempts": "1.16",
+          "financial_classification": "Settled Revenue"
+        },
+        {
+          "status": "FAILED",
+          "txn_count": "19036",
+          "volume_share_pct": "12.69",
+          "total_value_usd": "3501433.74",
+          "value_share_pct": "13.32",
+          "avg_ticket_usd": "183.94",
+          "avg_attempts": "1.98",
+          "financial_classification": "Lost / Declined Volume"
+        },
+        {
+          "status": "REVERSED",
+          "txn_count": "2876",
+          "volume_share_pct": "1.92",
+          "total_value_usd": "477559.16",
+          "value_share_pct": "1.82",
+          "avg_ticket_usd": "166.05",
+          "avg_attempts": "1.26",
+          "financial_classification": "Operational Leakage"
+        }
+      ]
+    },
+    {
+      "id": "Q03",
+      "title": "Comprehensive Financial Impact of Failed, Reversed, and Refunded Transactions",
+      "row_count": 1,
+      "columns": [
+        "failed_volume_usd",
+        "est_lost_mdr_from_failures_usd",
+        "reversed_volume_usd",
+        "est_lost_mdr_from_reversals_usd",
+        "combined_at_risk_volume_usd",
+        "processed_refund_volume_usd",
+        "total_gross_leakage_usd"
+      ],
+      "elapsed_ms": 57.6,
+      "sample_rows": [
+        {
+          "failed_volume_usd": "3501433.74",
+          "est_lost_mdr_from_failures_usd": "77085.32",
+          "reversed_volume_usd": "477559.16",
+          "est_lost_mdr_from_reversals_usd": "10404.42",
+          "combined_at_risk_volume_usd": "3978992.90",
+          "processed_refund_volume_usd": "943076.26",
+          "total_gross_leakage_usd": "4922069.16"
+        }
+      ]
+    },
+    {
+      "id": "Q04",
+      "title": "Payment Method Performance Scorecard (Success, Failure, Reversal, ATV)",
+      "row_count": 7,
+      "columns": [
+        "method_name",
+        "rail_category",
+        "total_txns",
+        "volume_share_pct",
+        "total_value_usd",
+        "avg_ticket_usd",
+        "success_rate_pct",
+        "failure_rate_pct",
+        "reversal_rate_pct",
+        "failed_value_usd",
+        "fee_revenue_usd"
+      ],
+      "elapsed_ms": 50.6,
+      "sample_rows": [
+        {
+          "method_name": "Net Banking",
+          "rail_category": "Bank Redirect",
+          "total_txns": "12070",
+          "volume_share_pct": "8.05",
+          "total_value_usd": "2128706.81",
+          "avg_ticket_usd": "176.36",
+          "success_rate_pct": "74.81",
+          "failure_rate_pct": "22.25",
+          "reversal_rate_pct": "2.58",
+          "failed_value_usd": "492151.34",
+          "fee_revenue_usd": "16355.68"
+        },
+        {
+          "method_name": "BNPL",
+          "rail_category": "Credit Line",
+          "total_txns": "7478",
+          "volume_share_pct": "4.99",
+          "total_value_usd": "1311077.49",
+          "avg_ticket_usd": "175.32",
+          "success_rate_pct": "79.09",
+          "failure_rate_pct": "18.94",
+          "reversal_rate_pct": "1.58",
+          "failed_value_usd": "242460.49",
+          "fee_revenue_usd": "37294.10"
+        },
+        {
+          "method_name": "Debit Card",
+          "rail_category": "Card Network",
+          "total_txns": "27045",
+          "volume_share_pct": "18.03",
+          "total_value_usd": "4795804.90",
+          "avg_ticket_usd": "177.33",
+          "success_rate_pct": "82.28",
+          "failure_rate_pct": "15.74",
+          "reversal_rate_pct": "1.56",
+          "failed_value_usd": "769706.72",
+          "fee_revenue_usd": "49702.32"
+        }
+      ]
+    },
+    {
+      "id": "Q05",
+      "title": "Payment Method Latency and Retry Recovery Analysis (Multi-Table Join)",
+      "row_count": 7,
+      "columns": [
+        "method_name",
+        "total_attempts",
+        "avg_latency_ms",
+        "p95_latency_ms",
+        "timeout_attempts",
+        "retried_txns",
+        "recovered_via_retry",
+        "retry_recovery_rate_pct"
+      ],
+      "elapsed_ms": 290.0,
+      "sample_rows": [
+        {
+          "method_name": "Net Banking",
+          "total_attempts": "16194",
+          "avg_latency_ms": "1717.7",
+          "p95_latency_ms": "4977.7",
+          "timeout_attempts": "3088",
+          "retried_txns": "2812",
+          "recovered_via_retry": "1168",
+          "retry_recovery_rate_pct": "41.54"
+        },
+        {
+          "method_name": "Debit Card",
+          "total_attempts": "34854",
+          "avg_latency_ms": "735.9",
+          "p95_latency_ms": "2130.0",
+          "timeout_attempts": "4290",
+          "retried_txns": "5586",
+          "recovered_via_retry": "2986",
+          "retry_recovery_rate_pct": "53.46"
+        },
+        {
+          "method_name": "BNPL",
+          "total_attempts": "9765",
+          "avg_latency_ms": "731.2",
+          "p95_latency_ms": "2136.8",
+          "timeout_attempts": "1127",
+          "retried_txns": "1619",
+          "recovered_via_retry": "746",
+          "retry_recovery_rate_pct": "46.08"
+        }
+      ]
+    },
+    {
+      "id": "Q06",
+      "title": "Channel and Device Performance Comparison",
+      "row_count": 6,
+      "columns": [
+        "channel",
+        "device_type",
+        "txn_count",
+        "total_value_usd",
+        "avg_ticket_usd",
+        "success_rate_pct",
+        "failure_rate_pct"
+      ],
+      "elapsed_ms": 41.2,
+      "sample_rows": [
+        {
+          "channel": "Mobile App (Android)",
+          "device_type": "Android",
+          "txn_count": "40084",
+          "total_value_usd": "7223956.30",
+          "avg_ticket_usd": "180.22",
+          "success_rate_pct": "85.72",
+          "failure_rate_pct": "11.79"
+        },
+        {
+          "channel": "Mobile App (iOS)",
+          "device_type": "iOS",
+          "txn_count": "38691",
+          "total_value_usd": "7044926.33",
+          "avg_ticket_usd": "182.08",
+          "success_rate_pct": "85.85",
+          "failure_rate_pct": "11.75"
+        },
+        {
+          "channel": "Web Checkout",
+          "device_type": "Desktop Web",
+          "txn_count": "23851",
+          "total_value_usd": "4277934.17",
+          "avg_ticket_usd": "179.36",
+          "success_rate_pct": "83.41",
+          "failure_rate_pct": "14.26"
+        }
+      ]
+    },
+    {
+      "id": "Q07",
+      "title": "Gateway Provider Reliability & Latency Benchmark",
+      "row_count": 4,
+      "columns": [
+        "gateway_provider",
+        "txn_count",
+        "attempted_value_usd",
+        "success_rate_pct",
+        "failure_rate_pct",
+        "avg_attempt_latency_ms",
+        "server_5xx_rate_pct"
+      ],
+      "elapsed_ms": 427.2,
+      "sample_rows": [
+        {
+          "gateway_provider": "SwiftClear",
+          "txn_count": "21180",
+          "attempted_value_usd": "4706397.55",
+          "success_rate_pct": "85.08",
+          "failure_rate_pct": "12.72",
+          "avg_attempt_latency_ms": "703.5",
+          "server_5xx_rate_pct": "16.87"
+        },
+        {
+          "gateway_provider": "ApexGate",
+          "txn_count": "35901",
+          "attempted_value_usd": "7895055.08",
+          "success_rate_pct": "84.87",
+          "failure_rate_pct": "12.70",
+          "avg_attempt_latency_ms": "713.3",
+          "server_5xx_rate_pct": "17.09"
+        },
+        {
+          "gateway_provider": "PayPulse Core",
+          "txn_count": "63124",
+          "attempted_value_usd": "13909760.94",
+          "success_rate_pct": "84.93",
+          "failure_rate_pct": "12.69",
+          "avg_attempt_latency_ms": "710.5",
+          "server_5xx_rate_pct": "17.02"
+        }
+      ]
+    },
+    {
+      "id": "Q08",
+      "title": "Failure Reason Distribution with Cumulative Pareto Share",
+      "row_count": 8,
+      "columns": [
+        "failure_reason",
+        "failed_count",
+        "pct_of_failures",
+        "cumulative_failure_pct",
+        "failed_value_usd",
+        "avg_failed_ticket_usd",
+        "root_cause_bucket"
+      ],
+      "elapsed_ms": 10.7,
+      "sample_rows": [
+        {
+          "failure_reason": "Insufficient Funds",
+          "failed_count": "4668",
+          "pct_of_failures": "24.52",
+          "cumulative_failure_pct": "24.52",
+          "failed_value_usd": "833975.94",
+          "avg_failed_ticket_usd": "178.66",
+          "root_cause_bucket": "Customer Balance / Risk Limit"
+        },
+        {
+          "failure_reason": "Issuer Bank Timeout",
+          "failed_count": "3850",
+          "pct_of_failures": "20.22",
+          "cumulative_failure_pct": "44.75",
+          "failed_value_usd": "721722.22",
+          "avg_failed_ticket_usd": "187.46",
+          "root_cause_bucket": "Technical / Infrastructure"
+        },
+        {
+          "failure_reason": "Authentication / 3DS Failed",
+          "failed_count": "3078",
+          "pct_of_failures": "16.17",
+          "cumulative_failure_pct": "60.92",
+          "failed_value_usd": "576433.32",
+          "avg_failed_ticket_usd": "187.28",
+          "root_cause_bucket": "Customer / Auth Friction"
+        }
+      ]
+    },
+    {
+      "id": "Q09",
+      "title": "Payment Method x Top Failure Reason Matrix",
+      "row_count": 21,
+      "columns": [
+        "method_name",
+        "top_failure_reason",
+        "fail_cnt",
+        "share_within_method_pct",
+        "fail_val"
+      ],
+      "elapsed_ms": 12.8,
+      "sample_rows": [
+        {
+          "method_name": "ACH Direct Debit",
+          "top_failure_reason": "Insufficient Funds",
+          "fail_cnt": "227",
+          "share_within_method_pct": "36.32",
+          "fail_val": "33297.26"
+        },
+        {
+          "method_name": "ACH Direct Debit",
+          "top_failure_reason": "Issuer Bank Timeout",
+          "fail_cnt": "100",
+          "share_within_method_pct": "16.00",
+          "fail_val": "24185.61"
+        },
+        {
+          "method_name": "ACH Direct Debit",
+          "top_failure_reason": "Gateway Network Error",
+          "fail_cnt": "90",
+          "share_within_method_pct": "14.40",
+          "fail_val": "15153.62"
+        }
+      ]
+    },
+    {
+      "id": "Q10",
+      "title": "Top 20 Merchants by Total Transaction Value",
+      "row_count": 20,
+      "columns": [
+        "merchant_id",
+        "merchant_name",
+        "merchant_category",
+        "merchant_tier",
+        "gateway_version",
+        "total_txns",
+        "total_value_usd",
+        "settled_value_usd",
+        "success_rate_pct",
+        "failure_rate_pct",
+        "platform_value_share_pct"
+      ],
+      "elapsed_ms": 144.1,
+      "sample_rows": [
+        {
+          "merchant_id": "MERCH-0853",
+          "merchant_name": "Summit Style",
+          "merchant_category": "Fashion & Apparel",
+          "merchant_tier": "Enterprise",
+          "gateway_version": "v3.2 Modern",
+          "total_txns": "11789",
+          "total_value_usd": "1963955.92",
+          "settled_value_usd": "1739483.65",
+          "success_rate_pct": "88.37",
+          "failure_rate_pct": "9.27",
+          "platform_value_share_pct": "7.471"
+        },
+        {
+          "merchant_id": "MERCH-0436",
+          "merchant_name": "Omni Shop #436",
+          "merchant_category": "E-Commerce",
+          "merchant_tier": "Enterprise",
+          "gateway_version": "v3.2 Modern",
+          "total_txns": "5962",
+          "total_value_usd": "928988.01",
+          "settled_value_usd": "819458.21",
+          "success_rate_pct": "88.68",
+          "failure_rate_pct": "8.86",
+          "platform_value_share_pct": "3.534"
+        },
+        {
+          "merchant_id": "MERCH-0392",
+          "merchant_name": "True Trips #392",
+          "merchant_category": "Travel & Hospitality",
+          "merchant_tier": "Enterprise",
+          "gateway_version": "v1.9 Legacy",
+          "total_txns": "1585",
+          "total_value_usd": "832191.36",
+          "settled_value_usd": "658632.05",
+          "success_rate_pct": "80.19",
+          "failure_rate_pct": "16.59",
+          "platform_value_share_pct": "3.166"
+        }
+      ]
+    },
+    {
+      "id": "Q11",
+      "title": "Top 3 Merchants per Category Using RANK, DENSE_RANK, and ROW_NUMBER",
+      "row_count": 30,
+      "columns": [
+        "merchant_category",
+        "category_rank",
+        "merchant_id",
+        "merchant_name",
+        "txn_count",
+        "total_value_usd",
+        "success_rate_pct"
+      ],
+      "elapsed_ms": 53.3,
+      "sample_rows": [
+        {
+          "merchant_category": "Digital Subscriptions",
+          "category_rank": "1",
+          "merchant_id": "MERCH-0762",
+          "merchant_name": "Apex Hub #762",
+          "txn_count": "1133",
+          "total_value_usd": "42157.76",
+          "success_rate_pct": "63.37"
+        },
+        {
+          "merchant_category": "Digital Subscriptions",
+          "category_rank": "2",
+          "merchant_id": "MERCH-0760",
+          "merchant_name": "Core Cloud #760",
+          "txn_count": "994",
+          "total_value_usd": "35352.62",
+          "success_rate_pct": "88.43"
+        },
+        {
+          "merchant_category": "Digital Subscriptions",
+          "category_rank": "3",
+          "merchant_id": "MERCH-0325",
+          "merchant_name": "Civic Stream",
+          "txn_count": "1013",
+          "total_value_usd": "32914.95",
+          "success_rate_pct": "81.54"
+        }
+      ]
+    },
+    {
+      "id": "Q12",
+      "title": "Merchant Concentration Pareto Curve (Top 1%, 5%, 10%, 20% Buckets)",
+      "row_count": 5,
+      "columns": [
+        "concentration_tier",
+        "merchant_count",
+        "bucket_value_usd",
+        "bucket_value_share_pct",
+        "cumulative_value_share_pct"
+      ],
+      "elapsed_ms": 38.0,
+      "sample_rows": [
+        {
+          "concentration_tier": "Top 1% Merchants (1-10)",
+          "merchant_count": "10",
+          "bucket_value_usd": "7537655.99",
+          "bucket_value_share_pct": "28.67",
+          "cumulative_value_share_pct": "28.67"
+        },
+        {
+          "concentration_tier": "Top 1-5% Merchants (11-50)",
+          "merchant_count": "40",
+          "bucket_value_usd": "7806026.15",
+          "bucket_value_share_pct": "29.69",
+          "cumulative_value_share_pct": "58.37"
+        },
+        {
+          "concentration_tier": "Top 5-10% Merchants (51-100)",
+          "merchant_count": "50",
+          "bucket_value_usd": "3463247.75",
+          "bucket_value_share_pct": "13.17",
+          "cumulative_value_share_pct": "71.54"
+        }
+      ]
+    },
+    {
+      "id": "Q13",
+      "title": "High-Failure Merchants Requiring Technical Remediation (Correlated / Threshold Subquery)",
+      "row_count": 21,
+      "columns": [
+        "merchant_id",
+        "merchant_name",
+        "merchant_category",
+        "merchant_tier",
+        "gateway_version",
+        "total_txns",
+        "failed_txns",
+        "failure_rate_pct",
+        "failed_value_usd",
+        "bps_above_avg_pct"
+      ],
+      "elapsed_ms": 96.4,
+      "sample_rows": [
+        {
+          "merchant_id": "MERCH-0813",
+          "merchant_name": "True Express #813",
+          "merchant_category": "Food Delivery",
+          "merchant_tier": "Mid-Market",
+          "gateway_version": "v1.9 Legacy",
+          "total_txns": "111",
+          "failed_txns": "49",
+          "failure_rate_pct": "44.14",
+          "failed_value_usd": "2447.09",
+          "bps_above_avg_pct": "31.45"
+        },
+        {
+          "merchant_id": "MERCH-0881",
+          "merchant_name": "Lumen Kitchen #881",
+          "merchant_category": "Food Delivery",
+          "merchant_tier": "Mid-Market",
+          "gateway_version": "v1.9 Legacy",
+          "total_txns": "519",
+          "failed_txns": "192",
+          "failure_rate_pct": "36.99",
+          "failed_value_usd": "9488.67",
+          "bps_above_avg_pct": "24.30"
+        },
+        {
+          "merchant_id": "MERCH-0481",
+          "merchant_name": "Bright Play",
+          "merchant_category": "Entertainment & Gaming",
+          "merchant_tier": "Mid-Market",
+          "gateway_version": "v1.9 Legacy",
+          "total_txns": "139",
+          "failed_txns": "51",
+          "failure_rate_pct": "36.69",
+          "failed_value_usd": "3990.30",
+          "bps_above_avg_pct": "24.00"
+        }
+      ]
+    },
+    {
+      "id": "Q14",
+      "title": "Merchant Category Performance & Gateway Version Failure Impact",
+      "row_count": 10,
+      "columns": [
+        "merchant_category",
+        "active_merchants",
+        "total_txns",
+        "total_value_usd",
+        "avg_ticket_usd",
+        "success_rate_pct",
+        "failure_rate_pct",
+        "value_rank"
+      ],
+      "elapsed_ms": 164.8,
+      "sample_rows": [
+        {
+          "merchant_category": "Travel & Hospitality",
+          "active_merchants": "85",
+          "total_txns": "14300",
+          "total_value_usd": "7575671.33",
+          "avg_ticket_usd": "529.77",
+          "success_rate_pct": "84.20",
+          "failure_rate_pct": "13.54",
+          "value_rank": "1"
+        },
+        {
+          "merchant_category": "Fashion & Apparel",
+          "active_merchants": "110",
+          "total_txns": "29062",
+          "total_value_usd": "4847107.52",
+          "avg_ticket_usd": "166.79",
+          "success_rate_pct": "85.03",
+          "failure_rate_pct": "12.70",
+          "value_rank": "2"
+        },
+        {
+          "merchant_category": "E-Commerce",
+          "active_merchants": "169",
+          "total_txns": "26730",
+          "total_value_usd": "4038718.34",
+          "avg_ticket_usd": "151.09",
+          "success_rate_pct": "86.09",
+          "failure_rate_pct": "11.52",
+          "value_rank": "3"
+        }
+      ]
+    },
+    {
+      "id": "Q15",
+      "title": "Hourly Transaction Volume, Value, and Failure Rate Profile (0-23h)",
+      "row_count": 24,
+      "columns": [
+        "hour_of_day",
+        "txn_count",
+        "total_value_usd",
+        "success_rate_pct",
+        "failure_rate_pct",
+        "reversal_rate_pct",
+        "failed_value_usd",
+        "operating_window"
+      ],
+      "elapsed_ms": 144.7,
+      "sample_rows": [
+        {
+          "hour_of_day": "0",
+          "txn_count": "2088",
+          "total_value_usd": "383539.17",
+          "success_rate_pct": "85.63",
+          "failure_rate_pct": "11.88",
+          "reversal_rate_pct": "1.87",
+          "failed_value_usd": "45070.80",
+          "operating_window": "Standard Operating Hours"
+        },
+        {
+          "hour_of_day": "1",
+          "txn_count": "1632",
+          "total_value_usd": "291510.79",
+          "success_rate_pct": "76.72",
+          "failure_rate_pct": "20.71",
+          "reversal_rate_pct": "2.21",
+          "failed_value_usd": "67941.98",
+          "operating_window": "Overnight Bank Maintenance"
+        },
+        {
+          "hour_of_day": "2",
+          "txn_count": "1487",
+          "total_value_usd": "285328.85",
+          "success_rate_pct": "74.98",
+          "failure_rate_pct": "22.86",
+          "reversal_rate_pct": "1.61",
+          "failed_value_usd": "65200.99",
+          "operating_window": "Overnight Bank Maintenance"
+        }
+      ]
+    },
+    {
+      "id": "Q16",
+      "title": "Day-of-Week Seasonality & Failure Pattern Analysis",
+      "row_count": 7,
+      "columns": [
+        "dow_num",
+        "day_name",
+        "txn_count",
+        "total_value_usd",
+        "avg_ticket_usd",
+        "success_rate_pct",
+        "failure_rate_pct"
+      ],
+      "elapsed_ms": 119.1,
+      "sample_rows": [
+        {
+          "dow_num": "0",
+          "day_name": "Sunday",
+          "txn_count": "21541",
+          "total_value_usd": "3776425.78",
+          "avg_ticket_usd": "175.31",
+          "success_rate_pct": "85.16",
+          "failure_rate_pct": "12.56"
+        },
+        {
+          "dow_num": "1",
+          "day_name": "Monday",
+          "txn_count": "21134",
+          "total_value_usd": "3665750.80",
+          "avg_ticket_usd": "173.45",
+          "success_rate_pct": "84.95",
+          "failure_rate_pct": "12.60"
+        },
+        {
+          "dow_num": "2",
+          "day_name": "Tuesday",
+          "txn_count": "20564",
+          "total_value_usd": "3612608.95",
+          "avg_ticket_usd": "175.68",
+          "success_rate_pct": "84.81",
+          "failure_rate_pct": "12.92"
+        }
+      ]
+    },
+    {
+      "id": "Q17",
+      "title": "Daily Transaction Trends Summary (Top 15 Highest-Volume Days)",
+      "row_count": 15,
+      "columns": [
+        "txn_date",
+        "dow",
+        "daily_txns",
+        "daily_value_usd",
+        "success_rate_pct",
+        "failure_rate_pct"
+      ],
+      "elapsed_ms": 63.8,
+      "sample_rows": [
+        {
+          "txn_date": "2026-11-27",
+          "dow": "Fri",
+          "daily_txns": "865",
+          "daily_value_usd": "168066.53",
+          "success_rate_pct": "86.36",
+          "failure_rate_pct": "11.91"
+        },
+        {
+          "txn_date": "2026-11-28",
+          "dow": "Sat",
+          "daily_txns": "824",
+          "daily_value_usd": "159666.83",
+          "success_rate_pct": "84.83",
+          "failure_rate_pct": "12.74"
+        },
+        {
+          "txn_date": "2026-11-29",
+          "dow": "Sun",
+          "daily_txns": "755",
+          "daily_value_usd": "134189.58",
+          "success_rate_pct": "85.30",
+          "failure_rate_pct": "12.05"
+        }
+      ]
+    },
+    {
+      "id": "Q18",
+      "title": "Daily Time-Series with 7-Day & 30-Day Rolling Averages and Cumulative TPV",
+      "row_count": 30,
+      "columns": [
+        "txn_date",
+        "daily_txns",
+        "daily_value_usd",
+        "daily_fail_rate_pct",
+        "rolling_7d_avg_value",
+        "rolling_30d_avg_value",
+        "rolling_7d_fail_rate",
+        "cumulative_tpv_usd"
+      ],
+      "elapsed_ms": 72.1,
+      "sample_rows": [
+        {
+          "txn_date": "2026-11-30",
+          "daily_txns": "719",
+          "daily_value_usd": "108971.33",
+          "daily_fail_rate_pct": "12.24",
+          "rolling_7d_avg_value": "124114.15",
+          "rolling_30d_avg_value": "105391.03",
+          "rolling_7d_fail_rate": "11.95",
+          "cumulative_tpv_usd": "26288475.71"
+        },
+        {
+          "txn_date": "2026-11-29",
+          "daily_txns": "755",
+          "daily_value_usd": "134189.58",
+          "daily_fail_rate_pct": "12.05",
+          "rolling_7d_avg_value": "122547.32",
+          "rolling_30d_avg_value": "104561.11",
+          "rolling_7d_fail_rate": "11.80",
+          "cumulative_tpv_usd": "26179504.38"
+        },
+        {
+          "txn_date": "2026-11-28",
+          "daily_txns": "824",
+          "daily_value_usd": "159666.83",
+          "daily_fail_rate_pct": "12.74",
+          "rolling_7d_avg_value": "115521.51",
+          "rolling_30d_avg_value": "103545.74",
+          "rolling_7d_fail_rate": "11.96",
+          "cumulative_tpv_usd": "26045314.80"
+        }
+      ]
+    },
+    {
+      "id": "Q19",
+      "title": "Monthly Transaction Volume, Value, and MoM Growth Using LAG",
+      "row_count": 12,
+      "columns": [
+        "year_month",
+        "monthly_txns",
+        "monthly_value_usd",
+        "settled_value_usd",
+        "success_rate_pct",
+        "failure_rate_pct",
+        "active_customers",
+        "mom_volume_growth_pct",
+        "mom_value_growth_pct"
+      ],
+      "elapsed_ms": 276.3,
+      "sample_rows": [
+        {
+          "year_month": "2025-12",
+          "monthly_txns": "12403",
+          "monthly_value_usd": "2123049.39",
+          "settled_value_usd": "1786418.50",
+          "success_rate_pct": "85.02",
+          "failure_rate_pct": "12.52",
+          "active_customers": "5274",
+          "mom_volume_growth_pct": null,
+          "mom_value_growth_pct": null
+        },
+        {
+          "year_month": "2026-01",
+          "monthly_txns": "9699",
+          "monthly_value_usd": "1706346.20",
+          "settled_value_usd": "1433756.54",
+          "success_rate_pct": "84.79",
+          "failure_rate_pct": "12.80",
+          "active_customers": "4801",
+          "mom_volume_growth_pct": "-21.80",
+          "mom_value_growth_pct": "-19.63"
+        },
+        {
+          "year_month": "2026-02",
+          "monthly_txns": "8424",
+          "monthly_value_usd": "1458906.98",
+          "settled_value_usd": "1224435.02",
+          "success_rate_pct": "84.84",
+          "failure_rate_pct": "12.59",
+          "active_customers": "4553",
+          "mom_volume_growth_pct": "-13.15",
+          "mom_value_growth_pct": "-14.50"
+        }
+      ]
+    },
+    {
+      "id": "Q20",
+      "title": "Monthly Running Totals, 3-Month Rolling Avg, and Next-Month Forward Comparison (LEAD)",
+      "row_count": 12,
+      "columns": [
+        "year_month",
+        "monthly_txns",
+        "monthly_value_usd",
+        "ytd_running_tpv_usd",
+        "rolling_3m_avg_value",
+        "next_month_value_usd"
+      ],
+      "elapsed_ms": 105.9,
+      "sample_rows": [
+        {
+          "year_month": "2025-12",
+          "monthly_txns": "12403",
+          "monthly_value_usd": "2123049.39",
+          "ytd_running_tpv_usd": "2123049.39",
+          "rolling_3m_avg_value": "2123049.39",
+          "next_month_value_usd": "1706346.20"
+        },
+        {
+          "year_month": "2026-01",
+          "monthly_txns": "9699",
+          "monthly_value_usd": "1706346.20",
+          "ytd_running_tpv_usd": "3829395.59",
+          "rolling_3m_avg_value": "1914697.80",
+          "next_month_value_usd": "1458906.98"
+        },
+        {
+          "year_month": "2026-02",
+          "monthly_txns": "8424",
+          "monthly_value_usd": "1458906.98",
+          "ytd_running_tpv_usd": "5288302.57",
+          "rolling_3m_avg_value": "1762767.52",
+          "next_month_value_usd": "1800036.44"
+        }
+      ]
+    },
+    {
+      "id": "Q21",
+      "title": "Customer Transaction Frequency Distribution (Activity Buckets)",
+      "row_count": 5,
+      "columns": [
+        "frequency_bucket",
+        "customer_count",
+        "customer_share_pct",
+        "total_txns",
+        "total_spend_usd",
+        "avg_customer_spend_usd"
+      ],
+      "elapsed_ms": 41.4,
+      "sample_rows": [
+        {
+          "frequency_bucket": "1 Txn (One-Time)",
+          "customer_count": "411",
+          "customer_share_pct": "4.22",
+          "total_txns": "411",
+          "total_spend_usd": "52292.59",
+          "avg_customer_spend_usd": "127.23"
+        },
+        {
+          "frequency_bucket": "2-5 Txns (Occasional)",
+          "customer_count": "1998",
+          "customer_share_pct": "20.52",
+          "total_txns": "7034",
+          "total_spend_usd": "981284.71",
+          "avg_customer_spend_usd": "491.13"
+        },
+        {
+          "frequency_bucket": "6-15 Txns (Regular)",
+          "customer_count": "3691",
+          "customer_share_pct": "37.91",
+          "total_txns": "36942",
+          "total_spend_usd": "5600765.67",
+          "avg_customer_spend_usd": "1517.41"
+        }
+      ]
+    },
+    {
+      "id": "Q22",
+      "title": "Customer Segment Performance & Value Contribution",
+      "row_count": 5,
+      "columns": [
+        "customer_segment",
+        "total_customers_in_segment",
+        "transacting_customers",
+        "total_txns",
+        "txns_per_active_customer",
+        "total_value_usd",
+        "value_share_pct",
+        "avg_ticket_usd",
+        "success_rate_pct"
+      ],
+      "elapsed_ms": 235.9,
+      "sample_rows": [
+        {
+          "customer_segment": "Retail Standard",
+          "total_customers_in_segment": "5147",
+          "transacting_customers": "5006",
+          "total_txns": "67633",
+          "txns_per_active_customer": "13.51",
+          "total_value_usd": "8671506.04",
+          "value_share_pct": "32.99",
+          "avg_ticket_usd": "128.21",
+          "success_rate_pct": "84.86"
+        },
+        {
+          "customer_segment": "Mass Affluent",
+          "total_customers_in_segment": "2242",
+          "transacting_customers": "2204",
+          "total_txns": "39788",
+          "txns_per_active_customer": "18.05",
+          "total_value_usd": "7073191.07",
+          "value_share_pct": "26.91",
+          "avg_ticket_usd": "177.77",
+          "success_rate_pct": "84.74"
+        },
+        {
+          "customer_segment": "SMB Business",
+          "total_customers_in_segment": "818",
+          "transacting_customers": "811",
+          "total_txns": "20148",
+          "txns_per_active_customer": "24.84",
+          "total_value_usd": "6254565.82",
+          "value_share_pct": "23.79",
+          "avg_ticket_usd": "310.43",
+          "success_rate_pct": "84.66"
+        }
+      ]
+    },
+    {
+      "id": "Q23",
+      "title": "Repeat Customer Analysis & Inter-Transaction Time Gap Using ROW_NUMBER and LAG",
+      "row_count": 2,
+      "columns": [
+        "customer_type",
+        "customer_count",
+        "share_of_customers_pct",
+        "avg_successful_txns",
+        "avg_days_between_purchases"
+      ],
+      "elapsed_ms": 192.4,
+      "sample_rows": [
+        {
+          "customer_type": "Repeat Customer (2+)",
+          "customer_count": "9142",
+          "share_of_customers_pct": "94.65",
+          "avg_successful_txns": "13.88",
+          "avg_days_between_purchases": "39.56"
+        },
+        {
+          "customer_type": "Single-Purchase Customer",
+          "customer_count": "517",
+          "share_of_customers_pct": "5.35",
+          "avg_successful_txns": "1.00",
+          "avg_days_between_purchases": null
+        }
+      ]
+    },
+    {
+      "id": "Q24",
+      "title": "RFM Customer Behavioral Segmentation (Recency, Frequency, Monetary)",
+      "row_count": 5,
+      "columns": [
+        "rfm_segment",
+        "customer_count",
+        "avg_recency_days",
+        "avg_frequency",
+        "avg_monetary_usd",
+        "total_segment_value_usd"
+      ],
+      "elapsed_ms": 57.4,
+      "sample_rows": [
+        {
+          "rfm_segment": "Champions",
+          "customer_count": "2083",
+          "avg_recency_days": "3.5",
+          "avg_frequency": "28.0",
+          "avg_monetary_usd": "5561.82",
+          "total_segment_value_usd": "11585267.78"
+        },
+        {
+          "rfm_segment": "Loyal Active",
+          "customer_count": "2463",
+          "avg_recency_days": "11.1",
+          "avg_frequency": "14.9",
+          "avg_monetary_usd": "2318.59",
+          "total_segment_value_usd": "5710695.72"
+        },
+        {
+          "rfm_segment": "At-Risk High Value",
+          "customer_count": "1249",
+          "avg_recency_days": "50.7",
+          "avg_frequency": "13.6",
+          "avg_monetary_usd": "2154.70",
+          "total_segment_value_usd": "2691217.48"
+        }
+      ]
+    },
+    {
+      "id": "Q25",
+      "title": "Refund Summary by Reason, Type (Full vs Partial), and Status",
+      "row_count": 12,
+      "columns": [
+        "refund_reason",
+        "refund_type",
+        "refund_requests",
+        "processed_count",
+        "processed_refund_usd",
+        "avg_refund_usd",
+        "avg_turnaround_hours"
+      ],
+      "elapsed_ms": 3.8,
+      "sample_rows": [
+        {
+          "refund_reason": "Customer Return",
+          "refund_type": "FULL",
+          "refund_requests": "1482",
+          "processed_count": "1354",
+          "processed_refund_usd": "279542.06",
+          "avg_refund_usd": "206.46",
+          "avg_turnaround_hours": "36.9"
+        },
+        {
+          "refund_reason": "Order Cancelled",
+          "refund_type": "FULL",
+          "refund_requests": "982",
+          "processed_count": "902",
+          "processed_refund_usd": "202638.52",
+          "avg_refund_usd": "224.65",
+          "avg_turnaround_hours": "36.9"
+        },
+        {
+          "refund_reason": "Duplicate Charge",
+          "refund_type": "FULL",
+          "refund_requests": "470",
+          "processed_count": "429",
+          "processed_refund_usd": "99721.84",
+          "avg_refund_usd": "232.45",
+          "avg_turnaround_hours": "39.6"
+        }
+      ]
+    },
+    {
+      "id": "Q26",
+      "title": "Reversal Analysis by Payment Method and Gateway Provider",
+      "row_count": 28,
+      "columns": [
+        "method_name",
+        "gateway_provider",
+        "total_txns",
+        "reversed_txns",
+        "reversal_rate_pct",
+        "reversed_value_usd"
+      ],
+      "elapsed_ms": 49.1,
+      "sample_rows": [
+        {
+          "method_name": "Instant Rail (RTP/UPI)",
+          "gateway_provider": "PayPulse Core",
+          "total_txns": "16344",
+          "reversed_txns": "391",
+          "reversal_rate_pct": "2.39",
+          "reversed_value_usd": "65163.46"
+        },
+        {
+          "method_name": "Credit Card",
+          "gateway_provider": "PayPulse Core",
+          "total_txns": "15926",
+          "reversed_txns": "251",
+          "reversal_rate_pct": "1.58",
+          "reversed_value_usd": "41338.62"
+        },
+        {
+          "method_name": "Instant Rail (RTP/UPI)",
+          "gateway_provider": "VaultPay",
+          "total_txns": "7734",
+          "reversed_txns": "195",
+          "reversal_rate_pct": "2.52",
+          "reversed_value_usd": "33287.68"
+        }
+      ]
+    },
+    {
+      "id": "Q27",
+      "title": "Refund Rate by Merchant Category (Multi-Table Join)",
+      "row_count": 10,
+      "columns": [
+        "merchant_category",
+        "successful_txns",
+        "processed_refunds",
+        "refund_rate_pct",
+        "settled_value_usd",
+        "refunded_value_usd",
+        "refund_value_rate_pct"
+      ],
+      "elapsed_ms": 49.6,
+      "sample_rows": [
+        {
+          "merchant_category": "Fashion & Apparel",
+          "successful_txns": "24710",
+          "processed_refunds": "1783",
+          "refund_rate_pct": "7.22",
+          "settled_value_usd": "4114250.54",
+          "refunded_value_usd": "245551.31",
+          "refund_value_rate_pct": "5.97"
+        },
+        {
+          "merchant_category": "Travel & Hospitality",
+          "successful_txns": "12041",
+          "processed_refunds": "780",
+          "refund_rate_pct": "6.48",
+          "settled_value_usd": "6281493.90",
+          "refunded_value_usd": "362202.34",
+          "refund_value_rate_pct": "5.77"
+        },
+        {
+          "merchant_category": "E-Commerce",
+          "successful_txns": "23012",
+          "processed_refunds": "1117",
+          "refund_rate_pct": "4.85",
+          "settled_value_usd": "3460699.62",
+          "refunded_value_usd": "142317.19",
+          "refund_value_rate_pct": "4.11"
+        }
+      ]
+    },
+    {
+      "id": "Q28",
+      "title": "Gateway Version Operational Impact (v3.2 Modern vs v2.8 Standard vs v1.9 Legacy)",
+      "row_count": 3,
+      "columns": [
+        "gateway_version",
+        "merchant_count",
+        "txn_count",
+        "attempted_value_usd",
+        "success_rate_pct",
+        "failure_rate_pct",
+        "failed_value_usd"
+      ],
+      "elapsed_ms": 177.0,
+      "sample_rows": [
+        {
+          "gateway_version": "v1.9 Legacy",
+          "merchant_count": "147",
+          "txn_count": "29426",
+          "attempted_value_usd": "5167287.02",
+          "success_rate_pct": "75.47",
+          "failure_rate_pct": "22.03",
+          "failed_value_usd": "1069358.08"
+        },
+        {
+          "gateway_version": "v2.8 Standard",
+          "merchant_count": "389",
+          "txn_count": "40917",
+          "attempted_value_usd": "8434854.04",
+          "success_rate_pct": "85.72",
+          "failure_rate_pct": "12.15",
+          "failed_value_usd": "1153078.66"
+        },
+        {
+          "gateway_version": "v3.2 Modern",
+          "merchant_count": "464",
+          "txn_count": "79657",
+          "attempted_value_usd": "12686334.65",
+          "success_rate_pct": "88.02",
+          "failure_rate_pct": "9.52",
+          "failed_value_usd": "1278997.00"
+        }
+      ]
+    },
+    {
+      "id": "Q29",
+      "title": "Overnight Bank Maintenance Window (01:00-03:59) vs Daytime Failure Comparison",
+      "row_count": 7,
+      "columns": [
+        "method_name",
+        "maint_window_fail_pct",
+        "daytime_fail_pct",
+        "evening_peak_fail_pct"
+      ],
+      "elapsed_ms": 67.0,
+      "sample_rows": [
+        {
+          "method_name": "Net Banking",
+          "maint_window_fail_pct": "37.62",
+          "daytime_fail_pct": "20.45",
+          "evening_peak_fail_pct": "24.38"
+        },
+        {
+          "method_name": "BNPL",
+          "maint_window_fail_pct": "31.75",
+          "daytime_fail_pct": "17.31",
+          "evening_peak_fail_pct": "21.86"
+        },
+        {
+          "method_name": "Debit Card",
+          "maint_window_fail_pct": "29.82",
+          "daytime_fail_pct": "14.89",
+          "evening_peak_fail_pct": "17.61"
+        }
+      ]
+    },
+    {
+      "id": "Q30",
+      "title": "Transaction Lifecycle Transition Audit (Status History Table)",
+      "row_count": 7,
+      "columns": [
+        "from_status",
+        "to_status",
+        "changed_by",
+        "transition_count"
+      ],
+      "elapsed_ms": 60.3,
+      "sample_rows": [
+        {
+          "from_status": "(START)",
+          "to_status": "INITIATED",
+          "changed_by": "Checkout API",
+          "transition_count": "150000"
+        },
+        {
+          "from_status": "INITIATED",
+          "to_status": "AUTHORIZED",
+          "changed_by": "Auth Engine",
+          "transition_count": "130274"
+        },
+        {
+          "from_status": "AUTHORIZED",
+          "to_status": "SUCCESS",
+          "changed_by": "Settlement Service",
+          "transition_count": "127398"
+        }
+      ]
+    },
+    {
+      "id": "Q31",
+      "title": "Anomaly Detection (1): Category-Adjusted Z-Score & IQR High-Value Outliers",
+      "row_count": 25,
+      "columns": [
+        "transaction_id",
+        "customer_id",
+        "merchant_name",
+        "merchant_category",
+        "amount",
+        "status",
+        "category_mean_usd",
+        "z_score",
+        "extreme_iqr_fence_usd"
+      ],
+      "elapsed_ms": 255.4,
+      "sample_rows": [
+        {
+          "transaction_id": "TXN-00002471",
+          "customer_id": "CUST-004465",
+          "merchant_name": "Elevate Bites",
+          "merchant_category": "Food Delivery",
+          "amount": "1800.00",
+          "status": "REVERSED",
+          "category_mean_usd": "50.64",
+          "z_score": "27.71",
+          "extreme_iqr_fence_usd": "163.48"
+        },
+        {
+          "transaction_id": "TXN-00077176",
+          "customer_id": "CUST-002871",
+          "merchant_name": "Omni Express #414",
+          "merchant_category": "Food Delivery",
+          "amount": "1800.00",
+          "status": "SUCCESS",
+          "category_mean_usd": "50.64",
+          "z_score": "27.71",
+          "extreme_iqr_fence_usd": "163.48"
+        },
+        {
+          "transaction_id": "TXN-00045326",
+          "customer_id": "CUST-005939",
+          "merchant_name": "Harbor Bites",
+          "merchant_category": "Food Delivery",
+          "amount": "1800.00",
+          "status": "SUCCESS",
+          "category_mean_usd": "50.64",
+          "z_score": "27.71",
+          "extreme_iqr_fence_usd": "163.48"
+        }
+      ]
+    },
+    {
+      "id": "Q32",
+      "title": "Anomaly Detection (2): High-Velocity Customer Burst Detection (Rolling 3-Hour Window)",
+      "row_count": 25,
+      "columns": [
+        "customer_id",
+        "peak_txns_in_3h",
+        "peak_3h_value_usd",
+        "first_burst_ts",
+        "last_burst_ts"
+      ],
+      "elapsed_ms": 128.0,
+      "sample_rows": [
+        {
+          "customer_id": "CUST-004987",
+          "peak_txns_in_3h": "18",
+          "peak_3h_value_usd": "8479.30",
+          "first_burst_ts": "2026-05-31 14:45:15",
+          "last_burst_ts": "2026-05-31 15:27:36"
+        },
+        {
+          "customer_id": "CUST-009950",
+          "peak_txns_in_3h": "18",
+          "peak_3h_value_usd": "7611.13",
+          "first_burst_ts": "2026-04-05 13:10:02",
+          "last_burst_ts": "2026-04-05 14:28:23"
+        },
+        {
+          "customer_id": "CUST-000425",
+          "peak_txns_in_3h": "18",
+          "peak_3h_value_usd": "6228.62",
+          "first_burst_ts": "2026-03-07 11:27:11",
+          "last_burst_ts": "2026-03-07 12:24:40"
+        }
+      ]
+    },
+    {
+      "id": "Q33",
+      "title": "Anomaly Detection (3): Repeated Failed Payment Attempts Within 1-Hour Rolling Window",
+      "row_count": 25,
+      "columns": [
+        "customer_id",
+        "max_failures_in_1h",
+        "total_flagged_failed_txns",
+        "observed_failure_reasons"
+      ],
+      "elapsed_ms": 20.8,
+      "sample_rows": [
+        {
+          "customer_id": "CUST-004663",
+          "max_failures_in_1h": "7",
+          "total_flagged_failed_txns": "4",
+          "observed_failure_reasons": "Authentication / 3DS Failed, Card Expired / Invalid CVV"
+        },
+        {
+          "customer_id": "CUST-005784",
+          "max_failures_in_1h": "7",
+          "total_flagged_failed_txns": "4",
+          "observed_failure_reasons": "Card Expired / Invalid CVV, Insufficient Funds"
+        },
+        {
+          "customer_id": "CUST-004509",
+          "max_failures_in_1h": "7",
+          "total_flagged_failed_txns": "4",
+          "observed_failure_reasons": "Authentication / 3DS Failed, Card Expired / Invalid CVV, Insufficient Funds"
+        }
+      ]
+    },
+    {
+      "id": "Q34",
+      "title": "Anomaly Detection (4): Time-Series Rolling Baseline Spike Detection (Outage Identification)",
+      "row_count": 6,
+      "columns": [
+        "txn_date",
+        "daily_txns",
+        "fail_rate_pct",
+        "prior_14d_baseline_pct",
+        "rolling_z_score",
+        "failed_value_usd"
+      ],
+      "elapsed_ms": 52.2,
+      "sample_rows": [
+        {
+          "txn_date": "2026-09-14",
+          "daily_txns": "445",
+          "fail_rate_pct": "27.19",
+          "prior_14d_baseline_pct": "12.35",
+          "rolling_z_score": "10.93",
+          "failed_value_usd": "18927.25"
+        },
+        {
+          "txn_date": "2026-09-15",
+          "daily_txns": "522",
+          "fail_rate_pct": "25.67",
+          "prior_14d_baseline_pct": "13.48",
+          "rolling_z_score": "2.93",
+          "failed_value_usd": "18524.61"
+        },
+        {
+          "txn_date": "2026-05-06",
+          "daily_txns": "385",
+          "fail_rate_pct": "17.92",
+          "prior_14d_baseline_pct": "12.43",
+          "rolling_z_score": "2.63",
+          "failed_value_usd": "9089.74"
+        }
+      ]
+    },
+    {
+      "id": "Q35",
+      "title": "Duplicate & Potential Double-Charge Pattern Check (Same Customer, Merchant, Amount within 5 mins)",
+      "row_count": 0,
+      "columns": [
+        "transaction_id",
+        "prev_txn_id",
+        "customer_id",
+        "merchant_id",
+        "amount",
+        "status",
+        "transaction_timestamp",
+        "prev_ts",
+        "seconds_apart"
+      ],
+      "elapsed_ms": 183.9,
+      "sample_rows": []
+    },
+    {
+      "id": "Q36",
+      "title": "Transaction Value Distribution Across Ticket-Size Brackets",
+      "row_count": 6,
+      "columns": [
+        "ticket_bracket",
+        "txn_count",
+        "volume_share_pct",
+        "total_value_usd",
+        "value_share_pct",
+        "success_rate_pct",
+        "failure_rate_pct"
+      ],
+      "elapsed_ms": 69.3,
+      "sample_rows": [
+        {
+          "ticket_bracket": "1. Micro (< $25)",
+          "txn_count": "14586",
+          "volume_share_pct": "9.72",
+          "total_value_usd": "255780.76",
+          "value_share_pct": "0.97",
+          "success_rate_pct": "84.20",
+          "failure_rate_pct": "13.59"
+        },
+        {
+          "ticket_bracket": "2. Small ($25-$74.99)",
+          "txn_count": "49509",
+          "volume_share_pct": "33.01",
+          "total_value_usd": "2378638.20",
+          "value_share_pct": "9.05",
+          "success_rate_pct": "84.54",
+          "failure_rate_pct": "13.01"
+        },
+        {
+          "ticket_bracket": "3. Medium ($75-$199.99)",
+          "txn_count": "50797",
+          "volume_share_pct": "33.86",
+          "total_value_usd": "6307759.66",
+          "value_share_pct": "23.99",
+          "success_rate_pct": "85.55",
+          "failure_rate_pct": "12.00"
+        }
+      ]
+    },
+    {
+      "id": "Q37",
+      "title": "Regional Customer & Merchant Cross-Performance Ranking",
+      "row_count": 5,
+      "columns": [
+        "customer_region",
+        "txn_count",
+        "active_customers",
+        "total_value_usd",
+        "avg_ticket_usd",
+        "success_rate_pct",
+        "value_rank"
+      ],
+      "elapsed_ms": 189.6,
+      "sample_rows": [
+        {
+          "customer_region": "Northeast",
+          "txn_count": "34984",
+          "active_customers": "2234",
+          "total_value_usd": "6027237.01",
+          "avg_ticket_usd": "172.29",
+          "success_rate_pct": "84.74",
+          "value_rank": "1"
+        },
+        {
+          "customer_region": "South",
+          "txn_count": "33429",
+          "active_customers": "2145",
+          "total_value_usd": "5984257.98",
+          "avg_ticket_usd": "179.01",
+          "success_rate_pct": "84.78",
+          "value_rank": "2"
+        },
+        {
+          "customer_region": "West",
+          "txn_count": "34478",
+          "active_customers": "2289",
+          "total_value_usd": "5952143.33",
+          "avg_ticket_usd": "172.64",
+          "success_rate_pct": "84.94",
+          "value_rank": "3"
+        }
+      ]
+    },
+    {
+      "id": "Q38",
+      "title": "Customers Spending Significantly Above Their Segment Average (Correlated Subquery Style)",
+      "row_count": 20,
+      "columns": [
+        "customer_id",
+        "full_name",
+        "customer_segment",
+        "txn_count",
+        "total_spend_usd",
+        "segment_avg_spend_usd",
+        "multiple_of_segment_avg"
+      ],
+      "elapsed_ms": 54.6,
+      "sample_rows": [
+        {
+          "customer_id": "CUST-000221",
+          "full_name": "Sofia Anderson",
+          "customer_segment": "New-to-Digital",
+          "txn_count": "13",
+          "total_spend_usd": "8597.67",
+          "segment_avg_spend_usd": "583.78",
+          "multiple_of_segment_avg": "14.73"
+        },
+        {
+          "customer_id": "CUST-001614",
+          "full_name": "Clara Young",
+          "customer_segment": "New-to-Digital",
+          "txn_count": "16",
+          "total_spend_usd": "8539.11",
+          "segment_avg_spend_usd": "583.78",
+          "multiple_of_segment_avg": "14.63"
+        },
+        {
+          "customer_id": "CUST-008757",
+          "full_name": "Rohan Williams",
+          "customer_segment": "Retail Standard",
+          "txn_count": "93",
+          "total_spend_usd": "12447.09",
+          "segment_avg_spend_usd": "1473.61",
+          "multiple_of_segment_avg": "8.45"
+        }
+      ]
+    },
+    {
+      "id": "Q39",
+      "title": "Net Settled Revenue & Processing Fee Margin by Payment Method and Merchant Tier",
+      "row_count": 21,
+      "columns": [
+        "merchant_tier",
+        "method_name",
+        "settled_txns",
+        "settled_tpv_usd",
+        "processing_fees_usd",
+        "gross_mdr_revenue_usd",
+        "net_fee_spread_usd"
+      ],
+      "elapsed_ms": 50.5,
+      "sample_rows": [
+        {
+          "merchant_tier": "Enterprise",
+          "method_name": "Instant Rail (RTP/UPI)",
+          "settled_txns": "16156",
+          "settled_tpv_usd": "2805888.67",
+          "processing_fees_usd": "10627.94",
+          "gross_mdr_revenue_usd": "55455.23",
+          "net_fee_spread_usd": "44827.29"
+        },
+        {
+          "merchant_tier": "Enterprise",
+          "method_name": "Credit Card",
+          "settled_txns": "15479",
+          "settled_tpv_usd": "2643750.78",
+          "processing_fees_usd": "68093.33",
+          "gross_mdr_revenue_usd": "51908.08",
+          "net_fee_spread_usd": "-16185.25"
+        },
+        {
+          "merchant_tier": "Mid-Market",
+          "method_name": "Instant Rail (RTP/UPI)",
+          "settled_txns": "11297",
+          "settled_tpv_usd": "2000470.36",
+          "processing_fees_usd": "7566.48",
+          "gross_mdr_revenue_usd": "45219.33",
+          "net_fee_spread_usd": "37652.85"
+        }
+      ]
+    },
+    {
+      "id": "Q40",
+      "title": "Customer Acquisition Cohort Monthly Retention Matrix (First 6 Months of Window)",
+      "row_count": 6,
+      "columns": [
+        "cohort",
+        "m0_customers",
+        "m1_ret_pct",
+        "m2_ret_pct",
+        "m3_ret_pct",
+        "m6_ret_pct"
+      ],
+      "elapsed_ms": 226.8,
+      "sample_rows": [
+        {
+          "cohort": "2025-12",
+          "m0_customers": "4918",
+          "m1_ret_pct": "62.6",
+          "m2_ret_pct": "58.1",
+          "m3_ret_pct": "63.2",
+          "m6_ret_pct": "65.7"
+        },
+        {
+          "cohort": "2026-01",
+          "m0_customers": "1316",
+          "m1_ret_pct": "46.4",
+          "m2_ret_pct": "47.8",
+          "m3_ret_pct": "51.4",
+          "m6_ret_pct": "54.3"
+        },
+        {
+          "cohort": "2026-02",
+          "m0_customers": "687",
+          "m1_ret_pct": "45.0",
+          "m2_ret_pct": "42.6",
+          "m3_ret_pct": "45.9",
+          "m6_ret_pct": "46.4"
+        }
+      ]
+    },
+    {
+      "id": "Q41",
+      "title": "Reference ID Uniqueness & Data Integrity Verification Audit",
+      "row_count": 4,
+      "columns": [
+        "integrity_check",
+        "violation_count"
+      ],
+      "elapsed_ms": 59.5,
+      "sample_rows": [
+        {
+          "integrity_check": "Refunds with Completed Before Initiated",
+          "violation_count": "0"
+        },
+        {
+          "integrity_check": "Failed Transactions Missing Failure Reason",
+          "violation_count": "0"
+        },
+        {
+          "integrity_check": "Refunds Exceeding Original Transaction Amount",
+          "violation_count": "0"
+        }
+      ]
+    },
+    {
+      "id": "Q42",
+      "title": "Sept 14-15 Gateway Outage Incident Root-Cause Forensics",
+      "row_count": 48,
+      "columns": [
+        "incident_date",
+        "gateway_provider",
+        "method_name",
+        "txn_count",
+        "failed_txns",
+        "failure_rate_pct",
+        "failed_value_usd"
+      ],
+      "elapsed_ms": 2.6,
+      "sample_rows": [
+        {
+          "incident_date": "2026-09-13",
+          "gateway_provider": "ApexGate",
+          "method_name": "Instant Rail (RTP/UPI)",
+          "txn_count": "25",
+          "failed_txns": "6",
+          "failure_rate_pct": "24.00",
+          "failed_value_usd": "2272.29"
+        },
+        {
+          "incident_date": "2026-09-13",
+          "gateway_provider": "ApexGate",
+          "method_name": "Credit Card",
+          "txn_count": "35",
+          "failed_txns": "7",
+          "failure_rate_pct": "20.00",
+          "failed_value_usd": "4026.01"
+        },
+        {
+          "incident_date": "2026-09-13",
+          "gateway_provider": "SwiftClear",
+          "method_name": "Credit Card",
+          "txn_count": "17",
+          "failed_txns": "3",
+          "failure_rate_pct": "17.65",
+          "failed_value_usd": "267.36"
+        }
+      ]
+    }
+  ],
+  "04_sql_interview_pack.sql": [
+    {
+      "id": "IQ01",
+      "title": "Gaps & Islands: Longest Consecutive Failure Streak per Customer",
+      "row_count": 15,
+      "columns": [
+        "customer_id",
+        "consecutive_failures",
+        "streak_start",
+        "streak_end",
+        "streak_duration_mins",
+        "streak_value_usd"
+      ],
+      "elapsed_ms": 261.7,
+      "sample_rows": [
+        {
+          "customer_id": "CUST-006892",
+          "consecutive_failures": "9",
+          "streak_start": "2026-08-10 16:52:50",
+          "streak_end": "2026-11-03 16:28:26",
+          "streak_duration_mins": "122375.6",
+          "streak_value_usd": "872.73"
+        },
+        {
+          "customer_id": "CUST-008905",
+          "consecutive_failures": "9",
+          "streak_start": "2026-05-06 10:12:23",
+          "streak_end": "2026-07-12 18:31:11",
+          "streak_duration_mins": "96978.8",
+          "streak_value_usd": "759.55"
+        },
+        {
+          "customer_id": "CUST-006310",
+          "consecutive_failures": "8",
+          "streak_start": "2026-01-18 00:01:13",
+          "streak_end": "2026-02-04 23:48:54",
+          "streak_duration_mins": "25907.7",
+          "streak_value_usd": "2793.73"
+        }
+      ]
+    },
+    {
+      "id": "IQ02",
+      "title": "Minimum Merchants Driving 50% of Platform Settled Value (Pareto Threshold)",
+      "row_count": 1,
+      "columns": [
+        "merchants_needed_for_50pct_tpv",
+        "pct_of_merchant_base",
+        "cumulative_tpv_usd",
+        "exact_share_achieved_pct"
+      ],
+      "elapsed_ms": 37.0,
+      "sample_rows": [
+        {
+          "merchants_needed_for_50pct_tpv": "33",
+          "pct_of_merchant_base": "3.30",
+          "cumulative_tpv_usd": "11162236.31",
+          "exact_share_achieved_pct": "50.30"
+        }
+      ]
+    },
+    {
+      "id": "IQ03",
+      "title": "Customer Recovery Behavior After a Failed Payment (Did They Retry & Succeed Within 30 Mins?)",
+      "row_count": 7,
+      "columns": [
+        "failed_method",
+        "total_failed_txns",
+        "recovered_within_30m",
+        "customer_recovery_rate_pct",
+        "switched_payment_method_cnt"
+      ],
+      "elapsed_ms": 169.2,
+      "sample_rows": [
+        {
+          "failed_method": "Credit Card",
+          "total_failed_txns": "4658",
+          "recovered_within_30m": "40",
+          "customer_recovery_rate_pct": "0.86",
+          "switched_payment_method_cnt": "19"
+        },
+        {
+          "failed_method": "Debit Card",
+          "total_failed_txns": "4256",
+          "recovered_within_30m": "44",
+          "customer_recovery_rate_pct": "1.03",
+          "switched_payment_method_cnt": "28"
+        },
+        {
+          "failed_method": "Instant Rail (RTP/UPI)",
+          "total_failed_txns": "3784",
+          "recovered_within_30m": "31",
+          "customer_recovery_rate_pct": "0.82",
+          "switched_payment_method_cnt": "24"
+        }
+      ]
+    },
+    {
+      "id": "IQ04",
+      "title": "Month-over-Month Merchant Churn & Reactivation Classification",
+      "row_count": 12,
+      "columns": [
+        "year_month",
+        "new_active_merchants",
+        "retained_merchants",
+        "reactivated_merchants",
+        "total_active_merchants"
+      ],
+      "elapsed_ms": 90.4,
+      "sample_rows": [
+        {
+          "year_month": "2025-12",
+          "new_active_merchants": "891",
+          "retained_merchants": "0",
+          "reactivated_merchants": "0",
+          "total_active_merchants": "891"
+        },
+        {
+          "year_month": "2026-01",
+          "new_active_merchants": "79",
+          "retained_merchants": "763",
+          "reactivated_merchants": "0",
+          "total_active_merchants": "842"
+        },
+        {
+          "year_month": "2026-02",
+          "new_active_merchants": "19",
+          "retained_merchants": "703",
+          "reactivated_merchants": "93",
+          "total_active_merchants": "815"
+        }
+      ]
+    },
+    {
+      "id": "IQ05",
+      "title": "Rolling 7-Day vs Prior 7-Day Gateway Failure Spike Detector (Self-Window Comparison)",
+      "row_count": 15,
+      "columns": [
+        "gateway_provider",
+        "txn_date",
+        "txns",
+        "daily_fail_rate",
+        "curr_7d_avg",
+        "prev_7d_avg",
+        "spike_delta_pct_pts"
+      ],
+      "elapsed_ms": 97.6,
+      "sample_rows": [
+        {
+          "gateway_provider": "ApexGate",
+          "txn_date": "2026-09-15",
+          "txns": "128",
+          "daily_fail_rate": "48.44",
+          "curr_7d_avg": "25.78",
+          "prev_7d_avg": "14.12",
+          "spike_delta_pct_pts": "11.66"
+        },
+        {
+          "gateway_provider": "ApexGate",
+          "txn_date": "2026-09-16",
+          "txns": "95",
+          "daily_fail_rate": "18.95",
+          "curr_7d_avg": "26.06",
+          "prev_7d_avg": "14.42",
+          "spike_delta_pct_pts": "11.64"
+        },
+        {
+          "gateway_provider": "ApexGate",
+          "txn_date": "2026-09-17",
+          "txns": "111",
+          "daily_fail_rate": "11.71",
+          "curr_7d_avg": "25.52",
+          "prev_7d_avg": "14.92",
+          "spike_delta_pct_pts": "10.60"
+        }
+      ]
+    },
+    {
+      "id": "IQ06",
+      "title": "Payment Method Cannibalization & Multi-Rail Customer Stickiness",
+      "row_count": 7,
+      "columns": [
+        "distinct_rails_used",
+        "customer_count",
+        "pct_of_customers",
+        "avg_txns_per_customer",
+        "avg_annual_spend_usd"
+      ],
+      "elapsed_ms": 96.3,
+      "sample_rows": [
+        {
+          "distinct_rails_used": "1",
+          "customer_count": "671",
+          "pct_of_customers": "6.95",
+          "avg_txns_per_customer": "1.32",
+          "avg_annual_spend_usd": "167.68"
+        },
+        {
+          "distinct_rails_used": "2",
+          "customer_count": "942",
+          "pct_of_customers": "9.75",
+          "avg_txns_per_customer": "2.96",
+          "avg_annual_spend_usd": "424.52"
+        },
+        {
+          "distinct_rails_used": "3",
+          "customer_count": "1316",
+          "pct_of_customers": "13.62",
+          "avg_txns_per_customer": "5.12",
+          "avg_annual_spend_usd": "731.61"
+        }
+      ]
+    },
+    {
+      "id": "IQ07",
+      "title": "Value-Weighted vs Count-Weighted Failure Rate Disparity (High-Ticket Risk Exposure)",
+      "row_count": 7,
+      "columns": [
+        "method_name",
+        "count_failure_rate_pct",
+        "value_failure_rate_pct",
+        "value_vs_count_spread_pts"
+      ],
+      "elapsed_ms": 38.7,
+      "sample_rows": [
+        {
+          "method_name": "Digital Wallet",
+          "count_failure_rate_pct": "7.75",
+          "value_failure_rate_pct": "8.68",
+          "value_vs_count_spread_pts": "0.93"
+        },
+        {
+          "method_name": "Instant Rail (RTP/UPI)",
+          "count_failure_rate_pct": "9.76",
+          "value_failure_rate_pct": "10.64",
+          "value_vs_count_spread_pts": "0.88"
+        },
+        {
+          "method_name": "Net Banking",
+          "count_failure_rate_pct": "22.25",
+          "value_failure_rate_pct": "23.12",
+          "value_vs_count_spread_pts": "0.87"
+        }
+      ]
+    },
+    {
+      "id": "IQ08",
+      "title": "Merchant Net Dollar Retention (H2 vs H1 Settled TPV for Mature Merchants)",
+      "row_count": 3,
+      "columns": [
+        "merchant_tier",
+        "h1_active_merchants",
+        "total_h1_tpv_usd",
+        "total_h2_retained_tpv_usd",
+        "net_dollar_retention_pct"
+      ],
+      "elapsed_ms": 30.7,
+      "sample_rows": [
+        {
+          "merchant_tier": "Small Business",
+          "h1_active_merchants": "749",
+          "total_h1_tpv_usd": "1674289.46",
+          "total_h2_retained_tpv_usd": "2374076.70",
+          "net_dollar_retention_pct": "141.80"
+        },
+        {
+          "merchant_tier": "Enterprise",
+          "h1_active_merchants": "50",
+          "total_h1_tpv_usd": "4379573.73",
+          "total_h2_retained_tpv_usd": "6119535.33",
+          "net_dollar_retention_pct": "139.73"
+        },
+        {
+          "merchant_tier": "Mid-Market",
+          "h1_active_merchants": "200",
+          "total_h1_tpv_usd": "3207359.14",
+          "total_h2_retained_tpv_usd": "4432459.60",
+          "net_dollar_retention_pct": "138.20"
+        }
+      ]
+    },
+    {
+      "id": "IQ09",
+      "title": "Gateway Latency Deciles vs Authorization Approval Rate",
+      "row_count": 10,
+      "columns": [
+        "latency_decile",
+        "min_ms",
+        "max_ms",
+        "attempt_count",
+        "approval_rate_pct",
+        "timeout_rate_pct"
+      ],
+      "elapsed_ms": 112.4,
+      "sample_rows": [
+        {
+          "latency_decile": "1",
+          "min_ms": "65",
+          "max_ms": "239",
+          "attempt_count": "18911",
+          "approval_rate_pct": "91.03",
+          "timeout_rate_pct": "0.00"
+        },
+        {
+          "latency_decile": "2",
+          "min_ms": "239",
+          "max_ms": "299",
+          "attempt_count": "18911",
+          "approval_rate_pct": "88.26",
+          "timeout_rate_pct": "0.00"
+        },
+        {
+          "latency_decile": "3",
+          "min_ms": "299",
+          "max_ms": "353",
+          "attempt_count": "18910",
+          "approval_rate_pct": "85.92",
+          "timeout_rate_pct": "0.03"
+        }
+      ]
+    },
+    {
+      "id": "IQ10",
+      "title": "Simulated Smart-Routing Uplift (Migrating v1.9 Legacy Merchants to v3.2 Modern Baseline)",
+      "row_count": 3,
+      "columns": [
+        "merchant_tier",
+        "legacy_txns",
+        "legacy_attempted_tpv_usd",
+        "actual_settled_tpv_usd",
+        "simulated_v32_settled_tpv_usd",
+        "incremental_recoverable_tpv_usd",
+        "est_incremental_mdr_usd"
+      ],
+      "elapsed_ms": 59.1,
+      "sample_rows": [
+        {
+          "merchant_tier": "Enterprise",
+          "legacy_txns": "13758",
+          "legacy_attempted_tpv_usd": "2558742.25",
+          "actual_settled_tpv_usd": "1914831.97",
+          "simulated_v32_settled_tpv_usd": "2252201.99",
+          "incremental_recoverable_tpv_usd": "337370.02",
+          "est_incremental_mdr_usd": "7031.62"
+        },
+        {
+          "merchant_tier": "Mid-Market",
+          "legacy_txns": "12005",
+          "legacy_attempted_tpv_usd": "2015359.54",
+          "actual_settled_tpv_usd": "1594557.99",
+          "simulated_v32_settled_tpv_usd": "1773917.15",
+          "incremental_recoverable_tpv_usd": "179359.16",
+          "est_incremental_mdr_usd": "3847.89"
+        },
+        {
+          "merchant_tier": "Small Business",
+          "legacy_txns": "3663",
+          "legacy_attempted_tpv_usd": "593185.23",
+          "actual_settled_tpv_usd": "459690.44",
+          "simulated_v32_settled_tpv_usd": "522120.96",
+          "incremental_recoverable_tpv_usd": "62430.52",
+          "est_incremental_mdr_usd": "1469.51"
+        }
+      ]
+    },
+    {
+      "id": "IQ11",
+      "title": "Time-to-Refund SLA Compliance (Share of Refunds Completed Within 24h / 48h / 72h)",
+      "row_count": 10,
+      "columns": [
+        "merchant_category",
+        "processed_refunds",
+        "median_hours",
+        "p90_hours",
+        "within_24h_pct",
+        "within_48h_pct",
+        "within_72h_pct"
+      ],
+      "elapsed_ms": 19.5,
+      "sample_rows": [
+        {
+          "merchant_category": "Groceries & Supermarkets",
+          "processed_refunds": "211",
+          "median_hours": "30.4",
+          "p90_hours": "76.2",
+          "within_24h_pct": "40.8",
+          "within_48h_pct": "71.6",
+          "within_72h_pct": "86.7"
+        },
+        {
+          "merchant_category": "Travel & Hospitality",
+          "processed_refunds": "780",
+          "median_hours": "29.6",
+          "p90_hours": "77.4",
+          "within_24h_pct": "40.4",
+          "within_48h_pct": "75.9",
+          "within_72h_pct": "87.8"
+        },
+        {
+          "merchant_category": "Healthcare & Pharmacy",
+          "processed_refunds": "83",
+          "median_hours": "29.5",
+          "p90_hours": "61.8",
+          "within_24h_pct": "44.6",
+          "within_48h_pct": "78.3",
+          "within_72h_pct": "90.4"
+        }
+      ]
+    },
+    {
+      "id": "IQ12",
+      "title": "Customer-Relative Spending Outlier Detection (Personal Z-Score vs Own History)",
+      "row_count": 20,
+      "columns": [
+        "transaction_id",
+        "customer_id",
+        "transaction_timestamp",
+        "amount",
+        "customer_hist_mean_usd",
+        "customer_hist_std_usd",
+        "personal_z_score",
+        "status"
+      ],
+      "elapsed_ms": 98.8,
+      "sample_rows": [
+        {
+          "transaction_id": "TXN-00127702",
+          "customer_id": "CUST-005114",
+          "transaction_timestamp": "2026-10-23 18:18:46",
+          "amount": "8980.72",
+          "customer_hist_mean_usd": "366.12",
+          "customer_hist_std_usd": "866.85",
+          "personal_z_score": "9.94",
+          "status": "SUCCESS"
+        },
+        {
+          "transaction_id": "TXN-00061808",
+          "customer_id": "CUST-005878",
+          "transaction_timestamp": "2026-05-27 21:18:55",
+          "amount": "5799.99",
+          "customer_hist_mean_usd": "279.98",
+          "customer_hist_std_usd": "602.18",
+          "personal_z_score": "9.17",
+          "status": "FAILED"
+        },
+        {
+          "transaction_id": "TXN-00018679",
+          "customer_id": "CUST-002932",
+          "transaction_timestamp": "2026-01-20 19:31:16",
+          "amount": "3326.83",
+          "customer_hist_mean_usd": "194.04",
+          "customer_hist_std_usd": "390.58",
+          "personal_z_score": "8.02",
+          "status": "SUCCESS"
+        }
+      ]
+    },
+    {
+      "id": "IQ13",
+      "title": "Top Failure Reason Shift During Peak Evening Hours vs Daytime (Conditional Pivot)",
+      "row_count": 8,
+      "columns": [
+        "failure_reason",
+        "daytime_fails",
+        "evening_fails",
+        "maintenance_fails",
+        "maint_share_pct",
+        "evening_share_pct"
+      ],
+      "elapsed_ms": 13.7,
+      "sample_rows": [
+        {
+          "failure_reason": "Bank Server Maintenance",
+          "daytime_fails": "466",
+          "evening_fails": "217",
+          "maintenance_fails": "295",
+          "maint_share_pct": "29.86",
+          "evening_share_pct": "4.71"
+        },
+        {
+          "failure_reason": "Issuer Bank Timeout",
+          "daytime_fails": "1909",
+          "evening_fails": "920",
+          "maintenance_fails": "210",
+          "maint_share_pct": "21.26",
+          "evening_share_pct": "19.97"
+        },
+        {
+          "failure_reason": "Insufficient Funds",
+          "daytime_fails": "2301",
+          "evening_fails": "1185",
+          "maintenance_fails": "170",
+          "maint_share_pct": "17.21",
+          "evening_share_pct": "25.72"
+        }
+      ]
+    },
+    {
+      "id": "IQ14",
+      "title": "End-to-End Settlement Efficiency: Transactions Reaching Final Status via Multi-Attempt Path",
+      "row_count": 7,
+      "columns": [
+        "status",
+        "experienced_timeout",
+        "txn_count",
+        "avg_attempts",
+        "avg_total_latency_ms",
+        "total_value_usd"
+      ],
+      "elapsed_ms": 106.3,
+      "sample_rows": [
+        {
+          "status": "FAILED",
+          "experienced_timeout": "False",
+          "txn_count": "9204",
+          "avg_attempts": "1.51",
+          "avg_total_latency_ms": "1090.1",
+          "total_value_usd": "1681782.10"
+        },
+        {
+          "status": "FAILED",
+          "experienced_timeout": "True",
+          "txn_count": "9832",
+          "avg_attempts": "2.41",
+          "avg_total_latency_ms": "3841.7",
+          "total_value_usd": "1819651.64"
+        },
+        {
+          "status": "PENDING",
+          "experienced_timeout": "False",
+          "txn_count": "690",
+          "avg_attempts": "1.00",
+          "avg_total_latency_ms": "452.0",
+          "total_value_usd": "120274.75"
+        }
+      ]
+    },
+    {
+      "id": "IQ15",
+      "title": "Herfindahl-Hirschman Index (HHI) of Merchant Concentration by Category",
+      "row_count": 10,
+      "columns": [
+        "merchant_category",
+        "active_merchants",
+        "category_settled_tpv_usd",
+        "top_merchant_share_pct",
+        "hhi_index",
+        "concentration_level"
+      ],
+      "elapsed_ms": 37.5,
+      "sample_rows": [
+        {
+          "merchant_category": "Fashion & Apparel",
+          "active_merchants": "110",
+          "category_settled_tpv_usd": "4114250.54",
+          "top_merchant_share_pct": "42.28",
+          "hhi_index": "2044.7",
+          "concentration_level": "Moderately Concentrated"
+        },
+        {
+          "merchant_category": "E-Commerce",
+          "active_merchants": "169",
+          "category_settled_tpv_usd": "3460699.62",
+          "top_merchant_share_pct": "23.68",
+          "hhi_index": "818.5",
+          "concentration_level": "Competitive / Diversified"
+        },
+        {
+          "merchant_category": "Groceries & Supermarkets",
+          "active_merchants": "123",
+          "category_settled_tpv_usd": "1414992.67",
+          "top_merchant_share_pct": "22.92",
+          "hhi_index": "798.3",
+          "concentration_level": "Competitive / Diversified"
+        }
+      ]
+    }
+  ]
+}

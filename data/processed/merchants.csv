@@ -1,0 +1,1001 @@
+merchant_id,merchant_name,merchant_category,merchant_tier,region,onboarding_date,mdr_rate_pct,settlement_cycle_days,gateway_version,is_active
+MERCH-0001,Vanguard Cloud,Digital Subscriptions,Small Business,West,2025-09-19,2.527,2,v2.8 Standard,True
+MERCH-0002,Beacon Goods,E-Commerce,Mid-Market,Northeast,2023-06-02,2.231,2,v3.2 Modern,True
+MERCH-0003,Clear Health,Healthcare & Pharmacy,Small Business,South,2022-08-17,1.924,2,v2.8 Standard,True
+MERCH-0004,Crest Express,Food Delivery,Small Business,Northeast,2025-04-28,2.793,2,v3.2 Modern,True
+MERCH-0005,Pacific Apparel,Fashion & Apparel,Small Business,Midwest,2021-02-02,2.569,2,v2.8 Standard,True
+MERCH-0006,Beacon Shop,E-Commerce,Mid-Market,South,2021-10-08,2.118,2,v2.8 Standard,True
+MERCH-0007,True Pass,Digital Subscriptions,Small Business,Northeast,2024-02-03,2.475,2,v2.8 Standard,True
+MERCH-0008,Elevate Labs,Electronics & Tech,Mid-Market,Midwest,2023-03-23,2.188,2,v3.2 Modern,True
+MERCH-0009,Urban Stays,Travel & Hospitality,Small Business,Northeast,2021-01-24,3.069,3,v2.8 Standard,True
+MERCH-0010,Vanguard Couture,Fashion & Apparel,Enterprise,West,2024-10-01,2.034,1,v3.2 Modern,True
+MERCH-0011,Lumen Table,Food Delivery,Small Business,Midwest,2025-02-08,2.769,3,v3.2 Modern,True
+MERCH-0012,Golden Direct,E-Commerce,Small Business,South,2024-01-22,2.255,2,v2.8 Standard,True
+MERCH-0013,Metro Tech,Electronics & Tech,Small Business,South,2024-06-18,2.598,2,v3.2 Modern,False
+MERCH-0014,Swift Water,Utilities & Bill Pay,Small Business,West,2021-09-17,1.528,3,v3.2 Modern,True
+MERCH-0015,Cloud Stream,Digital Subscriptions,Small Business,South,2021-08-10,2.8,2,v1.9 Legacy,True
+MERCH-0016,Direct Power,Utilities & Bill Pay,Small Business,Northeast,2024-05-29,1.762,3,v2.8 Standard,True
+MERCH-0017,Crest Systems,Electronics & Tech,Mid-Market,Southwest,2022-11-10,2.079,1,v2.8 Standard,True
+MERCH-0018,Swift Voyage,Travel & Hospitality,Small Business,Northeast,2023-08-29,3.04,2,v3.2 Modern,True
+MERCH-0019,True Goods,E-Commerce,Small Business,Midwest,2025-02-19,2.358,2,v2.8 Standard,True
+MERCH-0020,Golden Bazaar,E-Commerce,Small Business,South,2025-09-28,2.43,2,v2.8 Standard,True
+MERCH-0021,Civic Market,E-Commerce,Small Business,Midwest,2021-03-28,2.579,2,v2.8 Standard,True
+MERCH-0022,Pacific Wear,Fashion & Apparel,Mid-Market,Northeast,2024-02-04,2.378,1,v3.2 Modern,True
+MERCH-0023,Vanguard Couture #023,Fashion & Apparel,Small Business,South,2025-05-09,2.606,2,v3.2 Modern,True
+MERCH-0024,Cloud Kitchen,Food Delivery,Small Business,South,2022-07-24,2.726,3,v3.2 Modern,True
+MERCH-0025,NextGen Micro,Electronics & Tech,Small Business,Southwest,2023-09-28,2.847,2,v2.8 Standard,True
+MERCH-0026,Urban Shop,E-Commerce,Small Business,West,2023-08-21,2.621,2,v2.8 Standard,True
+MERCH-0027,Pulse Labs,Electronics & Tech,Mid-Market,Northeast,2024-09-03,2.21,2,v1.9 Legacy,True
+MERCH-0028,Lumen Stays,Travel & Hospitality,Small Business,South,2021-08-26,2.98,2,v3.2 Modern,True
+MERCH-0029,Elevate Grid,Utilities & Bill Pay,Small Business,West,2022-12-03,1.398,2,v3.2 Modern,True
+MERCH-0030,Crest Bazaar,E-Commerce,Small Business,Midwest,2024-08-23,2.595,2,v3.2 Modern,True
+MERCH-0031,Horizon Kitchen,Food Delivery,Small Business,Southwest,2023-03-22,2.743,2,v2.8 Standard,True
+MERCH-0032,Lumen Grocers,Groceries & Supermarkets,Small Business,West,2025-03-08,1.729,3,v2.8 Standard,True
+MERCH-0033,Omni Direct,E-Commerce,Small Business,Southwest,2022-04-26,2.517,3,v3.2 Modern,True
+MERCH-0034,BluePeak Resorts,Travel & Hospitality,Mid-Market,South,2023-11-10,2.747,2,v3.2 Modern,True
+MERCH-0035,Swift Mart,E-Commerce,Small Business,South,2025-05-28,2.713,2,v2.8 Standard,True
+MERCH-0036,Beacon Pantry,Groceries & Supermarkets,Small Business,Northeast,2023-10-07,1.631,2,v3.2 Modern,True
+MERCH-0037,Elevate Kitchen,Food Delivery,Small Business,South,2024-06-16,2.817,2,v2.8 Standard,True
+MERCH-0038,Apex Resorts,Travel & Hospitality,Small Business,Northeast,2021-07-14,3.063,2,v3.2 Modern,True
+MERCH-0039,Vertex Grocers,Groceries & Supermarkets,Enterprise,West,2022-03-22,1.098,1,v2.8 Standard,True
+MERCH-0040,Pulse Wear,Fashion & Apparel,Mid-Market,Midwest,2021-11-17,2.097,2,v1.9 Legacy,True
+MERCH-0041,Cloud Apparel,Fashion & Apparel,Mid-Market,Southwest,2025-01-13,2.195,1,v3.2 Modern,True
+MERCH-0042,Civic Market #042,Groceries & Supermarkets,Small Business,West,2025-09-04,1.874,2,v2.8 Standard,True
+MERCH-0043,Urban Resorts,Travel & Hospitality,Small Business,South,2025-11-09,3.012,3,v2.8 Standard,True
+MERCH-0044,Pacific Pass,Digital Subscriptions,Small Business,Northeast,2022-12-09,2.504,3,v2.8 Standard,True
+MERCH-0045,Core Foods,Groceries & Supermarkets,Small Business,Northeast,2022-02-17,1.672,3,v3.2 Modern,True
+MERCH-0046,Omni Cloud,Digital Subscriptions,Small Business,Northeast,2024-10-12,2.844,3,v2.8 Standard,True
+MERCH-0047,Metro Stays,Travel & Hospitality,Small Business,West,2022-11-19,3.123,2,v1.9 Legacy,True
+MERCH-0048,Bright Shop,E-Commerce,Small Business,Southwest,2025-05-08,2.586,2,v3.2 Modern,True
+MERCH-0049,Core Market,Groceries & Supermarkets,Small Business,South,2022-04-12,1.881,2,v2.8 Standard,True
+MERCH-0050,Omni Fresh,Groceries & Supermarkets,Small Business,South,2021-06-12,1.71,3,v3.2 Modern,True
+MERCH-0051,Metro Arena,Entertainment & Gaming,Small Business,South,2022-04-08,2.695,3,v2.8 Standard,True
+MERCH-0052,Vertex Power,Utilities & Bill Pay,Small Business,West,2025-05-04,1.374,2,v2.8 Standard,True
+MERCH-0053,Pacific Market,Groceries & Supermarkets,Enterprise,Northeast,2022-06-16,1.311,1,v3.2 Modern,True
+MERCH-0054,True Cloud,Digital Subscriptions,Small Business,Southwest,2021-11-01,2.55,3,v2.8 Standard,True
+MERCH-0055,Metro Stays #055,Travel & Hospitality,Enterprise,South,2024-01-17,2.578,1,v3.2 Modern,True
+MERCH-0056,Swift Resorts,Travel & Hospitality,Small Business,Northeast,2024-10-05,3.257,2,v2.8 Standard,True
+MERCH-0057,Vanguard Foods,Groceries & Supermarkets,Small Business,West,2023-07-08,1.811,3,v3.2 Modern,True
+MERCH-0058,Atlas Media,Digital Subscriptions,Small Business,Northeast,2022-04-24,2.631,3,v2.8 Standard,True
+MERCH-0059,Golden Games,Entertainment & Gaming,Mid-Market,Midwest,2025-06-09,2.484,1,v2.8 Standard,True
+MERCH-0060,Urban Water,Utilities & Bill Pay,Small Business,South,2025-02-18,1.363,2,v2.8 Standard,True
+MERCH-0061,Swift Bazaar,E-Commerce,Small Business,Northeast,2023-12-29,2.5,2,v2.8 Standard,True
+MERCH-0062,Atlas Foods,Groceries & Supermarkets,Small Business,Southwest,2023-03-27,1.632,3,v2.8 Standard,True
+MERCH-0063,NextGen Kitchen,Food Delivery,Small Business,West,2024-12-01,2.668,3,v2.8 Standard,True
+MERCH-0064,Civic Games,Entertainment & Gaming,Small Business,Midwest,2023-04-07,2.879,2,v2.8 Standard,True
+MERCH-0065,BluePeak Pass,Digital Subscriptions,Small Business,South,2023-12-02,2.631,3,v2.8 Standard,True
+MERCH-0066,Core Thread,Fashion & Apparel,Small Business,Southwest,2023-11-01,2.602,2,v2.8 Standard,True
+MERCH-0067,Elevate Kitchen #067,Food Delivery,Small Business,Southwest,2023-08-07,2.878,2,v2.8 Standard,True
+MERCH-0068,Civic Play,Entertainment & Gaming,Small Business,Northeast,2025-02-25,3.138,2,v3.2 Modern,True
+MERCH-0069,Summit Clinic,Healthcare & Pharmacy,Small Business,West,2023-01-12,2.031,2,v1.9 Legacy,True
+MERCH-0070,Atlas Thread,Fashion & Apparel,Small Business,Southwest,2022-06-17,2.379,2,v2.8 Standard,True
+MERCH-0071,Lumen Foods,Groceries & Supermarkets,Small Business,Midwest,2023-06-19,1.978,2,v3.2 Modern,True
+MERCH-0072,NextGen Apparel,Fashion & Apparel,Small Business,West,2025-10-08,2.507,2,v3.2 Modern,True
+MERCH-0073,BluePeak Media,Digital Subscriptions,Small Business,South,2023-05-21,2.622,3,v2.8 Standard,True
+MERCH-0074,Pacific Systems,Electronics & Tech,Small Business,Northeast,2025-01-25,2.487,3,v3.2 Modern,True
+MERCH-0075,Lumen Grocers #075,Groceries & Supermarkets,Small Business,Midwest,2025-04-17,2.053,2,v3.2 Modern,True
+MERCH-0076,Omni Foods,Groceries & Supermarkets,Small Business,Southwest,2022-11-19,1.953,2,v2.8 Standard,True
+MERCH-0077,Prime Style,Fashion & Apparel,Mid-Market,South,2023-07-24,2.14,2,v2.8 Standard,True
+MERCH-0078,Crest Health,Healthcare & Pharmacy,Small Business,Southwest,2021-02-18,1.869,2,v3.2 Modern,True
+MERCH-0079,Pacific Play,Entertainment & Gaming,Small Business,West,2022-12-07,2.612,2,v3.2 Modern,True
+MERCH-0080,True Foods,Groceries & Supermarkets,Small Business,Northeast,2021-11-09,1.876,3,v2.8 Standard,True
+MERCH-0081,Apex Water,Utilities & Bill Pay,Mid-Market,Northeast,2021-08-10,1.2,2,v2.8 Standard,True
+MERCH-0082,Vertex Power #082,Utilities & Bill Pay,Enterprise,Northeast,2023-09-18,1.005,1,v3.2 Modern,False
+MERCH-0083,Core Market #083,Groceries & Supermarkets,Mid-Market,Northeast,2024-01-25,1.498,2,v3.2 Modern,True
+MERCH-0084,Clear Market,E-Commerce,Small Business,West,2025-01-17,2.288,2,v2.8 Standard,True
+MERCH-0085,NextGen Pantry,Groceries & Supermarkets,Small Business,South,2023-10-13,1.96,2,v2.8 Standard,True
+MERCH-0086,Crest Table,Food Delivery,Small Business,Northeast,2025-08-07,2.677,3,v2.8 Standard,True
+MERCH-0087,Lumen Trips,Travel & Hospitality,Small Business,South,2022-02-21,2.93,3,v3.2 Modern,True
+MERCH-0088,Silver Mart,E-Commerce,Small Business,Northeast,2022-11-09,2.479,2,v2.8 Standard,True
+MERCH-0089,Civic Stays,Travel & Hospitality,Small Business,West,2025-05-08,3.039,3,v1.9 Legacy,True
+MERCH-0090,Harbor Water,Utilities & Bill Pay,Mid-Market,South,2021-03-15,1.338,2,v3.2 Modern,True
+MERCH-0091,Harbor Trips,Travel & Hospitality,Small Business,South,2024-05-02,2.808,3,v3.2 Modern,True
+MERCH-0092,Vanguard Hub,Digital Subscriptions,Small Business,Midwest,2024-06-09,2.671,3,v2.8 Standard,True
+MERCH-0093,Apex Bazaar,E-Commerce,Small Business,Northeast,2022-06-12,2.364,3,v2.8 Standard,True
+MERCH-0094,Golden Live,Entertainment & Gaming,Mid-Market,Midwest,2022-07-09,2.462,1,v3.2 Modern,True
+MERCH-0095,Harbor Foods,Groceries & Supermarkets,Small Business,Southwest,2023-08-30,1.769,2,v2.8 Standard,True
+MERCH-0096,Clear Stays,Travel & Hospitality,Small Business,Midwest,2023-11-24,2.904,3,v3.2 Modern,True
+MERCH-0097,Silver Live,Entertainment & Gaming,Mid-Market,West,2021-09-07,2.409,1,v1.9 Legacy,True
+MERCH-0098,Vertex Systems,Electronics & Tech,Small Business,Northeast,2022-12-16,2.748,2,v3.2 Modern,True
+MERCH-0099,Crest Micro,Electronics & Tech,Small Business,Northeast,2024-12-29,2.732,2,v3.2 Modern,True
+MERCH-0100,Atlas Pharma,Healthcare & Pharmacy,Small Business,Northeast,2024-01-30,2.051,2,v1.9 Legacy,True
+MERCH-0101,Atlas Couture,Fashion & Apparel,Small Business,Northeast,2021-08-27,2.532,2,v2.8 Standard,True
+MERCH-0102,Civic Shop,E-Commerce,Small Business,Midwest,2022-03-20,2.583,3,v3.2 Modern,True
+MERCH-0103,Nova Thread,Fashion & Apparel,Small Business,Northeast,2021-03-05,2.692,2,v2.8 Standard,True
+MERCH-0104,Summit Apparel,Fashion & Apparel,Small Business,West,2021-10-06,2.525,2,v2.8 Standard,True
+MERCH-0105,Lumen Market,E-Commerce,Small Business,Midwest,2021-04-12,2.494,2,v3.2 Modern,True
+MERCH-0106,Direct Table,Food Delivery,Mid-Market,Northeast,2021-10-31,2.355,2,v3.2 Modern,True
+MERCH-0107,Metro Media,Digital Subscriptions,Small Business,Northeast,2024-10-20,2.682,2,v2.8 Standard,True
+MERCH-0108,Harbor Games,Entertainment & Gaming,Small Business,West,2025-06-22,3.061,2,v2.8 Standard,True
+MERCH-0109,Clear Water,Utilities & Bill Pay,Small Business,Midwest,2025-06-18,1.646,2,v1.9 Legacy,True
+MERCH-0110,NextGen Water,Utilities & Bill Pay,Small Business,West,2025-03-24,1.633,2,v3.2 Modern,True
+MERCH-0111,Apex Direct,E-Commerce,Small Business,South,2021-02-19,2.333,2,v1.9 Legacy,True
+MERCH-0112,Swift Micro,Electronics & Tech,Small Business,Midwest,2025-02-26,2.501,3,v3.2 Modern,True
+MERCH-0113,Swift Grid,Utilities & Bill Pay,Small Business,West,2024-03-04,1.564,3,v3.2 Modern,True
+MERCH-0114,NextGen Shop,E-Commerce,Small Business,Northeast,2023-12-27,2.442,3,v2.8 Standard,True
+MERCH-0115,Civic Style,Fashion & Apparel,Mid-Market,Southwest,2021-06-06,2.397,2,v1.9 Legacy,True
+MERCH-0116,Vertex Pantry,Groceries & Supermarkets,Small Business,Northeast,2022-12-29,1.797,3,v3.2 Modern,True
+MERCH-0117,Beacon Water,Utilities & Bill Pay,Small Business,South,2022-06-04,1.335,2,v1.9 Legacy,True
+MERCH-0118,Silver Arena,Entertainment & Gaming,Small Business,Southwest,2022-02-04,2.737,3,v3.2 Modern,True
+MERCH-0119,Prime Tech,Electronics & Tech,Small Business,Southwest,2024-02-05,2.53,3,v3.2 Modern,True
+MERCH-0120,Harbor Grocers,Groceries & Supermarkets,Small Business,Northeast,2024-03-06,1.964,2,v3.2 Modern,True
+MERCH-0121,Urban Apparel,Fashion & Apparel,Small Business,Midwest,2021-07-27,2.811,2,v3.2 Modern,True
+MERCH-0122,True Goods #122,E-Commerce,Small Business,Northeast,2022-07-24,2.556,2,v2.8 Standard,True
+MERCH-0123,Golden Care,Healthcare & Pharmacy,Small Business,Midwest,2023-07-16,1.84,2,v2.8 Standard,True
+MERCH-0124,Prime Trips,Travel & Hospitality,Small Business,Midwest,2023-11-27,3.076,2,v2.8 Standard,True
+MERCH-0125,Vanguard Direct,E-Commerce,Mid-Market,South,2022-03-27,2.124,2,v2.8 Standard,True
+MERCH-0126,Lumen Foods #126,Groceries & Supermarkets,Small Business,South,2022-09-29,1.968,3,v2.8 Standard,True
+MERCH-0127,Silver Market,E-Commerce,Small Business,South,2022-11-16,2.292,3,v1.9 Legacy,True
+MERCH-0128,Golden Fresh,Groceries & Supermarkets,Enterprise,West,2021-01-26,1.252,1,v2.8 Standard,True
+MERCH-0129,Summit Games,Entertainment & Gaming,Small Business,Northeast,2024-06-02,2.742,3,v3.2 Modern,True
+MERCH-0130,Atlas Eats,Food Delivery,Small Business,West,2024-01-10,2.75,3,v2.8 Standard,False
+MERCH-0131,Elevate Hub,Digital Subscriptions,Small Business,West,2025-04-02,2.648,3,v3.2 Modern,True
+MERCH-0132,Metro Grocers,Groceries & Supermarkets,Mid-Market,South,2025-10-26,1.336,1,v3.2 Modern,True
+MERCH-0133,BluePeak Grocers,Groceries & Supermarkets,Mid-Market,Northeast,2024-06-05,1.443,2,v2.8 Standard,True
+MERCH-0134,Lumen Kitchen,Food Delivery,Small Business,Northeast,2023-04-23,2.515,3,v1.9 Legacy,True
+MERCH-0135,Silver Apparel,Fashion & Apparel,Small Business,South,2021-08-28,2.485,2,v2.8 Standard,True
+MERCH-0136,Direct Fresh,Groceries & Supermarkets,Mid-Market,Northeast,2021-09-28,1.383,2,v1.9 Legacy,True
+MERCH-0137,Prime Hub,Digital Subscriptions,Small Business,South,2021-06-29,2.598,3,v3.2 Modern,True
+MERCH-0138,Harbor Bites,Food Delivery,Small Business,South,2024-08-22,2.774,3,v3.2 Modern,True
+MERCH-0139,Atlas Bazaar,E-Commerce,Small Business,South,2023-02-23,2.62,2,v2.8 Standard,True
+MERCH-0140,Direct Energy,Utilities & Bill Pay,Small Business,South,2023-06-18,1.498,2,v2.8 Standard,True
+MERCH-0141,Civic Eats,Food Delivery,Small Business,Northeast,2025-02-06,2.801,2,v2.8 Standard,True
+MERCH-0142,Pacific Live,Entertainment & Gaming,Small Business,Midwest,2024-06-20,2.926,2,v3.2 Modern,True
+MERCH-0143,Atlas Thread #143,Fashion & Apparel,Small Business,Northeast,2023-08-26,2.702,2,v3.2 Modern,True
+MERCH-0144,Clear Stream,Digital Subscriptions,Enterprise,Midwest,2025-04-18,1.959,1,v3.2 Modern,True
+MERCH-0145,Prime Express,Food Delivery,Small Business,Midwest,2023-12-25,2.842,3,v3.2 Modern,True
+MERCH-0146,Pulse Grid,Utilities & Bill Pay,Small Business,Southwest,2022-05-10,1.59,2,v3.2 Modern,True
+MERCH-0147,Horizon Arena,Entertainment & Gaming,Small Business,Southwest,2025-02-12,2.692,2,v3.2 Modern,True
+MERCH-0148,NextGen Tech,Electronics & Tech,Small Business,South,2022-04-04,2.623,3,v3.2 Modern,True
+MERCH-0149,Golden Market,E-Commerce,Small Business,South,2021-01-24,2.55,2,v2.8 Standard,True
+MERCH-0150,Apex Bazaar #150,E-Commerce,Small Business,Northeast,2023-04-14,2.386,2,v3.2 Modern,True
+MERCH-0151,Core Goods,E-Commerce,Small Business,Midwest,2025-01-13,2.497,2,v2.8 Standard,True
+MERCH-0152,Vanguard Stream,Digital Subscriptions,Small Business,Northeast,2021-06-04,2.622,2,v3.2 Modern,True
+MERCH-0153,NextGen Pantry #153,Groceries & Supermarkets,Small Business,South,2025-01-21,1.701,2,v3.2 Modern,True
+MERCH-0154,Prime Foods,Groceries & Supermarkets,Small Business,South,2021-06-30,1.638,3,v3.2 Modern,True
+MERCH-0155,Bright Power,Utilities & Bill Pay,Small Business,Northeast,2024-11-18,1.61,2,v3.2 Modern,True
+MERCH-0156,Silver Pass,Digital Subscriptions,Small Business,Northeast,2023-06-25,2.523,2,v3.2 Modern,True
+MERCH-0157,Golden Play,Entertainment & Gaming,Small Business,West,2023-08-14,2.819,3,v1.9 Legacy,True
+MERCH-0158,Metro Airways,Travel & Hospitality,Mid-Market,Midwest,2022-12-05,2.616,2,v2.8 Standard,True
+MERCH-0159,BluePeak Health,Healthcare & Pharmacy,Small Business,Midwest,2025-01-18,1.982,2,v2.8 Standard,True
+MERCH-0160,Core Goods #160,E-Commerce,Small Business,West,2022-12-13,2.462,2,v3.2 Modern,True
+MERCH-0161,Cloud Telecom,Utilities & Bill Pay,Mid-Market,Southwest,2023-10-12,1.167,1,v3.2 Modern,True
+MERCH-0162,Nova Trips,Travel & Hospitality,Mid-Market,West,2024-02-20,2.777,1,v1.9 Legacy,True
+MERCH-0163,Harbor Couture,Fashion & Apparel,Mid-Market,West,2021-08-15,2.173,1,v2.8 Standard,True
+MERCH-0164,Pulse Labs #164,Electronics & Tech,Small Business,Southwest,2025-07-14,2.619,3,v3.2 Modern,True
+MERCH-0165,Clear Tech,Electronics & Tech,Small Business,Southwest,2022-01-05,2.731,2,v3.2 Modern,True
+MERCH-0166,Civic Thread,Fashion & Apparel,Small Business,West,2025-07-25,2.731,3,v3.2 Modern,True
+MERCH-0167,Summit Grocers,Groceries & Supermarkets,Small Business,West,2024-03-02,1.834,3,v3.2 Modern,True
+MERCH-0168,Pulse Health,Healthcare & Pharmacy,Small Business,Northeast,2022-12-18,2.044,2,v3.2 Modern,True
+MERCH-0169,Pacific Play #169,Entertainment & Gaming,Small Business,West,2025-06-13,2.79,3,v3.2 Modern,True
+MERCH-0170,Civic Wear,Fashion & Apparel,Mid-Market,Northeast,2024-03-01,2.265,1,v2.8 Standard,True
+MERCH-0171,BluePeak Trips,Travel & Hospitality,Enterprise,Midwest,2023-05-03,2.486,1,v2.8 Standard,True
+MERCH-0172,Bright Tech,Electronics & Tech,Small Business,West,2022-12-12,2.773,2,v2.8 Standard,True
+MERCH-0173,Beacon Fresh,Groceries & Supermarkets,Small Business,Northeast,2021-11-24,1.854,2,v3.2 Modern,True
+MERCH-0174,Silver Telecom,Utilities & Bill Pay,Small Business,Northeast,2024-08-18,1.252,2,v3.2 Modern,True
+MERCH-0175,Vertex Airways,Travel & Hospitality,Mid-Market,Southwest,2022-10-05,2.617,2,v3.2 Modern,True
+MERCH-0176,Swift Bazaar #176,E-Commerce,Small Business,Midwest,2023-06-18,2.579,2,v2.8 Standard,True
+MERCH-0177,Core Apparel,Fashion & Apparel,Small Business,Northeast,2021-01-01,2.668,2,v3.2 Modern,True
+MERCH-0178,Clear Style,Fashion & Apparel,Mid-Market,West,2021-08-12,2.417,1,v2.8 Standard,True
+MERCH-0179,Apex Style,Fashion & Apparel,Small Business,Southwest,2021-07-29,2.676,2,v3.2 Modern,True
+MERCH-0180,Nova Pantry,Groceries & Supermarkets,Small Business,Northeast,2023-09-01,1.672,2,v2.8 Standard,True
+MERCH-0181,Core Goods #181,E-Commerce,Small Business,South,2023-06-25,2.569,2,v2.8 Standard,True
+MERCH-0182,Direct Pharma,Healthcare & Pharmacy,Small Business,Midwest,2025-11-02,1.973,2,v3.2 Modern,True
+MERCH-0183,Apex Foods,Groceries & Supermarkets,Mid-Market,Midwest,2022-08-24,1.495,1,v3.2 Modern,True
+MERCH-0184,Golden Stream,Digital Subscriptions,Small Business,South,2022-04-29,2.575,2,v1.9 Legacy,True
+MERCH-0185,Bright Water,Utilities & Bill Pay,Mid-Market,Northeast,2023-07-16,0.95,2,v3.2 Modern,True
+MERCH-0186,Horizon Stream,Digital Subscriptions,Mid-Market,West,2024-09-29,2.163,1,v3.2 Modern,True
+MERCH-0187,Clear Water #187,Utilities & Bill Pay,Small Business,West,2023-08-11,1.446,2,v1.9 Legacy,True
+MERCH-0188,Vertex Direct,E-Commerce,Small Business,South,2022-05-25,2.449,3,v3.2 Modern,True
+MERCH-0189,Metro Fresh,Groceries & Supermarkets,Small Business,South,2022-09-23,1.867,2,v3.2 Modern,True
+MERCH-0190,Vanguard Wear,Fashion & Apparel,Small Business,Northeast,2024-07-16,2.496,2,v1.9 Legacy,True
+MERCH-0191,Clear Resorts,Travel & Hospitality,Enterprise,South,2024-11-18,2.485,1,v1.9 Legacy,True
+MERCH-0192,Cloud Table,Food Delivery,Small Business,Midwest,2023-04-25,2.766,2,v3.2 Modern,True
+MERCH-0193,Summit Mart,E-Commerce,Small Business,West,2023-11-01,2.477,2,v2.8 Standard,True
+MERCH-0194,Bright Eats,Food Delivery,Small Business,West,2024-06-25,2.863,3,v3.2 Modern,True
+MERCH-0195,Direct Foods,Groceries & Supermarkets,Small Business,West,2021-01-15,1.696,2,v2.8 Standard,True
+MERCH-0196,Direct Power #196,Utilities & Bill Pay,Small Business,Northeast,2025-01-23,1.555,2,v3.2 Modern,True
+MERCH-0197,Prime Systems,Electronics & Tech,Small Business,West,2023-02-01,2.497,3,v3.2 Modern,True
+MERCH-0198,Urban Shop #198,E-Commerce,Small Business,Northeast,2021-02-03,2.497,2,v3.2 Modern,True
+MERCH-0199,Vanguard Devices,Electronics & Tech,Small Business,West,2025-03-22,2.699,2,v2.8 Standard,True
+MERCH-0200,True Market,E-Commerce,Mid-Market,Northeast,2024-02-17,2.037,2,v3.2 Modern,True
+MERCH-0201,Vertex Systems #201,Electronics & Tech,Mid-Market,Northeast,2024-10-19,2.329,1,v1.9 Legacy,True
+MERCH-0202,BluePeak Direct,E-Commerce,Small Business,Southwest,2021-04-30,2.477,2,v2.8 Standard,True
+MERCH-0203,Bright Bites,Food Delivery,Small Business,South,2023-04-19,2.679,2,v2.8 Standard,True
+MERCH-0204,Omni Shop,E-Commerce,Mid-Market,Midwest,2025-08-16,2.003,2,v3.2 Modern,True
+MERCH-0205,Metro Telecom,Utilities & Bill Pay,Small Business,South,2022-10-28,1.402,3,v3.2 Modern,True
+MERCH-0206,Pulse Health #206,Healthcare & Pharmacy,Enterprise,Northeast,2023-07-09,1.456,1,v3.2 Modern,True
+MERCH-0207,Core Stream,Digital Subscriptions,Small Business,Southwest,2022-11-28,2.59,2,v2.8 Standard,True
+MERCH-0208,True Style,Fashion & Apparel,Small Business,Midwest,2022-06-03,2.446,2,v1.9 Legacy,True
+MERCH-0209,Nova Bazaar,E-Commerce,Small Business,West,2025-03-09,2.418,3,v2.8 Standard,True
+MERCH-0210,BluePeak Eats,Food Delivery,Mid-Market,West,2024-04-15,2.148,1,v3.2 Modern,True
+MERCH-0211,Pulse Eats,Food Delivery,Small Business,Southwest,2023-06-13,2.833,2,v3.2 Modern,True
+MERCH-0212,True Express,Food Delivery,Small Business,Midwest,2024-04-29,2.801,2,v2.8 Standard,True
+MERCH-0213,Omni Trips,Travel & Hospitality,Small Business,Northeast,2023-04-19,3.002,3,v2.8 Standard,True
+MERCH-0214,Crest Stream,Digital Subscriptions,Small Business,South,2023-03-27,2.646,2,v2.8 Standard,True
+MERCH-0215,Pacific Fresh,Groceries & Supermarkets,Small Business,Midwest,2023-09-13,1.779,3,v1.9 Legacy,True
+MERCH-0216,Pacific Foods,Groceries & Supermarkets,Small Business,Northeast,2025-05-22,1.819,2,v2.8 Standard,True
+MERCH-0217,NextGen Goods,E-Commerce,Mid-Market,West,2024-04-20,2.303,2,v3.2 Modern,True
+MERCH-0218,Nova Bites,Food Delivery,Small Business,South,2025-09-12,2.609,3,v3.2 Modern,True
+MERCH-0219,Metro Cloud,Digital Subscriptions,Small Business,West,2025-07-13,2.59,3,v2.8 Standard,True
+MERCH-0220,Bright Water #220,Utilities & Bill Pay,Small Business,Northeast,2023-03-28,1.603,2,v3.2 Modern,True
+MERCH-0221,Silver Express,Food Delivery,Small Business,South,2021-06-02,2.696,3,v3.2 Modern,True
+MERCH-0222,Cloud Apparel #222,Fashion & Apparel,Small Business,Midwest,2024-06-24,2.522,3,v3.2 Modern,True
+MERCH-0223,Harbor Cloud,Digital Subscriptions,Small Business,West,2023-05-26,2.543,2,v1.9 Legacy,True
+MERCH-0224,Horizon Market,Groceries & Supermarkets,Small Business,West,2021-01-13,2.097,2,v2.8 Standard,True
+MERCH-0225,Clear Direct,E-Commerce,Small Business,Northeast,2021-04-19,2.521,3,v2.8 Standard,True
+MERCH-0226,Elevate Foods,Groceries & Supermarkets,Small Business,West,2022-06-29,1.823,2,v3.2 Modern,True
+MERCH-0227,Nova Water,Utilities & Bill Pay,Small Business,Northeast,2022-08-21,1.628,3,v3.2 Modern,True
+MERCH-0228,Bright Market,Groceries & Supermarkets,Small Business,Northeast,2025-01-26,1.977,3,v3.2 Modern,True
+MERCH-0229,True Bites,Food Delivery,Small Business,Midwest,2023-10-23,2.839,2,v2.8 Standard,True
+MERCH-0230,Direct Couture,Fashion & Apparel,Mid-Market,South,2021-08-09,2.188,1,v1.9 Legacy,True
+MERCH-0231,Prime Style #231,Fashion & Apparel,Small Business,Northeast,2023-07-29,2.766,3,v3.2 Modern,True
+MERCH-0232,Harbor Water #232,Utilities & Bill Pay,Small Business,Southwest,2021-03-03,1.418,3,v1.9 Legacy,True
+MERCH-0233,Core Tickets,Entertainment & Gaming,Small Business,Northeast,2023-05-04,2.817,3,v2.8 Standard,True
+MERCH-0234,Omni Express,Food Delivery,Small Business,South,2024-05-03,2.523,2,v2.8 Standard,True
+MERCH-0235,Golden Health,Healthcare & Pharmacy,Small Business,South,2022-11-28,2.066,2,v3.2 Modern,True
+MERCH-0236,Vertex Arena,Entertainment & Gaming,Small Business,Southwest,2022-10-29,2.835,2,v3.2 Modern,True
+MERCH-0237,Pacific Arena,Entertainment & Gaming,Small Business,Midwest,2025-07-13,2.819,2,v2.8 Standard,True
+MERCH-0238,Direct Pass,Digital Subscriptions,Small Business,Northeast,2025-04-29,2.65,2,v3.2 Modern,True
+MERCH-0239,Cloud Arena,Entertainment & Gaming,Small Business,South,2023-06-29,2.837,2,v3.2 Modern,True
+MERCH-0240,Apex Mart,E-Commerce,Mid-Market,Northeast,2025-09-13,2.047,2,v3.2 Modern,True
+MERCH-0241,Pacific Bites,Food Delivery,Mid-Market,Northeast,2024-01-12,2.24,1,v1.9 Legacy,False
+MERCH-0242,Core Pharma,Healthcare & Pharmacy,Small Business,South,2022-09-08,1.993,2,v1.9 Legacy,True
+MERCH-0243,Apex Resorts #243,Travel & Hospitality,Enterprise,West,2021-09-09,2.247,1,v2.8 Standard,True
+MERCH-0244,Crest Market,Groceries & Supermarkets,Mid-Market,West,2025-09-27,1.398,2,v3.2 Modern,True
+MERCH-0245,Summit Pharma,Healthcare & Pharmacy,Small Business,West,2021-04-21,2.103,3,v3.2 Modern,True
+MERCH-0246,Clear Hub,Digital Subscriptions,Small Business,West,2024-05-22,2.536,2,v2.8 Standard,True
+MERCH-0247,Silver Telecom #247,Utilities & Bill Pay,Mid-Market,Northeast,2024-04-19,1.294,2,v1.9 Legacy,True
+MERCH-0248,Omni Table,Food Delivery,Mid-Market,South,2023-03-04,2.575,2,v2.8 Standard,True
+MERCH-0249,Metro Shop,E-Commerce,Small Business,Midwest,2024-11-30,2.513,3,v2.8 Standard,True
+MERCH-0250,Pacific Play #250,Entertainment & Gaming,Mid-Market,Midwest,2023-09-02,2.61,1,v2.8 Standard,True
+MERCH-0251,Cloud Market,Groceries & Supermarkets,Mid-Market,Northeast,2023-02-27,1.651,2,v1.9 Legacy,True
+MERCH-0252,Omni Stream,Digital Subscriptions,Small Business,West,2025-05-26,2.592,2,v3.2 Modern,True
+MERCH-0253,Pulse Kitchen,Food Delivery,Mid-Market,West,2021-08-20,2.271,2,v3.2 Modern,True
+MERCH-0254,Lumen Fresh,Groceries & Supermarkets,Small Business,Midwest,2021-06-25,1.728,2,v3.2 Modern,True
+MERCH-0255,True Trips,Travel & Hospitality,Small Business,Southwest,2021-06-30,2.967,2,v3.2 Modern,True
+MERCH-0256,Direct Micro,Electronics & Tech,Small Business,Southwest,2022-09-18,2.881,2,v1.9 Legacy,True
+MERCH-0257,Civic Pantry,Groceries & Supermarkets,Small Business,Southwest,2024-10-31,1.735,3,v2.8 Standard,True
+MERCH-0258,Summit Goods,E-Commerce,Mid-Market,Midwest,2022-11-13,2.175,2,v2.8 Standard,True
+MERCH-0259,Core Energy,Utilities & Bill Pay,Small Business,Northeast,2022-01-06,1.636,2,v3.2 Modern,True
+MERCH-0260,NextGen Grid,Utilities & Bill Pay,Small Business,South,2022-12-29,1.519,2,v3.2 Modern,True
+MERCH-0261,BluePeak Cloud,Digital Subscriptions,Mid-Market,Midwest,2022-03-13,2.312,1,v3.2 Modern,True
+MERCH-0262,Harbor Stays,Travel & Hospitality,Mid-Market,Southwest,2023-12-19,2.468,2,v3.2 Modern,True
+MERCH-0263,Core Eats,Food Delivery,Mid-Market,Northeast,2023-04-08,2.229,2,v2.8 Standard,True
+MERCH-0264,Direct Bazaar,E-Commerce,Small Business,South,2021-12-12,2.546,2,v2.8 Standard,True
+MERCH-0265,Golden Table,Food Delivery,Small Business,West,2024-04-04,2.789,2,v3.2 Modern,True
+MERCH-0266,Prime Grocers,Groceries & Supermarkets,Small Business,West,2023-10-31,1.909,2,v3.2 Modern,True
+MERCH-0267,Bright Goods,E-Commerce,Small Business,Northeast,2025-08-29,2.347,3,v3.2 Modern,True
+MERCH-0268,Direct Thread,Fashion & Apparel,Small Business,Southwest,2025-07-28,2.504,2,v3.2 Modern,True
+MERCH-0269,Elevate Market,Groceries & Supermarkets,Small Business,South,2023-02-01,1.665,3,v3.2 Modern,True
+MERCH-0270,Harbor Stream,Digital Subscriptions,Small Business,Southwest,2023-05-01,2.612,3,v2.8 Standard,True
+MERCH-0271,Core Voyage,Travel & Hospitality,Small Business,Northeast,2024-08-10,2.847,2,v3.2 Modern,True
+MERCH-0272,Beacon Energy,Utilities & Bill Pay,Small Business,West,2023-01-12,1.569,2,v2.8 Standard,True
+MERCH-0273,Omni Hub,Digital Subscriptions,Small Business,Northeast,2023-11-23,2.691,2,v3.2 Modern,True
+MERCH-0274,Crest Power,Utilities & Bill Pay,Mid-Market,Northeast,2021-07-29,1.069,1,v2.8 Standard,True
+MERCH-0275,Swift Eats,Food Delivery,Small Business,South,2022-11-20,2.916,3,v3.2 Modern,True
+MERCH-0276,Vanguard Table,Food Delivery,Enterprise,Southwest,2024-08-02,2.082,1,v1.9 Legacy,True
+MERCH-0277,Silver Foods,Groceries & Supermarkets,Small Business,Northeast,2025-09-11,1.782,2,v2.8 Standard,True
+MERCH-0278,Elevate Stays,Travel & Hospitality,Small Business,Midwest,2024-05-22,2.852,3,v2.8 Standard,True
+MERCH-0279,Summit Eats,Food Delivery,Small Business,Southwest,2021-06-25,2.664,2,v2.8 Standard,True
+MERCH-0280,Atlas Wear,Fashion & Apparel,Small Business,Northeast,2024-03-03,2.629,3,v3.2 Modern,True
+MERCH-0281,Lumen Market #281,E-Commerce,Mid-Market,Midwest,2021-11-23,2.078,1,v3.2 Modern,True
+MERCH-0282,Cloud Media,Digital Subscriptions,Enterprise,Southwest,2025-09-02,1.998,1,v3.2 Modern,True
+MERCH-0283,Vertex Style,Fashion & Apparel,Small Business,Midwest,2023-03-12,2.662,2,v3.2 Modern,True
+MERCH-0284,Swift Wear,Fashion & Apparel,Small Business,Northeast,2022-11-29,2.5,2,v2.8 Standard,True
+MERCH-0285,Beacon Systems,Electronics & Tech,Mid-Market,South,2024-05-30,2.252,2,v3.2 Modern,True
+MERCH-0286,Direct Eats,Food Delivery,Mid-Market,Midwest,2023-10-06,2.175,2,v3.2 Modern,True
+MERCH-0287,Summit Systems,Electronics & Tech,Small Business,Midwest,2022-10-10,2.73,2,v2.8 Standard,True
+MERCH-0288,Horizon Style,Fashion & Apparel,Enterprise,Midwest,2025-05-31,2.059,1,v1.9 Legacy,True
+MERCH-0289,Silver Telecom #289,Utilities & Bill Pay,Small Business,Southwest,2024-02-02,1.544,3,v3.2 Modern,True
+MERCH-0290,NextGen Kitchen #290,Food Delivery,Small Business,Southwest,2024-07-23,2.793,2,v3.2 Modern,True
+MERCH-0291,Civic Direct,E-Commerce,Small Business,West,2023-05-30,2.442,2,v2.8 Standard,True
+MERCH-0292,Pulse Power,Utilities & Bill Pay,Mid-Market,Southwest,2024-02-21,1.101,2,v3.2 Modern,True
+MERCH-0293,Bright Market #293,E-Commerce,Small Business,Midwest,2025-10-17,2.716,2,v2.8 Standard,True
+MERCH-0294,Beacon Table,Food Delivery,Small Business,Southwest,2024-03-18,2.614,2,v2.8 Standard,True
+MERCH-0295,Prime Stream,Digital Subscriptions,Small Business,South,2022-11-08,2.449,2,v2.8 Standard,True
+MERCH-0296,Metro Foods,Groceries & Supermarkets,Small Business,Southwest,2022-05-03,1.704,3,v3.2 Modern,False
+MERCH-0297,Pacific Pantry,Groceries & Supermarkets,Small Business,Southwest,2025-04-19,1.865,3,v3.2 Modern,True
+MERCH-0298,Atlas Hub,Digital Subscriptions,Small Business,Midwest,2021-06-25,2.77,3,v2.8 Standard,True
+MERCH-0299,Golden Mart,E-Commerce,Small Business,Midwest,2024-08-27,2.609,3,v3.2 Modern,True
+MERCH-0300,Vertex Thread,Fashion & Apparel,Small Business,West,2021-03-14,2.481,2,v3.2 Modern,True
+MERCH-0301,Urban Thread,Fashion & Apparel,Enterprise,West,2021-06-23,1.891,1,v3.2 Modern,True
+MERCH-0302,Silver Thread,Fashion & Apparel,Small Business,Midwest,2024-03-27,2.588,2,v2.8 Standard,True
+MERCH-0303,Civic Market #303,E-Commerce,Mid-Market,Midwest,2022-11-09,2.122,2,v2.8 Standard,True
+MERCH-0304,Harbor Mart,E-Commerce,Small Business,South,2023-05-13,2.533,3,v1.9 Legacy,True
+MERCH-0305,Crest Goods,E-Commerce,Enterprise,Northeast,2024-08-14,1.753,1,v2.8 Standard,True
+MERCH-0306,Silver Wear,Fashion & Apparel,Small Business,West,2025-04-27,2.534,3,v2.8 Standard,True
+MERCH-0307,Golden Games #307,Entertainment & Gaming,Mid-Market,South,2024-03-24,2.585,2,v2.8 Standard,True
+MERCH-0308,BluePeak Bazaar,E-Commerce,Mid-Market,South,2021-02-17,2.27,1,v2.8 Standard,True
+MERCH-0309,Bright Goods #309,E-Commerce,Enterprise,Midwest,2022-05-26,1.851,1,v3.2 Modern,True
+MERCH-0310,Swift Bites,Food Delivery,Small Business,West,2024-02-02,2.729,3,v3.2 Modern,True
+MERCH-0311,Silver Pantry,Groceries & Supermarkets,Small Business,Northeast,2023-05-22,1.608,2,v2.8 Standard,True
+MERCH-0312,Metro Bazaar,E-Commerce,Small Business,Northeast,2021-11-08,2.652,2,v3.2 Modern,True
+MERCH-0313,Metro Bazaar #313,E-Commerce,Mid-Market,Northeast,2025-05-09,2.141,1,v2.8 Standard,True
+MERCH-0314,Pacific Tech,Electronics & Tech,Mid-Market,West,2023-03-08,2.202,1,v3.2 Modern,True
+MERCH-0315,Clear Stream #315,Digital Subscriptions,Small Business,South,2024-12-18,2.498,2,v3.2 Modern,True
+MERCH-0316,True Express #316,Food Delivery,Small Business,West,2025-02-16,2.595,2,v3.2 Modern,True
+MERCH-0317,Harbor Fresh,Groceries & Supermarkets,Mid-Market,Southwest,2022-07-03,1.396,1,v3.2 Modern,True
+MERCH-0318,Bright Trips,Travel & Hospitality,Small Business,South,2022-12-05,2.939,3,v2.8 Standard,True
+MERCH-0319,True Cloud #319,Digital Subscriptions,Mid-Market,Midwest,2024-05-26,2.171,2,v3.2 Modern,True
+MERCH-0320,Civic Bites,Food Delivery,Small Business,South,2023-06-30,2.687,2,v3.2 Modern,True
+MERCH-0321,Golden Direct #321,E-Commerce,Mid-Market,Northeast,2024-09-25,2.05,1,v3.2 Modern,True
+MERCH-0322,Urban Thread #322,Fashion & Apparel,Mid-Market,Northeast,2024-10-09,2.096,2,v2.8 Standard,True
+MERCH-0323,Bright Direct,E-Commerce,Mid-Market,Northeast,2021-12-31,2.159,2,v3.2 Modern,True
+MERCH-0324,Cloud Live,Entertainment & Gaming,Small Business,Southwest,2021-02-02,2.622,2,v2.8 Standard,True
+MERCH-0325,Civic Stream,Digital Subscriptions,Enterprise,Southwest,2023-08-19,2.195,1,v1.9 Legacy,True
+MERCH-0326,Harbor Resorts,Travel & Hospitality,Small Business,Southwest,2021-01-12,2.885,2,v2.8 Standard,True
+MERCH-0327,Vanguard Market,Groceries & Supermarkets,Small Business,Midwest,2024-12-16,1.859,2,v3.2 Modern,True
+MERCH-0328,Direct Micro #328,Electronics & Tech,Mid-Market,West,2024-10-05,2.266,2,v2.8 Standard,True
+MERCH-0329,Apex Water #329,Utilities & Bill Pay,Small Business,Midwest,2024-08-18,1.415,3,v2.8 Standard,True
+MERCH-0330,Vertex Mart,E-Commerce,Small Business,Northeast,2022-12-19,2.531,2,v3.2 Modern,True
+MERCH-0331,Bright Games,Entertainment & Gaming,Small Business,Northeast,2022-07-02,2.821,2,v3.2 Modern,True
+MERCH-0332,Horizon Systems,Electronics & Tech,Mid-Market,Northeast,2025-02-15,2.34,2,v3.2 Modern,True
+MERCH-0333,True Med,Healthcare & Pharmacy,Mid-Market,Northeast,2025-03-20,1.762,1,v3.2 Modern,True
+MERCH-0334,Metro Pantry,Groceries & Supermarkets,Small Business,West,2024-12-15,1.87,2,v3.2 Modern,True
+MERCH-0335,Pulse Bites,Food Delivery,Small Business,West,2023-02-17,2.621,2,v3.2 Modern,True
+MERCH-0336,Bright Express,Food Delivery,Small Business,Northeast,2024-09-03,2.897,2,v1.9 Legacy,True
+MERCH-0337,Direct Foods #337,Groceries & Supermarkets,Mid-Market,South,2021-01-31,1.535,2,v1.9 Legacy,True
+MERCH-0338,BluePeak Live,Entertainment & Gaming,Small Business,Southwest,2025-09-23,2.994,2,v3.2 Modern,True
+MERCH-0339,Summit Eats #339,Food Delivery,Small Business,West,2021-03-12,2.699,3,v2.8 Standard,True
+MERCH-0340,Lumen Table #340,Food Delivery,Mid-Market,West,2023-07-19,2.466,1,v3.2 Modern,True
+MERCH-0341,Lumen Resorts,Travel & Hospitality,Small Business,Midwest,2025-11-02,2.856,2,v1.9 Legacy,True
+MERCH-0342,Elevate Thread,Fashion & Apparel,Small Business,Midwest,2021-10-11,2.804,2,v3.2 Modern,True
+MERCH-0343,Urban Bites,Food Delivery,Enterprise,West,2024-12-22,1.969,1,v3.2 Modern,True
+MERCH-0344,Urban Thread #344,Fashion & Apparel,Small Business,Midwest,2022-10-25,2.696,2,v2.8 Standard,True
+MERCH-0345,Clear Apparel,Fashion & Apparel,Small Business,South,2022-08-21,2.756,3,v3.2 Modern,True
+MERCH-0346,Direct Kitchen,Food Delivery,Small Business,Northeast,2025-04-25,2.632,2,v2.8 Standard,True
+MERCH-0347,Nova Stream,Digital Subscriptions,Small Business,South,2025-06-12,2.728,2,v3.2 Modern,True
+MERCH-0348,Urban Pass,Digital Subscriptions,Small Business,Northeast,2024-03-22,2.547,3,v2.8 Standard,True
+MERCH-0349,Atlas Express,Food Delivery,Small Business,Northeast,2022-01-01,2.596,2,v3.2 Modern,True
+MERCH-0350,Direct Thread #350,Fashion & Apparel,Small Business,South,2023-12-05,2.648,3,v2.8 Standard,True
+MERCH-0351,Crest Pass,Digital Subscriptions,Small Business,Northeast,2023-07-30,2.61,2,v3.2 Modern,True
+MERCH-0352,Summit Devices,Electronics & Tech,Enterprise,Northeast,2021-04-13,2.047,1,v3.2 Modern,True
+MERCH-0353,Pacific Micro,Electronics & Tech,Small Business,Southwest,2023-11-24,2.489,2,v3.2 Modern,True
+MERCH-0354,Clear Market #354,Groceries & Supermarkets,Small Business,Northeast,2024-06-06,1.773,2,v3.2 Modern,True
+MERCH-0355,Apex Hub,Digital Subscriptions,Enterprise,Northeast,2022-08-23,1.983,1,v1.9 Legacy,True
+MERCH-0356,Vertex Tickets,Entertainment & Gaming,Small Business,South,2024-04-13,2.806,2,v2.8 Standard,True
+MERCH-0357,Core Clinic,Healthcare & Pharmacy,Small Business,West,2021-02-04,2.043,3,v2.8 Standard,True
+MERCH-0358,NextGen Resorts,Travel & Hospitality,Small Business,South,2024-11-02,3.018,3,v2.8 Standard,True
+MERCH-0359,Omni Grid,Utilities & Bill Pay,Small Business,Midwest,2025-04-27,1.473,2,v1.9 Legacy,True
+MERCH-0360,Prime Stream #360,Digital Subscriptions,Mid-Market,South,2024-09-12,2.306,1,v3.2 Modern,True
+MERCH-0361,Horizon Bites,Food Delivery,Mid-Market,West,2025-06-23,2.231,1,v2.8 Standard,True
+MERCH-0362,Clear Kitchen,Food Delivery,Small Business,Southwest,2023-01-15,2.638,3,v1.9 Legacy,True
+MERCH-0363,True Trips #363,Travel & Hospitality,Mid-Market,Midwest,2025-10-11,2.571,1,v2.8 Standard,True
+MERCH-0364,Civic Apparel,Fashion & Apparel,Small Business,Southwest,2021-07-29,2.733,3,v2.8 Standard,True
+MERCH-0365,Swift Devices,Electronics & Tech,Small Business,Midwest,2023-07-05,2.71,2,v3.2 Modern,True
+MERCH-0366,Horizon Mart,E-Commerce,Small Business,Southwest,2022-03-28,2.467,2,v3.2 Modern,True
+MERCH-0367,True Shop,E-Commerce,Small Business,Southwest,2021-01-07,2.567,2,v3.2 Modern,True
+MERCH-0368,Omni Goods,E-Commerce,Small Business,Northeast,2022-05-19,2.378,2,v2.8 Standard,True
+MERCH-0369,Bright Games #369,Entertainment & Gaming,Mid-Market,Southwest,2021-06-13,2.578,2,v2.8 Standard,True
+MERCH-0370,Horizon Goods,E-Commerce,Small Business,Northeast,2025-08-28,2.419,2,v2.8 Standard,True
+MERCH-0371,Lumen Airways,Travel & Hospitality,Small Business,Southwest,2022-08-09,3.067,2,v2.8 Standard,True
+MERCH-0372,Elevate Media,Digital Subscriptions,Small Business,Midwest,2022-09-04,2.618,3,v1.9 Legacy,True
+MERCH-0373,Crest Med,Healthcare & Pharmacy,Small Business,Midwest,2025-07-14,2.025,3,v3.2 Modern,True
+MERCH-0374,Lumen Express,Food Delivery,Small Business,West,2021-08-07,2.584,3,v3.2 Modern,True
+MERCH-0375,Horizon Fresh,Groceries & Supermarkets,Small Business,Northeast,2023-01-05,1.771,2,v3.2 Modern,True
+MERCH-0376,Civic Goods,E-Commerce,Small Business,West,2025-09-11,2.527,2,v2.8 Standard,True
+MERCH-0377,Apex Goods,E-Commerce,Small Business,Northeast,2025-11-05,2.567,2,v1.9 Legacy,True
+MERCH-0378,Pulse Mart,E-Commerce,Small Business,Southwest,2024-08-12,2.451,2,v3.2 Modern,True
+MERCH-0379,Silver Devices,Electronics & Tech,Small Business,Northeast,2022-07-21,2.552,2,v1.9 Legacy,True
+MERCH-0380,True Bazaar,E-Commerce,Small Business,Southwest,2022-09-20,2.549,2,v2.8 Standard,True
+MERCH-0381,Golden Media,Digital Subscriptions,Small Business,South,2021-03-20,2.622,3,v3.2 Modern,True
+MERCH-0382,Swift Arena,Entertainment & Gaming,Small Business,West,2021-01-12,2.781,3,v3.2 Modern,True
+MERCH-0383,Bright Water #383,Utilities & Bill Pay,Small Business,Northeast,2021-02-16,1.388,3,v1.9 Legacy,True
+MERCH-0384,Atlas Wear #384,Fashion & Apparel,Mid-Market,Northeast,2021-01-08,2.045,1,v2.8 Standard,True
+MERCH-0385,NextGen Stays,Travel & Hospitality,Mid-Market,Northeast,2024-04-05,2.747,1,v3.2 Modern,True
+MERCH-0386,Prime Resorts,Travel & Hospitality,Small Business,South,2023-03-27,2.875,2,v3.2 Modern,True
+MERCH-0387,Pulse Mart #387,E-Commerce,Small Business,Northeast,2022-08-08,2.687,2,v3.2 Modern,True
+MERCH-0388,Cloud Stream #388,Digital Subscriptions,Small Business,Northeast,2025-03-18,2.491,2,v3.2 Modern,True
+MERCH-0389,Elevate Med,Healthcare & Pharmacy,Mid-Market,Southwest,2021-04-27,1.678,1,v2.8 Standard,True
+MERCH-0390,Vertex Foods,Groceries & Supermarkets,Small Business,Northeast,2024-03-05,1.769,2,v2.8 Standard,True
+MERCH-0391,Pacific Media,Digital Subscriptions,Mid-Market,South,2022-02-21,2.252,2,v1.9 Legacy,True
+MERCH-0392,True Trips #392,Travel & Hospitality,Enterprise,South,2021-03-18,2.357,1,v1.9 Legacy,True
+MERCH-0393,Elevate Apparel,Fashion & Apparel,Small Business,West,2023-06-27,2.522,3,v2.8 Standard,True
+MERCH-0394,Civic Market #394,E-Commerce,Small Business,South,2021-10-09,2.448,3,v1.9 Legacy,True
+MERCH-0395,Pulse Bites #395,Food Delivery,Small Business,West,2023-02-21,2.704,2,v3.2 Modern,True
+MERCH-0396,Silver Stays,Travel & Hospitality,Small Business,West,2024-07-16,2.925,2,v1.9 Legacy,True
+MERCH-0397,Cloud Airways,Travel & Hospitality,Small Business,Midwest,2023-11-19,2.905,2,v3.2 Modern,True
+MERCH-0398,Vertex Eats,Food Delivery,Small Business,Midwest,2023-03-01,2.715,3,v3.2 Modern,True
+MERCH-0399,Vertex Kitchen,Food Delivery,Small Business,Northeast,2022-01-22,2.685,3,v3.2 Modern,True
+MERCH-0400,Horizon Kitchen #400,Food Delivery,Small Business,West,2024-06-23,2.65,2,v3.2 Modern,True
+MERCH-0401,True Pantry,Groceries & Supermarkets,Small Business,Southwest,2022-10-09,1.903,3,v2.8 Standard,True
+MERCH-0402,NextGen Goods #402,E-Commerce,Small Business,Southwest,2025-05-26,2.689,3,v3.2 Modern,True
+MERCH-0403,Harbor Tickets,Entertainment & Gaming,Small Business,Northeast,2024-10-20,2.873,3,v3.2 Modern,True
+MERCH-0404,Pacific Telecom,Utilities & Bill Pay,Small Business,South,2024-07-29,1.36,3,v2.8 Standard,True
+MERCH-0405,Beacon Care,Healthcare & Pharmacy,Small Business,Northeast,2023-12-18,1.989,3,v3.2 Modern,True
+MERCH-0406,True Eats,Food Delivery,Small Business,Northeast,2024-03-13,2.683,2,v3.2 Modern,True
+MERCH-0407,Vertex Apparel,Fashion & Apparel,Small Business,South,2023-06-17,2.808,2,v1.9 Legacy,True
+MERCH-0408,Crest Health #408,Healthcare & Pharmacy,Small Business,Northeast,2025-02-11,2.076,2,v2.8 Standard,True
+MERCH-0409,Lumen Couture,Fashion & Apparel,Small Business,West,2024-11-27,2.566,2,v2.8 Standard,True
+MERCH-0410,Golden Health #410,Healthcare & Pharmacy,Mid-Market,Midwest,2023-02-25,1.883,1,v3.2 Modern,True
+MERCH-0411,Crest Labs,Electronics & Tech,Mid-Market,West,2023-07-28,2.395,1,v1.9 Legacy,True
+MERCH-0412,Pulse Pass,Digital Subscriptions,Small Business,Northeast,2024-02-26,2.516,2,v3.2 Modern,True
+MERCH-0413,Silver Pharma,Healthcare & Pharmacy,Small Business,Southwest,2023-07-20,2.148,2,v2.8 Standard,True
+MERCH-0414,Omni Express #414,Food Delivery,Enterprise,South,2024-12-21,2.038,1,v3.2 Modern,True
+MERCH-0415,Prime Market,E-Commerce,Small Business,West,2024-05-13,2.456,2,v3.2 Modern,True
+MERCH-0416,Prime Bites,Food Delivery,Mid-Market,Northeast,2025-03-17,2.45,1,v2.8 Standard,True
+MERCH-0417,Horizon Care,Healthcare & Pharmacy,Small Business,West,2023-11-30,2.142,2,v1.9 Legacy,True
+MERCH-0418,NextGen Mart,E-Commerce,Small Business,Southwest,2022-10-26,2.345,2,v3.2 Modern,True
+MERCH-0419,Prime Play,Entertainment & Gaming,Small Business,Midwest,2021-09-04,2.862,2,v2.8 Standard,True
+MERCH-0420,Vertex Telecom,Utilities & Bill Pay,Enterprise,South,2022-08-22,0.958,1,v3.2 Modern,True
+MERCH-0421,Horizon Health,Healthcare & Pharmacy,Small Business,West,2025-02-11,2.061,3,v2.8 Standard,True
+MERCH-0422,Clear Energy,Utilities & Bill Pay,Small Business,Midwest,2022-01-17,1.565,2,v3.2 Modern,True
+MERCH-0423,Omni Play,Entertainment & Gaming,Small Business,Midwest,2021-09-08,2.852,2,v2.8 Standard,True
+MERCH-0424,Civic Couture,Fashion & Apparel,Small Business,South,2025-03-23,2.678,3,v2.8 Standard,True
+MERCH-0425,Bright Pharma,Healthcare & Pharmacy,Small Business,West,2024-07-10,2.077,2,v2.8 Standard,True
+MERCH-0426,Pacific Live #426,Entertainment & Gaming,Small Business,Midwest,2023-10-26,2.742,2,v1.9 Legacy,True
+MERCH-0427,True Live,Entertainment & Gaming,Small Business,Northeast,2025-02-07,2.83,3,v2.8 Standard,True
+MERCH-0428,Civic Resorts,Travel & Hospitality,Small Business,Southwest,2023-10-14,2.792,3,v3.2 Modern,True
+MERCH-0429,Swift Express,Food Delivery,Small Business,Midwest,2022-03-31,2.725,2,v2.8 Standard,True
+MERCH-0430,Core Cloud,Digital Subscriptions,Small Business,Northeast,2022-03-07,2.758,3,v3.2 Modern,True
+MERCH-0431,Beacon Foods,Groceries & Supermarkets,Small Business,West,2022-11-11,1.842,2,v3.2 Modern,True
+MERCH-0432,Omni Resorts,Travel & Hospitality,Small Business,Southwest,2022-09-22,3.303,2,v2.8 Standard,True
+MERCH-0433,BluePeak Direct #433,E-Commerce,Mid-Market,Southwest,2022-03-03,1.966,2,v2.8 Standard,True
+MERCH-0434,Summit Table,Food Delivery,Small Business,South,2021-05-21,2.778,3,v1.9 Legacy,True
+MERCH-0435,Horizon Devices,Electronics & Tech,Small Business,West,2021-01-22,2.675,2,v3.2 Modern,True
+MERCH-0436,Omni Shop #436,E-Commerce,Enterprise,Midwest,2022-07-18,2.004,1,v3.2 Modern,True
+MERCH-0437,Civic Wear #437,Fashion & Apparel,Small Business,Northeast,2024-06-07,2.717,2,v3.2 Modern,True
+MERCH-0438,Pulse Goods,E-Commerce,Mid-Market,Midwest,2025-09-29,2.164,2,v2.8 Standard,True
+MERCH-0439,True Grocers,Groceries & Supermarkets,Small Business,West,2021-10-16,1.696,2,v2.8 Standard,True
+MERCH-0440,Elevate Style,Fashion & Apparel,Small Business,South,2023-12-22,2.467,2,v3.2 Modern,True
+MERCH-0441,Nova Games,Entertainment & Gaming,Enterprise,Southwest,2024-11-08,2.169,1,v3.2 Modern,True
+MERCH-0442,Summit Goods #442,E-Commerce,Small Business,South,2024-04-23,2.426,3,v3.2 Modern,True
+MERCH-0443,Swift Arena #443,Entertainment & Gaming,Enterprise,Southwest,2024-04-06,2.409,1,v1.9 Legacy,True
+MERCH-0444,True Tickets,Entertainment & Gaming,Small Business,Midwest,2023-12-29,2.948,2,v2.8 Standard,True
+MERCH-0445,Nova Water #445,Utilities & Bill Pay,Small Business,South,2025-02-28,1.612,2,v2.8 Standard,True
+MERCH-0446,Summit Arena,Entertainment & Gaming,Small Business,Midwest,2024-03-12,2.784,3,v2.8 Standard,True
+MERCH-0447,Core Telecom,Utilities & Bill Pay,Mid-Market,Southwest,2025-11-06,1.261,2,v3.2 Modern,True
+MERCH-0448,Silver Bazaar,E-Commerce,Small Business,Midwest,2025-06-07,2.325,2,v2.8 Standard,True
+MERCH-0449,Omni Fresh #449,Groceries & Supermarkets,Small Business,Southwest,2025-01-14,1.631,3,v3.2 Modern,True
+MERCH-0450,Apex Kitchen,Food Delivery,Mid-Market,West,2025-07-08,2.301,2,v1.9 Legacy,True
+MERCH-0451,Pacific Eats,Food Delivery,Small Business,West,2022-07-13,2.795,2,v1.9 Legacy,True
+MERCH-0452,Beacon Systems #452,Electronics & Tech,Small Business,Northeast,2021-03-17,2.585,3,v3.2 Modern,True
+MERCH-0453,Golden Pantry,Groceries & Supermarkets,Small Business,Southwest,2022-03-10,1.735,2,v3.2 Modern,True
+MERCH-0454,Crest Pharma,Healthcare & Pharmacy,Enterprise,Southwest,2022-04-23,1.457,1,v3.2 Modern,True
+MERCH-0455,Bright Power #455,Utilities & Bill Pay,Small Business,Midwest,2024-06-20,1.569,2,v3.2 Modern,True
+MERCH-0456,Vanguard Hub #456,Digital Subscriptions,Mid-Market,Midwest,2021-11-06,2.135,2,v2.8 Standard,True
+MERCH-0457,Cloud Micro,Electronics & Tech,Small Business,Northeast,2025-05-02,2.694,2,v2.8 Standard,True
+MERCH-0458,Prime Care,Healthcare & Pharmacy,Small Business,West,2025-06-06,1.939,3,v3.2 Modern,True
+MERCH-0459,Crest Kitchen,Food Delivery,Mid-Market,South,2022-12-17,2.194,2,v1.9 Legacy,True
+MERCH-0460,Pulse Micro,Electronics & Tech,Small Business,South,2024-11-16,2.452,3,v2.8 Standard,True
+MERCH-0461,Silver Mart #461,E-Commerce,Small Business,Northeast,2023-02-17,2.497,2,v3.2 Modern,True
+MERCH-0462,Apex Clinic,Healthcare & Pharmacy,Mid-Market,Northeast,2025-07-12,1.801,1,v2.8 Standard,True
+MERCH-0463,Pulse Health #463,Healthcare & Pharmacy,Small Business,West,2022-10-26,2.043,3,v2.8 Standard,True
+MERCH-0464,Horizon Apparel,Fashion & Apparel,Mid-Market,Northeast,2021-03-10,2.303,2,v3.2 Modern,True
+MERCH-0465,Core Market #465,Groceries & Supermarkets,Small Business,Southwest,2021-02-26,1.795,2,v3.2 Modern,True
+MERCH-0466,Omni Goods #466,E-Commerce,Mid-Market,West,2023-12-14,2.229,1,v2.8 Standard,True
+MERCH-0467,Apex Apparel,Fashion & Apparel,Mid-Market,South,2023-11-28,2.261,1,v3.2 Modern,True
+MERCH-0468,Swift Express #468,Food Delivery,Small Business,South,2021-03-28,2.724,3,v2.8 Standard,True
+MERCH-0469,Lumen Cloud,Digital Subscriptions,Small Business,Northeast,2024-10-09,2.432,2,v2.8 Standard,True
+MERCH-0470,Elevate Couture,Fashion & Apparel,Small Business,Northeast,2021-11-03,2.533,3,v3.2 Modern,True
+MERCH-0471,BluePeak Micro,Electronics & Tech,Small Business,West,2025-06-05,2.487,2,v2.8 Standard,True
+MERCH-0472,Summit Fresh,Groceries & Supermarkets,Small Business,Northeast,2024-12-29,1.624,2,v1.9 Legacy,True
+MERCH-0473,Atlas Direct,E-Commerce,Small Business,South,2024-05-14,2.585,3,v3.2 Modern,True
+MERCH-0474,Elevate Express,Food Delivery,Small Business,West,2024-01-20,2.617,2,v3.2 Modern,True
+MERCH-0475,Metro Labs,Electronics & Tech,Small Business,Southwest,2023-12-25,2.431,3,v1.9 Legacy,True
+MERCH-0476,BluePeak Thread,Fashion & Apparel,Small Business,West,2023-08-09,2.497,2,v3.2 Modern,True
+MERCH-0477,Core Mart,E-Commerce,Small Business,West,2021-07-16,2.633,2,v2.8 Standard,True
+MERCH-0478,Core Voyage #478,Travel & Hospitality,Mid-Market,South,2021-02-18,2.515,2,v2.8 Standard,True
+MERCH-0479,Apex Pharma,Healthcare & Pharmacy,Enterprise,Midwest,2024-11-30,1.251,1,v2.8 Standard,True
+MERCH-0480,Crest Live,Entertainment & Gaming,Small Business,Northeast,2022-05-18,2.739,2,v2.8 Standard,True
+MERCH-0481,Bright Play,Entertainment & Gaming,Mid-Market,Northeast,2025-09-27,2.291,1,v1.9 Legacy,True
+MERCH-0482,True Clinic,Healthcare & Pharmacy,Small Business,Midwest,2022-09-27,2.157,2,v3.2 Modern,True
+MERCH-0483,Direct Fresh #483,Groceries & Supermarkets,Small Business,Southwest,2023-06-29,1.907,3,v2.8 Standard,True
+MERCH-0484,Golden Express,Food Delivery,Small Business,Northeast,2023-01-30,2.8,2,v3.2 Modern,True
+MERCH-0485,Vanguard Hub #485,Digital Subscriptions,Small Business,South,2023-06-05,2.592,3,v2.8 Standard,True
+MERCH-0486,Vanguard Direct #486,E-Commerce,Small Business,Southwest,2021-08-12,2.541,2,v3.2 Modern,True
+MERCH-0487,Omni Express #487,Food Delivery,Small Business,South,2021-06-25,2.746,2,v3.2 Modern,True
+MERCH-0488,Golden Foods,Groceries & Supermarkets,Small Business,West,2022-03-12,1.808,2,v3.2 Modern,True
+MERCH-0489,Vertex Eats #489,Food Delivery,Small Business,West,2022-07-27,2.656,2,v3.2 Modern,True
+MERCH-0490,Bright Med,Healthcare & Pharmacy,Small Business,Midwest,2024-04-09,1.942,2,v3.2 Modern,True
+MERCH-0491,True Devices,Electronics & Tech,Small Business,South,2025-05-19,2.67,2,v3.2 Modern,True
+MERCH-0492,Nova Shop,E-Commerce,Small Business,West,2024-01-24,2.607,2,v3.2 Modern,True
+MERCH-0493,Metro Couture,Fashion & Apparel,Small Business,West,2024-09-25,2.725,2,v3.2 Modern,True
+MERCH-0494,Swift Power,Utilities & Bill Pay,Mid-Market,West,2022-09-21,1.123,1,v3.2 Modern,True
+MERCH-0495,Horizon Media,Digital Subscriptions,Small Business,South,2023-12-06,2.533,2,v1.9 Legacy,True
+MERCH-0496,True Stream,Digital Subscriptions,Mid-Market,Midwest,2022-09-20,2.255,1,v3.2 Modern,True
+MERCH-0497,Nova Goods,E-Commerce,Small Business,Northeast,2021-05-28,2.453,3,v2.8 Standard,True
+MERCH-0498,Summit Live,Entertainment & Gaming,Mid-Market,Northeast,2024-12-31,2.519,2,v3.2 Modern,True
+MERCH-0499,Lumen Labs,Electronics & Tech,Small Business,West,2025-07-08,2.631,2,v1.9 Legacy,True
+MERCH-0500,Direct Foods #500,Groceries & Supermarkets,Small Business,Northeast,2022-05-13,1.753,2,v3.2 Modern,True
+MERCH-0501,Civic Market #501,E-Commerce,Small Business,West,2023-04-13,2.485,3,v3.2 Modern,True
+MERCH-0502,Bright Couture,Fashion & Apparel,Small Business,Northeast,2021-04-27,2.536,3,v3.2 Modern,True
+MERCH-0503,Bright Thread,Fashion & Apparel,Small Business,West,2021-10-28,2.608,2,v1.9 Legacy,True
+MERCH-0504,Atlas Tech,Electronics & Tech,Small Business,South,2022-07-25,2.502,2,v3.2 Modern,True
+MERCH-0505,NextGen Water #505,Utilities & Bill Pay,Small Business,South,2023-09-22,1.513,2,v2.8 Standard,True
+MERCH-0506,Summit Pass,Digital Subscriptions,Enterprise,Midwest,2021-09-30,1.987,1,v3.2 Modern,True
+MERCH-0507,Swift Energy,Utilities & Bill Pay,Small Business,West,2024-11-15,1.476,2,v1.9 Legacy,True
+MERCH-0508,True Play,Entertainment & Gaming,Mid-Market,South,2022-05-15,2.52,1,v2.8 Standard,True
+MERCH-0509,NextGen Clinic,Healthcare & Pharmacy,Small Business,Midwest,2025-02-15,2.199,3,v2.8 Standard,True
+MERCH-0510,Harbor Bazaar,E-Commerce,Mid-Market,Southwest,2022-07-18,2.26,1,v1.9 Legacy,True
+MERCH-0511,Urban Table,Food Delivery,Small Business,West,2023-08-04,2.749,2,v1.9 Legacy,True
+MERCH-0512,True Tech,Electronics & Tech,Small Business,South,2021-12-21,2.697,2,v3.2 Modern,True
+MERCH-0513,Omni Couture,Fashion & Apparel,Small Business,West,2025-10-14,2.531,2,v2.8 Standard,True
+MERCH-0514,BluePeak Pharma,Healthcare & Pharmacy,Small Business,West,2022-06-11,2.218,3,v1.9 Legacy,True
+MERCH-0515,Summit Energy,Utilities & Bill Pay,Small Business,Midwest,2021-04-08,1.498,2,v3.2 Modern,True
+MERCH-0516,Silver Med,Healthcare & Pharmacy,Mid-Market,Midwest,2024-01-27,1.532,1,v3.2 Modern,True
+MERCH-0517,True Devices #517,Electronics & Tech,Small Business,Northeast,2022-11-10,2.462,3,v2.8 Standard,True
+MERCH-0518,Metro Devices,Electronics & Tech,Small Business,Midwest,2023-10-10,2.879,2,v3.2 Modern,True
+MERCH-0519,Summit Wear,Fashion & Apparel,Small Business,South,2024-12-27,2.558,3,v1.9 Legacy,True
+MERCH-0520,Core Pass,Digital Subscriptions,Small Business,Northeast,2021-04-24,2.538,3,v2.8 Standard,True
+MERCH-0521,Silver Grid,Utilities & Bill Pay,Enterprise,Northeast,2025-01-23,0.95,1,v2.8 Standard,True
+MERCH-0522,Prime Pharma,Healthcare & Pharmacy,Small Business,Midwest,2022-06-06,1.956,3,v2.8 Standard,True
+MERCH-0523,Metro Tickets,Entertainment & Gaming,Small Business,Midwest,2022-03-24,2.743,2,v2.8 Standard,True
+MERCH-0524,Pacific Pass #524,Digital Subscriptions,Small Business,West,2023-03-18,2.671,2,v2.8 Standard,True
+MERCH-0525,Direct Goods,E-Commerce,Small Business,South,2023-03-03,2.474,3,v1.9 Legacy,True
+MERCH-0526,NextGen Direct,E-Commerce,Small Business,Northeast,2021-02-18,2.339,2,v3.2 Modern,True
+MERCH-0527,Apex Live,Entertainment & Gaming,Small Business,West,2025-01-25,2.538,2,v2.8 Standard,True
+MERCH-0528,Bright Grid,Utilities & Bill Pay,Mid-Market,West,2025-09-13,1.135,2,v2.8 Standard,True
+MERCH-0529,Clear Style #529,Fashion & Apparel,Small Business,Midwest,2022-12-15,2.586,2,v3.2 Modern,True
+MERCH-0530,Civic Market #530,Groceries & Supermarkets,Mid-Market,South,2022-02-24,1.435,2,v2.8 Standard,True
+MERCH-0531,Apex Systems,Electronics & Tech,Small Business,Southwest,2021-12-24,2.612,2,v2.8 Standard,True
+MERCH-0532,Bright Trips #532,Travel & Hospitality,Small Business,Northeast,2024-02-18,2.773,2,v1.9 Legacy,True
+MERCH-0533,Bright Shop #533,E-Commerce,Small Business,Southwest,2022-11-19,2.386,3,v2.8 Standard,True
+MERCH-0534,Direct Eats #534,Food Delivery,Small Business,West,2021-07-23,2.513,2,v2.8 Standard,True
+MERCH-0535,Golden Market #535,Groceries & Supermarkets,Small Business,Southwest,2025-08-13,1.875,2,v3.2 Modern,True
+MERCH-0536,Vertex Energy,Utilities & Bill Pay,Small Business,West,2022-11-10,1.439,2,v3.2 Modern,True
+MERCH-0537,Pulse Tickets,Entertainment & Gaming,Small Business,West,2025-06-25,2.542,3,v2.8 Standard,True
+MERCH-0538,Core Wear,Fashion & Apparel,Mid-Market,Midwest,2021-02-07,2.195,2,v1.9 Legacy,True
+MERCH-0539,Prime Energy,Utilities & Bill Pay,Small Business,Southwest,2024-01-11,1.487,2,v3.2 Modern,True
+MERCH-0540,Harbor Thread,Fashion & Apparel,Small Business,South,2021-08-28,2.477,2,v3.2 Modern,True
+MERCH-0541,Summit Play,Entertainment & Gaming,Mid-Market,Southwest,2021-07-20,2.31,1,v2.8 Standard,True
+MERCH-0542,Beacon Pantry #542,Groceries & Supermarkets,Small Business,West,2021-08-13,1.75,2,v3.2 Modern,True
+MERCH-0543,Apex Bazaar #543,E-Commerce,Small Business,Southwest,2022-12-10,2.417,2,v3.2 Modern,True
+MERCH-0544,Harbor Tickets #544,Entertainment & Gaming,Small Business,Northeast,2024-01-22,2.679,3,v3.2 Modern,True
+MERCH-0545,BluePeak Hub,Digital Subscriptions,Small Business,Southwest,2024-10-27,2.593,2,v2.8 Standard,True
+MERCH-0546,Atlas Health,Healthcare & Pharmacy,Small Business,Northeast,2021-02-10,2.014,2,v2.8 Standard,True
+MERCH-0547,Atlas Hub #547,Digital Subscriptions,Small Business,Midwest,2023-12-28,2.561,2,v3.2 Modern,True
+MERCH-0548,Civic Grocers,Groceries & Supermarkets,Small Business,Midwest,2022-08-07,1.796,2,v3.2 Modern,True
+MERCH-0549,Summit Trips,Travel & Hospitality,Small Business,West,2021-01-28,3.071,2,v3.2 Modern,True
+MERCH-0550,Horizon Bites #550,Food Delivery,Mid-Market,West,2021-11-27,2.328,1,v3.2 Modern,True
+MERCH-0551,Lumen Micro,Electronics & Tech,Small Business,South,2025-08-10,2.561,3,v3.2 Modern,True
+MERCH-0552,NextGen Shop #552,E-Commerce,Small Business,West,2024-04-08,2.33,3,v1.9 Legacy,True
+MERCH-0553,Crest Trips,Travel & Hospitality,Small Business,Midwest,2024-08-14,3.177,2,v3.2 Modern,True
+MERCH-0554,Pacific Pantry #554,Groceries & Supermarkets,Small Business,Midwest,2021-03-12,1.792,2,v3.2 Modern,True
+MERCH-0555,Core Systems,Electronics & Tech,Mid-Market,West,2025-11-10,2.249,1,v3.2 Modern,True
+MERCH-0556,Civic Voyage,Travel & Hospitality,Mid-Market,South,2024-01-15,2.819,2,v3.2 Modern,True
+MERCH-0557,Nova Systems,Electronics & Tech,Small Business,Southwest,2024-01-13,2.865,3,v3.2 Modern,True
+MERCH-0558,Urban Clinic,Healthcare & Pharmacy,Small Business,South,2023-11-15,1.864,2,v2.8 Standard,True
+MERCH-0559,Silver Med #559,Healthcare & Pharmacy,Small Business,Midwest,2023-12-26,2.156,2,v3.2 Modern,True
+MERCH-0560,Elevate Couture #560,Fashion & Apparel,Mid-Market,West,2021-07-19,2.241,1,v3.2 Modern,False
+MERCH-0561,Apex Market,E-Commerce,Small Business,Midwest,2025-04-02,2.486,3,v1.9 Legacy,True
+MERCH-0562,Urban Goods,E-Commerce,Mid-Market,West,2024-05-27,2.232,2,v3.2 Modern,True
+MERCH-0563,Swift Market,Groceries & Supermarkets,Small Business,Northeast,2021-10-03,1.676,3,v1.9 Legacy,True
+MERCH-0564,Silver Stays #564,Travel & Hospitality,Mid-Market,South,2022-01-13,2.789,1,v2.8 Standard,True
+MERCH-0565,NextGen Telecom,Utilities & Bill Pay,Small Business,Southwest,2023-12-06,1.519,2,v3.2 Modern,True
+MERCH-0566,Vertex Live,Entertainment & Gaming,Small Business,South,2021-06-15,3.005,3,v2.8 Standard,True
+MERCH-0567,Pacific Couture,Fashion & Apparel,Mid-Market,Southwest,2025-03-11,2.081,2,v2.8 Standard,True
+MERCH-0568,Silver Kitchen,Food Delivery,Mid-Market,Midwest,2021-04-30,2.389,1,v3.2 Modern,True
+MERCH-0569,Civic Apparel #569,Fashion & Apparel,Small Business,Midwest,2024-10-21,2.506,2,v1.9 Legacy,True
+MERCH-0570,Crest Pantry,Groceries & Supermarkets,Small Business,Midwest,2025-09-24,1.696,2,v1.9 Legacy,True
+MERCH-0571,Pulse Grocers,Groceries & Supermarkets,Small Business,Northeast,2022-10-22,1.712,2,v2.8 Standard,True
+MERCH-0572,Horizon Systems #572,Electronics & Tech,Small Business,Midwest,2022-05-15,2.562,2,v2.8 Standard,True
+MERCH-0573,Apex Eats,Food Delivery,Small Business,Midwest,2025-09-09,2.677,3,v2.8 Standard,True
+MERCH-0574,Metro Med,Healthcare & Pharmacy,Small Business,Midwest,2025-02-26,2.048,3,v3.2 Modern,True
+MERCH-0575,Pulse Thread,Fashion & Apparel,Small Business,South,2021-10-05,2.737,2,v3.2 Modern,True
+MERCH-0576,Atlas Cloud,Digital Subscriptions,Small Business,West,2023-07-25,2.653,2,v1.9 Legacy,True
+MERCH-0577,NextGen Arena,Entertainment & Gaming,Small Business,Southwest,2022-12-27,2.933,3,v2.8 Standard,True
+MERCH-0578,BluePeak Bites,Food Delivery,Small Business,Northeast,2025-03-04,2.907,2,v3.2 Modern,True
+MERCH-0579,Harbor Goods,E-Commerce,Small Business,Northeast,2024-08-29,2.341,3,v3.2 Modern,True
+MERCH-0580,Vanguard Grid,Utilities & Bill Pay,Small Business,West,2024-11-25,1.493,3,v3.2 Modern,True
+MERCH-0581,Atlas Apparel,Fashion & Apparel,Small Business,West,2023-01-19,2.806,2,v2.8 Standard,True
+MERCH-0582,Apex Pass,Digital Subscriptions,Small Business,West,2022-04-11,2.608,2,v1.9 Legacy,True
+MERCH-0583,Urban Labs,Electronics & Tech,Small Business,South,2023-04-02,2.953,2,v2.8 Standard,True
+MERCH-0584,Lumen Style,Fashion & Apparel,Small Business,Northeast,2023-05-15,2.633,2,v2.8 Standard,True
+MERCH-0585,Atlas Health #585,Healthcare & Pharmacy,Small Business,Southwest,2025-02-16,2.107,3,v2.8 Standard,True
+MERCH-0586,NextGen Pass,Digital Subscriptions,Small Business,West,2022-02-04,2.595,2,v3.2 Modern,True
+MERCH-0587,Vertex Health,Healthcare & Pharmacy,Small Business,West,2024-05-13,1.863,2,v2.8 Standard,True
+MERCH-0588,Pacific Bites #588,Food Delivery,Mid-Market,West,2022-10-05,2.32,1,v2.8 Standard,True
+MERCH-0589,Core Media,Digital Subscriptions,Small Business,West,2025-07-28,2.634,3,v3.2 Modern,True
+MERCH-0590,Omni Tickets,Entertainment & Gaming,Enterprise,West,2025-09-23,2.242,1,v3.2 Modern,True
+MERCH-0591,Golden Resorts,Travel & Hospitality,Small Business,Southwest,2021-05-18,2.933,3,v3.2 Modern,True
+MERCH-0592,Harbor Arena,Entertainment & Gaming,Small Business,Midwest,2022-12-01,2.817,2,v1.9 Legacy,True
+MERCH-0593,Silver Labs,Electronics & Tech,Small Business,Northeast,2024-10-12,2.777,2,v3.2 Modern,True
+MERCH-0594,Elevate Express #594,Food Delivery,Small Business,West,2021-08-07,2.829,2,v3.2 Modern,True
+MERCH-0595,Prime Stream #595,Digital Subscriptions,Small Business,South,2022-03-06,2.568,3,v2.8 Standard,True
+MERCH-0596,Swift Resorts #596,Travel & Hospitality,Mid-Market,Midwest,2023-07-31,2.673,1,v1.9 Legacy,True
+MERCH-0597,Bright Eats #597,Food Delivery,Small Business,Southwest,2023-07-08,2.56,3,v2.8 Standard,True
+MERCH-0598,Core Tech,Electronics & Tech,Small Business,Southwest,2024-06-24,2.642,3,v2.8 Standard,True
+MERCH-0599,Elevate Mart,E-Commerce,Small Business,Northeast,2025-06-13,2.61,2,v3.2 Modern,True
+MERCH-0600,Prime Pass,Digital Subscriptions,Small Business,Southwest,2022-08-13,2.667,2,v2.8 Standard,True
+MERCH-0601,Pulse Bazaar,E-Commerce,Small Business,South,2022-10-16,2.475,2,v2.8 Standard,True
+MERCH-0602,Clear Grid,Utilities & Bill Pay,Small Business,Southwest,2023-04-03,1.356,3,v1.9 Legacy,True
+MERCH-0603,NextGen Pharma,Healthcare & Pharmacy,Mid-Market,South,2025-03-24,1.694,2,v3.2 Modern,True
+MERCH-0604,Apex Tech,Electronics & Tech,Small Business,Northeast,2024-12-22,2.646,2,v3.2 Modern,True
+MERCH-0605,BluePeak Kitchen,Food Delivery,Mid-Market,South,2021-07-12,2.463,2,v2.8 Standard,True
+MERCH-0606,Bright Stays,Travel & Hospitality,Small Business,West,2022-07-05,2.934,2,v2.8 Standard,True
+MERCH-0607,Atlas Pantry,Groceries & Supermarkets,Small Business,South,2025-05-13,1.934,3,v1.9 Legacy,True
+MERCH-0608,Prime Airways,Travel & Hospitality,Small Business,Northeast,2025-03-26,2.958,3,v3.2 Modern,True
+MERCH-0609,Vertex Wear,Fashion & Apparel,Small Business,Northeast,2024-06-29,2.425,2,v2.8 Standard,True
+MERCH-0610,Swift Games,Entertainment & Gaming,Small Business,Northeast,2024-10-02,2.797,3,v3.2 Modern,True
+MERCH-0611,Atlas Market,E-Commerce,Mid-Market,Northeast,2022-05-14,2.084,2,v3.2 Modern,True
+MERCH-0612,Civic Fresh,Groceries & Supermarkets,Small Business,Midwest,2024-09-12,1.632,2,v2.8 Standard,True
+MERCH-0613,Prime Mart,E-Commerce,Mid-Market,South,2023-12-22,2.207,1,v2.8 Standard,True
+MERCH-0614,Core Resorts,Travel & Hospitality,Small Business,West,2025-04-11,2.775,2,v3.2 Modern,True
+MERCH-0615,Atlas Play,Entertainment & Gaming,Small Business,Midwest,2021-07-11,2.822,2,v3.2 Modern,True
+MERCH-0616,Elevate Media #616,Digital Subscriptions,Small Business,South,2023-12-31,2.432,2,v3.2 Modern,True
+MERCH-0617,Metro Pantry #617,Groceries & Supermarkets,Small Business,West,2024-01-10,1.767,3,v2.8 Standard,True
+MERCH-0618,Vanguard Bites,Food Delivery,Small Business,Northeast,2023-02-23,2.541,3,v1.9 Legacy,True
+MERCH-0619,Clear Mart,E-Commerce,Small Business,Northeast,2022-08-15,2.495,3,v1.9 Legacy,True
+MERCH-0620,Omni Kitchen,Food Delivery,Mid-Market,Northeast,2025-03-18,2.27,1,v3.2 Modern,True
+MERCH-0621,Golden Express #621,Food Delivery,Small Business,Northeast,2025-10-11,2.557,2,v2.8 Standard,True
+MERCH-0622,Bright Fresh,Groceries & Supermarkets,Small Business,Midwest,2023-11-23,1.78,2,v3.2 Modern,True
+MERCH-0623,Core Pantry,Groceries & Supermarkets,Small Business,Northeast,2024-08-01,2.194,2,v2.8 Standard,True
+MERCH-0624,Cloud Foods,Groceries & Supermarkets,Mid-Market,West,2022-07-03,1.723,2,v3.2 Modern,True
+MERCH-0625,Omni Direct #625,E-Commerce,Small Business,Northeast,2021-09-25,2.48,2,v2.8 Standard,True
+MERCH-0626,Pulse Direct,E-Commerce,Small Business,West,2022-02-03,2.39,2,v1.9 Legacy,True
+MERCH-0627,Pulse Wear #627,Fashion & Apparel,Small Business,Northeast,2021-12-17,2.706,3,v2.8 Standard,True
+MERCH-0628,Atlas Stream,Digital Subscriptions,Small Business,Midwest,2022-10-04,2.403,2,v3.2 Modern,True
+MERCH-0629,Golden Media #629,Digital Subscriptions,Small Business,South,2025-05-01,2.559,2,v1.9 Legacy,True
+MERCH-0630,Urban Kitchen,Food Delivery,Small Business,Northeast,2024-09-03,2.557,3,v2.8 Standard,True
+MERCH-0631,Urban Pantry,Groceries & Supermarkets,Mid-Market,Southwest,2023-03-27,1.674,1,v3.2 Modern,True
+MERCH-0632,Beacon Power,Utilities & Bill Pay,Mid-Market,Northeast,2022-01-16,1.145,2,v2.8 Standard,True
+MERCH-0633,Elevate Bites,Food Delivery,Enterprise,Midwest,2025-09-05,1.99,1,v3.2 Modern,True
+MERCH-0634,Metro Market,Groceries & Supermarkets,Small Business,West,2024-04-07,1.762,3,v2.8 Standard,True
+MERCH-0635,Vanguard Clinic,Healthcare & Pharmacy,Small Business,Northeast,2025-08-11,1.796,2,v3.2 Modern,True
+MERCH-0636,Atlas Grocers,Groceries & Supermarkets,Mid-Market,South,2023-01-28,1.441,2,v3.2 Modern,True
+MERCH-0637,Omni Micro,Electronics & Tech,Small Business,South,2023-10-07,2.56,3,v1.9 Legacy,True
+MERCH-0638,Omni Goods #638,E-Commerce,Mid-Market,Midwest,2021-10-14,2.198,1,v3.2 Modern,True
+MERCH-0639,Crest Grid,Utilities & Bill Pay,Small Business,South,2022-01-01,1.451,2,v3.2 Modern,True
+MERCH-0640,Core Devices,Electronics & Tech,Mid-Market,Southwest,2024-02-19,2.127,2,v1.9 Legacy,True
+MERCH-0641,Clear Systems,Electronics & Tech,Enterprise,Southwest,2024-01-01,2.038,1,v2.8 Standard,True
+MERCH-0642,Omni Wear,Fashion & Apparel,Small Business,Northeast,2025-10-06,2.558,3,v1.9 Legacy,True
+MERCH-0643,Crest Voyage,Travel & Hospitality,Mid-Market,South,2025-10-24,2.626,2,v1.9 Legacy,True
+MERCH-0644,Urban Bites #644,Food Delivery,Small Business,Midwest,2021-02-26,2.82,2,v2.8 Standard,True
+MERCH-0645,Atlas Med,Healthcare & Pharmacy,Small Business,Northeast,2025-04-06,2.254,3,v1.9 Legacy,True
+MERCH-0646,Direct Shop,E-Commerce,Small Business,Northeast,2024-02-06,2.581,2,v1.9 Legacy,True
+MERCH-0647,Nova Telecom,Utilities & Bill Pay,Small Business,Southwest,2022-02-25,1.451,3,v3.2 Modern,True
+MERCH-0648,Harbor Tickets #648,Entertainment & Gaming,Mid-Market,South,2021-10-01,2.478,2,v3.2 Modern,True
+MERCH-0649,True Grocers #649,Groceries & Supermarkets,Small Business,West,2025-05-19,1.772,2,v3.2 Modern,True
+MERCH-0650,Direct Water,Utilities & Bill Pay,Small Business,South,2021-02-23,1.246,3,v2.8 Standard,True
+MERCH-0651,Civic Foods,Groceries & Supermarkets,Small Business,West,2023-07-29,1.922,3,v3.2 Modern,True
+MERCH-0652,BluePeak Thread #652,Fashion & Apparel,Small Business,Northeast,2021-12-14,2.674,3,v2.8 Standard,True
+MERCH-0653,Atlas Games,Entertainment & Gaming,Small Business,South,2025-09-17,2.679,2,v3.2 Modern,True
+MERCH-0654,NextGen Med,Healthcare & Pharmacy,Enterprise,Midwest,2021-09-14,1.511,1,v3.2 Modern,True
+MERCH-0655,Elevate Bazaar,E-Commerce,Small Business,Northeast,2024-04-20,2.494,2,v2.8 Standard,True
+MERCH-0656,Harbor Energy,Utilities & Bill Pay,Small Business,West,2022-05-01,1.508,3,v3.2 Modern,True
+MERCH-0657,Urban Grocers,Groceries & Supermarkets,Small Business,Midwest,2022-06-10,1.972,2,v2.8 Standard,True
+MERCH-0658,Clear Wear,Fashion & Apparel,Mid-Market,South,2024-01-12,2.186,1,v2.8 Standard,True
+MERCH-0659,Direct Apparel,Fashion & Apparel,Small Business,South,2022-05-21,2.613,2,v3.2 Modern,True
+MERCH-0660,Harbor Micro,Electronics & Tech,Small Business,Northeast,2025-05-04,2.589,2,v1.9 Legacy,True
+MERCH-0661,Horizon Media #661,Digital Subscriptions,Small Business,West,2023-05-24,2.523,2,v2.8 Standard,True
+MERCH-0662,Beacon Market,Groceries & Supermarkets,Mid-Market,South,2021-05-15,1.824,1,v3.2 Modern,True
+MERCH-0663,Apex Bazaar #663,E-Commerce,Mid-Market,Midwest,2023-06-28,1.998,1,v2.8 Standard,True
+MERCH-0664,Civic Games #664,Entertainment & Gaming,Small Business,Northeast,2022-03-03,2.968,2,v3.2 Modern,True
+MERCH-0665,Bright Grocers,Groceries & Supermarkets,Small Business,South,2025-06-16,2.007,2,v3.2 Modern,True
+MERCH-0666,Core Grocers,Groceries & Supermarkets,Small Business,West,2021-02-08,1.69,2,v3.2 Modern,True
+MERCH-0667,Omni Grocers,Groceries & Supermarkets,Mid-Market,Midwest,2021-08-06,1.299,1,v2.8 Standard,True
+MERCH-0668,Apex Table,Food Delivery,Small Business,Midwest,2023-06-04,2.68,2,v2.8 Standard,True
+MERCH-0669,Harbor Eats,Food Delivery,Small Business,Northeast,2022-05-14,2.576,3,v2.8 Standard,True
+MERCH-0670,Pacific Fresh #670,Groceries & Supermarkets,Small Business,West,2022-10-07,1.77,3,v3.2 Modern,True
+MERCH-0671,NextGen Goods #671,E-Commerce,Mid-Market,South,2022-01-26,1.98,2,v2.8 Standard,True
+MERCH-0672,Metro Health,Healthcare & Pharmacy,Small Business,South,2025-06-10,2.15,3,v3.2 Modern,True
+MERCH-0673,Metro Style,Fashion & Apparel,Mid-Market,West,2021-01-02,2.194,2,v2.8 Standard,True
+MERCH-0674,Bright Market #674,E-Commerce,Small Business,West,2021-08-13,2.541,2,v3.2 Modern,True
+MERCH-0675,Lumen Stream,Digital Subscriptions,Mid-Market,West,2025-08-24,2.305,2,v1.9 Legacy,True
+MERCH-0676,Direct Stays,Travel & Hospitality,Small Business,Midwest,2023-05-28,3.032,2,v3.2 Modern,True
+MERCH-0677,Crest Stays,Travel & Hospitality,Small Business,Northeast,2025-07-28,2.911,2,v1.9 Legacy,True
+MERCH-0678,Bright Med #678,Healthcare & Pharmacy,Small Business,South,2025-01-24,1.952,2,v1.9 Legacy,True
+MERCH-0679,Pacific Health,Healthcare & Pharmacy,Small Business,Midwest,2022-06-25,2.181,2,v2.8 Standard,True
+MERCH-0680,Omni Mart,E-Commerce,Small Business,Northeast,2024-07-12,2.536,2,v3.2 Modern,True
+MERCH-0681,Nova Tickets,Entertainment & Gaming,Small Business,Midwest,2021-09-19,2.974,2,v1.9 Legacy,True
+MERCH-0682,Swift Direct,E-Commerce,Small Business,West,2023-12-27,2.341,3,v2.8 Standard,True
+MERCH-0683,Bright Resorts,Travel & Hospitality,Mid-Market,Southwest,2022-09-08,2.747,2,v1.9 Legacy,True
+MERCH-0684,Clear Mart #684,E-Commerce,Small Business,Northeast,2024-05-03,2.42,2,v2.8 Standard,True
+MERCH-0685,Metro Micro,Electronics & Tech,Small Business,South,2021-09-16,2.541,3,v2.8 Standard,True
+MERCH-0686,Prime Voyage,Travel & Hospitality,Mid-Market,South,2025-01-29,2.742,2,v3.2 Modern,True
+MERCH-0687,Swift Bazaar #687,E-Commerce,Small Business,Northeast,2022-04-25,2.484,3,v3.2 Modern,True
+MERCH-0688,Lumen Express #688,Food Delivery,Small Business,Northeast,2023-04-07,2.516,2,v3.2 Modern,True
+MERCH-0689,Cloud Grocers,Groceries & Supermarkets,Small Business,West,2025-02-04,1.832,2,v2.8 Standard,True
+MERCH-0690,Metro Media #690,Digital Subscriptions,Mid-Market,Midwest,2023-05-04,2.262,1,v2.8 Standard,True
+MERCH-0691,Swift Devices #691,Electronics & Tech,Mid-Market,Southwest,2023-08-03,2.412,2,v3.2 Modern,True
+MERCH-0692,Horizon Telecom,Utilities & Bill Pay,Small Business,Northeast,2021-07-30,1.57,2,v2.8 Standard,True
+MERCH-0693,Apex Health,Healthcare & Pharmacy,Mid-Market,Midwest,2024-06-21,1.634,2,v2.8 Standard,True
+MERCH-0694,Metro Direct,E-Commerce,Small Business,South,2025-09-22,2.461,3,v3.2 Modern,True
+MERCH-0695,Vanguard Pass,Digital Subscriptions,Mid-Market,Northeast,2024-08-02,2.174,1,v1.9 Legacy,True
+MERCH-0696,Beacon Stream,Digital Subscriptions,Small Business,West,2025-06-18,2.609,3,v3.2 Modern,True
+MERCH-0697,Elevate Trips,Travel & Hospitality,Small Business,South,2025-10-22,2.995,3,v3.2 Modern,True
+MERCH-0698,BluePeak Play,Entertainment & Gaming,Mid-Market,Northeast,2024-04-06,2.32,2,v2.8 Standard,True
+MERCH-0699,Urban Mart,E-Commerce,Enterprise,South,2025-03-18,1.831,1,v1.9 Legacy,True
+MERCH-0700,Pulse Health #700,Healthcare & Pharmacy,Small Business,Northeast,2023-07-13,1.946,3,v2.8 Standard,True
+MERCH-0701,Silver Kitchen #701,Food Delivery,Small Business,Midwest,2022-09-20,2.707,2,v3.2 Modern,True
+MERCH-0702,Golden Direct #702,E-Commerce,Mid-Market,Southwest,2023-10-22,2.292,1,v3.2 Modern,True
+MERCH-0703,Urban Bazaar,E-Commerce,Small Business,South,2025-03-01,2.568,3,v2.8 Standard,True
+MERCH-0704,Urban Pantry #704,Groceries & Supermarkets,Mid-Market,South,2021-11-07,1.408,1,v2.8 Standard,True
+MERCH-0705,Horizon Stream #705,Digital Subscriptions,Mid-Market,Northeast,2024-01-18,2.152,2,v3.2 Modern,True
+MERCH-0706,Golden Stream #706,Digital Subscriptions,Small Business,Southwest,2024-05-16,2.516,2,v2.8 Standard,True
+MERCH-0707,Nova Mart,E-Commerce,Mid-Market,Southwest,2024-06-19,2.09,1,v1.9 Legacy,True
+MERCH-0708,Crest Eats,Food Delivery,Small Business,South,2024-07-21,2.77,2,v1.9 Legacy,True
+MERCH-0709,Vanguard Direct #709,E-Commerce,Small Business,West,2024-03-09,2.509,2,v2.8 Standard,True
+MERCH-0710,Golden Play #710,Entertainment & Gaming,Small Business,South,2023-12-29,2.846,2,v3.2 Modern,True
+MERCH-0711,Omni Tickets #711,Entertainment & Gaming,Mid-Market,South,2025-07-12,2.534,1,v3.2 Modern,True
+MERCH-0712,Vertex Fresh,Groceries & Supermarkets,Small Business,Southwest,2021-01-13,1.622,2,v3.2 Modern,True
+MERCH-0713,Lumen Arena,Entertainment & Gaming,Small Business,Southwest,2023-03-17,2.803,2,v2.8 Standard,True
+MERCH-0714,Omni Mart #714,E-Commerce,Small Business,Midwest,2021-05-15,2.453,2,v2.8 Standard,True
+MERCH-0715,Omni Water,Utilities & Bill Pay,Small Business,West,2025-04-19,1.454,2,v2.8 Standard,True
+MERCH-0716,Urban Labs #716,Electronics & Tech,Small Business,Northeast,2021-09-15,2.758,2,v3.2 Modern,True
+MERCH-0717,Urban Airways,Travel & Hospitality,Small Business,Southwest,2024-10-03,2.936,2,v3.2 Modern,True
+MERCH-0718,Clear Mart #718,E-Commerce,Enterprise,Northeast,2024-06-22,1.847,1,v3.2 Modern,True
+MERCH-0719,Apex Pharma #719,Healthcare & Pharmacy,Small Business,South,2022-07-30,2.096,2,v1.9 Legacy,True
+MERCH-0720,Vertex Clinic,Healthcare & Pharmacy,Small Business,Midwest,2023-01-30,2.316,3,v2.8 Standard,True
+MERCH-0721,Harbor Table,Food Delivery,Mid-Market,West,2021-12-30,2.502,2,v3.2 Modern,True
+MERCH-0722,True Direct,E-Commerce,Mid-Market,West,2024-12-15,2.37,1,v2.8 Standard,True
+MERCH-0723,Direct Apparel #723,Fashion & Apparel,Small Business,Southwest,2024-06-11,2.555,3,v2.8 Standard,True
+MERCH-0724,Vertex Market,E-Commerce,Small Business,Midwest,2025-09-12,2.74,3,v3.2 Modern,True
+MERCH-0725,Pulse Market,Groceries & Supermarkets,Mid-Market,Northeast,2023-12-05,1.591,1,v3.2 Modern,True
+MERCH-0726,Clear Resorts #726,Travel & Hospitality,Mid-Market,Southwest,2023-07-09,2.731,1,v3.2 Modern,True
+MERCH-0727,Direct Trips,Travel & Hospitality,Small Business,South,2025-07-10,3.045,2,v3.2 Modern,True
+MERCH-0728,Vertex Telecom #728,Utilities & Bill Pay,Small Business,West,2022-07-16,1.603,2,v3.2 Modern,True
+MERCH-0729,Crest Foods,Groceries & Supermarkets,Small Business,Northeast,2025-04-16,1.686,3,v2.8 Standard,True
+MERCH-0730,Core Express,Food Delivery,Small Business,Midwest,2023-10-28,2.782,2,v2.8 Standard,True
+MERCH-0731,Clear Couture,Fashion & Apparel,Small Business,South,2024-10-30,2.628,2,v3.2 Modern,True
+MERCH-0732,Apex Games,Entertainment & Gaming,Mid-Market,West,2022-08-03,2.675,2,v3.2 Modern,True
+MERCH-0733,Prime Market #733,E-Commerce,Small Business,South,2023-05-21,2.457,2,v2.8 Standard,True
+MERCH-0734,Pacific Med,Healthcare & Pharmacy,Small Business,West,2022-12-01,2.018,2,v2.8 Standard,True
+MERCH-0735,Atlas Energy,Utilities & Bill Pay,Mid-Market,West,2024-10-02,1.031,1,v2.8 Standard,True
+MERCH-0736,Cloud Mart,E-Commerce,Small Business,South,2021-05-03,2.555,2,v2.8 Standard,True
+MERCH-0737,BluePeak Clinic,Healthcare & Pharmacy,Small Business,South,2025-08-16,2.01,2,v1.9 Legacy,True
+MERCH-0738,Pacific Goods,E-Commerce,Small Business,South,2022-08-19,2.68,3,v1.9 Legacy,True
+MERCH-0739,Clear Foods,Groceries & Supermarkets,Small Business,South,2022-12-14,1.984,2,v3.2 Modern,True
+MERCH-0740,Clear Market #740,E-Commerce,Small Business,Northeast,2025-09-30,2.475,2,v2.8 Standard,True
+MERCH-0741,Prime Clinic,Healthcare & Pharmacy,Small Business,West,2021-06-29,2.039,2,v2.8 Standard,True
+MERCH-0742,Urban Systems,Electronics & Tech,Small Business,South,2024-08-23,2.629,2,v2.8 Standard,True
+MERCH-0743,Pacific Games,Entertainment & Gaming,Enterprise,Midwest,2021-06-24,2.183,1,v3.2 Modern,True
+MERCH-0744,Clear Water #744,Utilities & Bill Pay,Mid-Market,South,2025-07-24,1.228,2,v3.2 Modern,True
+MERCH-0745,Elevate Stays #745,Travel & Hospitality,Small Business,South,2022-05-17,2.996,3,v3.2 Modern,True
+MERCH-0746,Metro Grid,Utilities & Bill Pay,Small Business,West,2022-07-13,1.678,2,v2.8 Standard,True
+MERCH-0747,Pulse Goods #747,E-Commerce,Mid-Market,Northeast,2024-09-16,2.371,2,v2.8 Standard,True
+MERCH-0748,Cloud Pharma,Healthcare & Pharmacy,Small Business,South,2022-01-30,2.052,2,v3.2 Modern,True
+MERCH-0749,Direct Play,Entertainment & Gaming,Small Business,Northeast,2021-06-15,2.944,2,v2.8 Standard,True
+MERCH-0750,Apex Mart #750,E-Commerce,Small Business,West,2021-05-07,2.468,2,v2.8 Standard,True
+MERCH-0751,Swift Style,Fashion & Apparel,Small Business,Midwest,2025-06-15,2.774,2,v3.2 Modern,True
+MERCH-0752,Beacon Voyage,Travel & Hospitality,Small Business,South,2023-09-21,2.994,2,v2.8 Standard,True
+MERCH-0753,Cloud Pantry,Groceries & Supermarkets,Small Business,West,2025-08-28,1.813,2,v2.8 Standard,True
+MERCH-0754,Vertex Mart #754,E-Commerce,Small Business,Midwest,2024-12-14,2.326,2,v1.9 Legacy,True
+MERCH-0755,Vanguard Apparel,Fashion & Apparel,Mid-Market,South,2022-10-15,2.468,2,v3.2 Modern,True
+MERCH-0756,Vanguard Tech,Electronics & Tech,Small Business,Midwest,2025-10-04,2.802,3,v2.8 Standard,True
+MERCH-0757,Direct Hub,Digital Subscriptions,Mid-Market,South,2024-11-26,2.217,2,v1.9 Legacy,True
+MERCH-0758,Prime Goods,E-Commerce,Small Business,South,2022-01-05,2.579,2,v3.2 Modern,True
+MERCH-0759,Swift Health,Healthcare & Pharmacy,Small Business,Midwest,2021-10-11,1.915,2,v2.8 Standard,True
+MERCH-0760,Core Cloud #760,Digital Subscriptions,Mid-Market,South,2021-05-06,2.092,1,v3.2 Modern,True
+MERCH-0761,Elevate Kitchen #761,Food Delivery,Small Business,South,2021-04-16,2.477,2,v2.8 Standard,True
+MERCH-0762,Apex Hub #762,Digital Subscriptions,Enterprise,South,2023-03-04,1.877,1,v1.9 Legacy,True
+MERCH-0763,Summit Direct,E-Commerce,Small Business,Midwest,2023-01-23,2.411,2,v3.2 Modern,True
+MERCH-0764,Lumen Resorts #764,Travel & Hospitality,Small Business,Midwest,2022-12-08,2.858,2,v3.2 Modern,True
+MERCH-0765,Direct Shop #765,E-Commerce,Small Business,Midwest,2021-04-20,2.479,2,v3.2 Modern,True
+MERCH-0766,Golden Bazaar #766,E-Commerce,Small Business,Southwest,2023-12-28,2.251,2,v2.8 Standard,True
+MERCH-0767,BluePeak Couture,Fashion & Apparel,Small Business,Southwest,2021-04-04,2.584,3,v3.2 Modern,False
+MERCH-0768,Vanguard Kitchen,Food Delivery,Enterprise,West,2023-10-28,2.323,1,v1.9 Legacy,True
+MERCH-0769,Atlas Goods,E-Commerce,Mid-Market,South,2021-07-29,1.894,1,v3.2 Modern,True
+MERCH-0770,Golden Grocers,Groceries & Supermarkets,Small Business,South,2023-10-28,1.903,3,v2.8 Standard,True
+MERCH-0771,Civic Table,Food Delivery,Small Business,West,2022-06-13,2.675,2,v3.2 Modern,True
+MERCH-0772,Pacific Bazaar,E-Commerce,Small Business,Northeast,2025-09-08,2.478,2,v2.8 Standard,True
+MERCH-0773,Horizon Hub,Digital Subscriptions,Small Business,Northeast,2021-09-18,2.507,2,v3.2 Modern,True
+MERCH-0774,Beacon Water #774,Utilities & Bill Pay,Small Business,Northeast,2024-12-11,1.614,2,v2.8 Standard,True
+MERCH-0775,Vertex Express,Food Delivery,Small Business,Midwest,2023-11-04,2.702,2,v3.2 Modern,True
+MERCH-0776,BluePeak Arena,Entertainment & Gaming,Mid-Market,Northeast,2023-06-02,2.504,1,v3.2 Modern,True
+MERCH-0777,Bright Grocers #777,Groceries & Supermarkets,Mid-Market,Southwest,2025-01-22,1.472,2,v3.2 Modern,True
+MERCH-0778,Beacon Goods #778,E-Commerce,Small Business,Southwest,2021-12-11,2.387,2,v2.8 Standard,True
+MERCH-0779,Golden Mart #779,E-Commerce,Small Business,South,2025-03-08,2.535,2,v1.9 Legacy,True
+MERCH-0780,Prime Health,Healthcare & Pharmacy,Small Business,Southwest,2025-01-31,1.82,3,v3.2 Modern,False
+MERCH-0781,Horizon Table,Food Delivery,Mid-Market,West,2025-04-09,2.543,1,v2.8 Standard,True
+MERCH-0782,Silver Apparel #782,Fashion & Apparel,Small Business,Northeast,2021-04-08,2.458,2,v3.2 Modern,True
+MERCH-0783,Cloud Goods,E-Commerce,Small Business,Northeast,2023-09-01,2.754,2,v3.2 Modern,True
+MERCH-0784,Harbor Telecom,Utilities & Bill Pay,Small Business,West,2022-10-16,1.614,2,v2.8 Standard,True
+MERCH-0785,Crest Table #785,Food Delivery,Mid-Market,Midwest,2022-03-21,2.269,2,v3.2 Modern,True
+MERCH-0786,Horizon Style #786,Fashion & Apparel,Small Business,South,2022-08-09,2.583,3,v2.8 Standard,True
+MERCH-0787,Golden Voyage,Travel & Hospitality,Small Business,Southwest,2023-10-05,2.902,2,v3.2 Modern,False
+MERCH-0788,Nova Pantry #788,Groceries & Supermarkets,Small Business,Northeast,2021-03-03,1.746,2,v1.9 Legacy,True
+MERCH-0789,Vertex Goods,E-Commerce,Small Business,Southwest,2024-02-01,2.47,2,v3.2 Modern,True
+MERCH-0790,Pacific Water,Utilities & Bill Pay,Mid-Market,South,2022-09-05,1.228,1,v3.2 Modern,True
+MERCH-0791,Lumen Market #791,E-Commerce,Small Business,Northeast,2024-07-10,2.441,2,v2.8 Standard,True
+MERCH-0792,Omni Shop #792,E-Commerce,Mid-Market,South,2022-01-03,2.234,2,v1.9 Legacy,True
+MERCH-0793,Pulse Direct #793,E-Commerce,Small Business,Southwest,2024-06-20,2.37,3,v3.2 Modern,True
+MERCH-0794,Urban Power,Utilities & Bill Pay,Small Business,West,2024-02-08,1.382,2,v3.2 Modern,True
+MERCH-0795,True Fresh,Groceries & Supermarkets,Small Business,Northeast,2021-12-10,1.677,2,v3.2 Modern,True
+MERCH-0796,Nova Airways,Travel & Hospitality,Small Business,West,2022-06-04,2.902,2,v2.8 Standard,True
+MERCH-0797,Vertex Grid,Utilities & Bill Pay,Small Business,South,2022-04-04,1.431,2,v3.2 Modern,True
+MERCH-0798,Urban Mart #798,E-Commerce,Small Business,West,2025-07-05,2.562,2,v2.8 Standard,True
+MERCH-0799,Silver Power,Utilities & Bill Pay,Small Business,South,2024-03-03,1.436,2,v3.2 Modern,True
+MERCH-0800,True Stays,Travel & Hospitality,Mid-Market,West,2024-07-28,2.65,2,v1.9 Legacy,True
+MERCH-0801,Prime Telecom,Utilities & Bill Pay,Small Business,West,2021-06-08,1.399,2,v3.2 Modern,True
+MERCH-0802,Pacific Micro #802,Electronics & Tech,Small Business,Midwest,2021-08-17,2.707,2,v2.8 Standard,True
+MERCH-0803,Core Devices #803,Electronics & Tech,Small Business,West,2025-11-14,2.58,2,v3.2 Modern,True
+MERCH-0804,Omni Systems,Electronics & Tech,Small Business,West,2024-10-18,2.751,2,v2.8 Standard,True
+MERCH-0805,Apex Bazaar #805,E-Commerce,Mid-Market,Northeast,2024-11-17,2.149,1,v3.2 Modern,True
+MERCH-0806,Vertex Thread #806,Fashion & Apparel,Mid-Market,Northeast,2025-07-13,2.383,2,v3.2 Modern,True
+MERCH-0807,Horizon Pharma,Healthcare & Pharmacy,Small Business,Northeast,2025-02-10,2.113,2,v2.8 Standard,True
+MERCH-0808,Core Tickets #808,Entertainment & Gaming,Small Business,South,2021-03-27,2.961,2,v3.2 Modern,True
+MERCH-0809,Cloud Grocers #809,Groceries & Supermarkets,Small Business,Northeast,2022-06-29,2.099,3,v3.2 Modern,True
+MERCH-0810,Urban Stream,Digital Subscriptions,Small Business,Northeast,2022-12-23,2.413,3,v2.8 Standard,True
+MERCH-0811,Harbor Apparel,Fashion & Apparel,Small Business,South,2021-09-25,2.538,2,v3.2 Modern,True
+MERCH-0812,True Wear,Fashion & Apparel,Small Business,West,2025-05-11,2.684,2,v3.2 Modern,True
+MERCH-0813,True Express #813,Food Delivery,Mid-Market,West,2025-07-20,2.369,1,v1.9 Legacy,True
+MERCH-0814,Metro Play,Entertainment & Gaming,Small Business,Southwest,2021-10-11,2.959,2,v3.2 Modern,True
+MERCH-0815,Pacific Voyage,Travel & Hospitality,Mid-Market,South,2024-09-20,2.677,2,v2.8 Standard,True
+MERCH-0816,Horizon Mart #816,E-Commerce,Small Business,Northeast,2024-12-19,2.628,2,v1.9 Legacy,True
+MERCH-0817,Clear Wear #817,Fashion & Apparel,Mid-Market,Northeast,2021-02-21,2.054,2,v3.2 Modern,True
+MERCH-0818,Prime Bites #818,Food Delivery,Small Business,Northeast,2021-08-11,2.735,3,v1.9 Legacy,True
+MERCH-0819,Metro Table,Food Delivery,Small Business,Southwest,2025-08-14,2.542,2,v3.2 Modern,True
+MERCH-0820,Pulse Games,Entertainment & Gaming,Small Business,Southwest,2022-03-22,2.719,3,v3.2 Modern,True
+MERCH-0821,Elevate Care,Healthcare & Pharmacy,Small Business,Northeast,2024-11-27,1.974,2,v3.2 Modern,True
+MERCH-0822,Prime Table,Food Delivery,Small Business,Midwest,2024-03-19,2.865,3,v2.8 Standard,True
+MERCH-0823,Prime Health #823,Healthcare & Pharmacy,Small Business,Northeast,2023-08-19,1.944,2,v2.8 Standard,True
+MERCH-0824,Bright Mart,E-Commerce,Small Business,Midwest,2021-02-17,2.436,2,v2.8 Standard,True
+MERCH-0825,Lumen Cloud #825,Digital Subscriptions,Small Business,Southwest,2023-10-17,2.739,2,v3.2 Modern,True
+MERCH-0826,Elevate Fresh,Groceries & Supermarkets,Small Business,West,2024-10-27,1.757,2,v1.9 Legacy,True
+MERCH-0827,Nova Power,Utilities & Bill Pay,Small Business,West,2022-05-11,1.56,3,v1.9 Legacy,True
+MERCH-0828,Bright Kitchen,Food Delivery,Mid-Market,Midwest,2024-04-13,2.219,2,v3.2 Modern,True
+MERCH-0829,Beacon Devices,Electronics & Tech,Small Business,Northeast,2022-12-19,2.819,2,v2.8 Standard,True
+MERCH-0830,Omni Cloud #830,Digital Subscriptions,Mid-Market,South,2025-08-14,2.35,2,v2.8 Standard,True
+MERCH-0831,Omni Micro #831,Electronics & Tech,Small Business,Northeast,2023-06-17,2.562,3,v3.2 Modern,True
+MERCH-0832,Pacific Devices,Electronics & Tech,Small Business,West,2021-01-11,2.936,2,v3.2 Modern,True
+MERCH-0833,Swift Care,Healthcare & Pharmacy,Small Business,Northeast,2021-10-11,2.102,3,v2.8 Standard,True
+MERCH-0834,Direct Wear,Fashion & Apparel,Mid-Market,West,2021-12-13,2.194,1,v2.8 Standard,True
+MERCH-0835,Omni Airways,Travel & Hospitality,Small Business,Northeast,2022-09-22,2.717,3,v2.8 Standard,True
+MERCH-0836,Crest Care,Healthcare & Pharmacy,Small Business,West,2023-01-14,2.114,2,v2.8 Standard,True
+MERCH-0837,Vanguard Foods #837,Groceries & Supermarkets,Small Business,Midwest,2023-06-19,1.791,3,v3.2 Modern,True
+MERCH-0838,NextGen Apparel #838,Fashion & Apparel,Enterprise,Northeast,2024-06-29,2.036,1,v3.2 Modern,True
+MERCH-0839,Prime Live,Entertainment & Gaming,Mid-Market,South,2024-07-23,2.379,1,v2.8 Standard,True
+MERCH-0840,Urban Mart #840,E-Commerce,Small Business,Southwest,2023-05-19,2.438,3,v3.2 Modern,True
+MERCH-0841,Horizon Pharma #841,Healthcare & Pharmacy,Mid-Market,Southwest,2023-09-03,1.727,2,v1.9 Legacy,True
+MERCH-0842,Core Media #842,Digital Subscriptions,Small Business,South,2021-07-14,2.577,2,v3.2 Modern,True
+MERCH-0843,Elevate Voyage,Travel & Hospitality,Small Business,Northeast,2024-11-23,2.964,2,v3.2 Modern,True
+MERCH-0844,Crest Shop,E-Commerce,Enterprise,South,2021-03-31,2.114,1,v3.2 Modern,True
+MERCH-0845,Pacific Pass #845,Digital Subscriptions,Small Business,South,2025-09-25,2.539,3,v3.2 Modern,True
+MERCH-0846,Beacon Telecom,Utilities & Bill Pay,Mid-Market,Southwest,2022-09-10,1.114,1,v2.8 Standard,True
+MERCH-0847,Direct Tickets,Entertainment & Gaming,Small Business,Midwest,2023-03-16,3.101,3,v2.8 Standard,True
+MERCH-0848,Prime Kitchen,Food Delivery,Small Business,Southwest,2021-10-11,2.637,3,v3.2 Modern,True
+MERCH-0849,Urban Power #849,Utilities & Bill Pay,Small Business,West,2022-07-19,1.604,2,v2.8 Standard,True
+MERCH-0850,Beacon Airways,Travel & Hospitality,Small Business,Southwest,2021-11-11,2.823,2,v3.2 Modern,True
+MERCH-0851,NextGen Shop #851,E-Commerce,Enterprise,South,2022-08-23,1.846,1,v2.8 Standard,True
+MERCH-0852,Nova Resorts,Travel & Hospitality,Small Business,Southwest,2022-06-10,2.972,2,v2.8 Standard,False
+MERCH-0853,Summit Style,Fashion & Apparel,Enterprise,Midwest,2024-07-14,1.977,1,v3.2 Modern,True
+MERCH-0854,Horizon Market #854,E-Commerce,Small Business,Midwest,2023-11-03,2.631,3,v1.9 Legacy,False
+MERCH-0855,Cloud Tech,Electronics & Tech,Small Business,West,2024-08-30,2.62,2,v3.2 Modern,True
+MERCH-0856,Elevate Stays #856,Travel & Hospitality,Small Business,West,2024-10-28,3.007,3,v1.9 Legacy,True
+MERCH-0857,Summit Grocers #857,Groceries & Supermarkets,Mid-Market,West,2025-03-24,1.348,2,v1.9 Legacy,True
+MERCH-0858,Bright Devices,Electronics & Tech,Small Business,South,2022-01-06,2.572,2,v2.8 Standard,True
+MERCH-0859,Beacon Express,Food Delivery,Small Business,Midwest,2022-09-26,2.563,2,v3.2 Modern,True
+MERCH-0860,Silver Wear #860,Fashion & Apparel,Small Business,West,2023-02-06,2.561,3,v2.8 Standard,True
+MERCH-0861,Metro Water,Utilities & Bill Pay,Small Business,Southwest,2023-02-05,1.516,3,v3.2 Modern,True
+MERCH-0862,Urban Stays #862,Travel & Hospitality,Small Business,South,2024-07-11,3.05,2,v1.9 Legacy,True
+MERCH-0863,Lumen Apparel,Fashion & Apparel,Small Business,Midwest,2021-03-11,2.452,2,v2.8 Standard,True
+MERCH-0864,Silver Eats,Food Delivery,Small Business,Southwest,2025-03-11,2.591,2,v2.8 Standard,True
+MERCH-0865,Metro Wear,Fashion & Apparel,Small Business,South,2023-10-05,2.479,2,v3.2 Modern,True
+MERCH-0866,Swift Care #866,Healthcare & Pharmacy,Small Business,West,2022-01-07,1.892,2,v2.8 Standard,True
+MERCH-0867,Core Grid,Utilities & Bill Pay,Small Business,Northeast,2022-08-22,1.442,3,v3.2 Modern,True
+MERCH-0868,Lumen Kitchen #868,Food Delivery,Small Business,South,2025-02-04,2.556,3,v3.2 Modern,True
+MERCH-0869,Direct Direct,E-Commerce,Mid-Market,Southwest,2023-11-20,2.275,1,v3.2 Modern,False
+MERCH-0870,Crest Thread,Fashion & Apparel,Small Business,West,2023-02-14,2.409,2,v2.8 Standard,True
+MERCH-0871,Core Stream #871,Digital Subscriptions,Small Business,Northeast,2025-05-20,2.842,3,v3.2 Modern,True
+MERCH-0872,Horizon Energy,Utilities & Bill Pay,Small Business,Midwest,2024-02-27,1.646,3,v2.8 Standard,True
+MERCH-0873,Civic Stream #873,Digital Subscriptions,Mid-Market,Midwest,2021-10-01,2.205,2,v1.9 Legacy,True
+MERCH-0874,Metro Play #874,Entertainment & Gaming,Mid-Market,Midwest,2023-04-07,2.534,2,v3.2 Modern,True
+MERCH-0875,Bright Table,Food Delivery,Small Business,Southwest,2025-10-16,2.721,3,v2.8 Standard,True
+MERCH-0876,Lumen Grid,Utilities & Bill Pay,Small Business,South,2024-08-19,1.285,3,v1.9 Legacy,True
+MERCH-0877,Clear Care,Healthcare & Pharmacy,Mid-Market,Midwest,2024-03-03,1.804,2,v3.2 Modern,False
+MERCH-0878,Omni Play #878,Entertainment & Gaming,Small Business,Southwest,2024-07-07,2.651,2,v3.2 Modern,True
+MERCH-0879,Metro Systems,Electronics & Tech,Mid-Market,West,2023-02-28,2.356,2,v2.8 Standard,True
+MERCH-0880,Swift Stream,Digital Subscriptions,Small Business,South,2023-07-11,2.597,2,v3.2 Modern,True
+MERCH-0881,Lumen Kitchen #881,Food Delivery,Mid-Market,Northeast,2021-05-19,2.298,2,v1.9 Legacy,True
+MERCH-0882,Elevate Foods #882,Groceries & Supermarkets,Small Business,Midwest,2025-08-25,1.676,3,v2.8 Standard,True
+MERCH-0883,BluePeak Pass #883,Digital Subscriptions,Small Business,West,2021-10-13,2.79,3,v3.2 Modern,True
+MERCH-0884,Vanguard Labs,Electronics & Tech,Small Business,Midwest,2025-05-28,2.764,3,v2.8 Standard,True
+MERCH-0885,Cloud Grid,Utilities & Bill Pay,Mid-Market,Northeast,2025-06-04,1.103,1,v3.2 Modern,True
+MERCH-0886,Omni Wear #886,Fashion & Apparel,Mid-Market,Northeast,2022-08-25,2.246,1,v3.2 Modern,True
+MERCH-0887,Vertex Direct #887,E-Commerce,Mid-Market,Midwest,2025-10-01,2.027,1,v3.2 Modern,False
+MERCH-0888,Horizon Telecom #888,Utilities & Bill Pay,Small Business,Northeast,2021-08-02,1.558,2,v3.2 Modern,True
+MERCH-0889,Lumen Micro #889,Electronics & Tech,Small Business,Southwest,2021-06-23,2.473,3,v2.8 Standard,True
+MERCH-0890,Golden Couture,Fashion & Apparel,Small Business,Southwest,2021-09-19,2.465,2,v1.9 Legacy,True
+MERCH-0891,Civic Fresh #891,Groceries & Supermarkets,Small Business,West,2025-05-05,1.94,3,v1.9 Legacy,True
+MERCH-0892,BluePeak Market,Groceries & Supermarkets,Small Business,West,2022-04-06,1.736,2,v2.8 Standard,True
+MERCH-0893,Bright Grid #893,Utilities & Bill Pay,Small Business,Midwest,2025-11-04,1.489,3,v2.8 Standard,True
+MERCH-0894,True Labs,Electronics & Tech,Small Business,South,2024-03-10,2.724,3,v3.2 Modern,True
+MERCH-0895,NextGen Express,Food Delivery,Small Business,West,2022-05-10,2.571,2,v3.2 Modern,True
+MERCH-0896,Metro Grid #896,Utilities & Bill Pay,Small Business,Northeast,2021-11-29,1.436,2,v2.8 Standard,True
+MERCH-0897,Pacific Bazaar #897,E-Commerce,Small Business,West,2024-08-19,2.469,3,v3.2 Modern,True
+MERCH-0898,Core Wear #898,Fashion & Apparel,Small Business,Northeast,2023-09-29,2.5,2,v3.2 Modern,True
+MERCH-0899,Elevate Market #899,Groceries & Supermarkets,Small Business,West,2021-09-09,1.924,2,v1.9 Legacy,True
+MERCH-0900,Prime Foods #900,Groceries & Supermarkets,Small Business,Midwest,2024-08-27,2.013,2,v3.2 Modern,True
+MERCH-0901,Bright Stays #901,Travel & Hospitality,Mid-Market,Midwest,2025-04-15,2.817,2,v2.8 Standard,True
+MERCH-0902,Vanguard Direct #902,E-Commerce,Small Business,Midwest,2022-01-04,2.269,2,v3.2 Modern,True
+MERCH-0903,NextGen Couture,Fashion & Apparel,Small Business,West,2023-07-28,2.492,2,v3.2 Modern,True
+MERCH-0904,Golden Media #904,Digital Subscriptions,Small Business,Midwest,2022-07-02,2.556,2,v2.8 Standard,True
+MERCH-0905,Summit Systems #905,Electronics & Tech,Small Business,South,2022-02-20,2.528,2,v2.8 Standard,True
+MERCH-0906,Beacon Market #906,Groceries & Supermarkets,Mid-Market,South,2021-03-22,1.538,2,v2.8 Standard,True
+MERCH-0907,Cloud Bites,Food Delivery,Mid-Market,West,2025-10-14,2.342,1,v1.9 Legacy,True
+MERCH-0908,Nova Market,Groceries & Supermarkets,Small Business,West,2021-07-24,1.617,2,v1.9 Legacy,True
+MERCH-0909,Pulse Bazaar #909,E-Commerce,Small Business,West,2022-09-21,2.257,2,v3.2 Modern,True
+MERCH-0910,Beacon Voyage #910,Travel & Hospitality,Small Business,West,2022-10-29,3.093,2,v3.2 Modern,True
+MERCH-0911,Clear Airways,Travel & Hospitality,Small Business,South,2024-11-23,2.956,2,v3.2 Modern,True
+MERCH-0912,Elevate Systems,Electronics & Tech,Mid-Market,Northeast,2022-05-04,2.384,1,v2.8 Standard,True
+MERCH-0913,Crest Voyage #913,Travel & Hospitality,Mid-Market,Northeast,2025-06-17,2.759,2,v2.8 Standard,True
+MERCH-0914,Pacific Couture #914,Fashion & Apparel,Small Business,Midwest,2022-01-16,2.841,2,v2.8 Standard,True
+MERCH-0915,Direct Power #915,Utilities & Bill Pay,Small Business,South,2024-11-07,1.609,3,v3.2 Modern,True
+MERCH-0916,Golden Voyage #916,Travel & Hospitality,Small Business,Northeast,2022-08-05,3.15,2,v3.2 Modern,True
+MERCH-0917,Summit Grocers #917,Groceries & Supermarkets,Small Business,Southwest,2021-09-01,1.848,2,v2.8 Standard,True
+MERCH-0918,Bright Hub,Digital Subscriptions,Small Business,South,2021-07-13,2.731,2,v3.2 Modern,True
+MERCH-0919,Lumen Pharma,Healthcare & Pharmacy,Small Business,South,2024-01-28,1.925,2,v3.2 Modern,True
+MERCH-0920,Direct Wear #920,Fashion & Apparel,Small Business,West,2024-07-19,2.503,2,v3.2 Modern,True
+MERCH-0921,Prime Direct,E-Commerce,Small Business,South,2024-01-27,2.538,3,v2.8 Standard,True
+MERCH-0922,Pacific Market #922,E-Commerce,Small Business,South,2023-11-23,2.633,2,v3.2 Modern,True
+MERCH-0923,Horizon Couture,Fashion & Apparel,Small Business,Southwest,2023-08-02,2.717,2,v3.2 Modern,True
+MERCH-0924,True Voyage,Travel & Hospitality,Small Business,Midwest,2022-04-12,3.072,3,v1.9 Legacy,True
+MERCH-0925,Civic Micro,Electronics & Tech,Enterprise,Midwest,2024-10-11,1.901,1,v2.8 Standard,True
+MERCH-0926,Vertex Wear #926,Fashion & Apparel,Small Business,South,2021-08-30,2.577,2,v3.2 Modern,True
+MERCH-0927,Core Bazaar,E-Commerce,Small Business,Northeast,2021-10-07,2.163,2,v2.8 Standard,True
+MERCH-0928,Beacon Foods #928,Groceries & Supermarkets,Mid-Market,South,2021-03-16,1.44,2,v3.2 Modern,True
+MERCH-0929,Civic Care,Healthcare & Pharmacy,Small Business,Southwest,2024-02-18,1.887,2,v3.2 Modern,True
+MERCH-0930,Urban Tech,Electronics & Tech,Small Business,Northeast,2024-04-24,2.62,3,v3.2 Modern,True
+MERCH-0931,Urban Trips,Travel & Hospitality,Small Business,West,2025-01-26,3.138,3,v3.2 Modern,True
+MERCH-0932,Silver Apparel #932,Fashion & Apparel,Small Business,Northeast,2022-01-15,2.702,2,v3.2 Modern,True
+MERCH-0933,Direct Hub #933,Digital Subscriptions,Small Business,Midwest,2023-10-09,2.605,2,v3.2 Modern,True
+MERCH-0934,Prime Market #934,E-Commerce,Mid-Market,West,2023-02-07,2.143,1,v2.8 Standard,True
+MERCH-0935,Urban Market,E-Commerce,Enterprise,Southwest,2025-10-05,1.601,1,v3.2 Modern,True
+MERCH-0936,Silver Games,Entertainment & Gaming,Small Business,Midwest,2023-11-17,2.978,3,v1.9 Legacy,True
+MERCH-0937,Golden Thread,Fashion & Apparel,Small Business,South,2024-03-18,2.721,2,v1.9 Legacy,True
+MERCH-0938,Nova Fresh,Groceries & Supermarkets,Enterprise,West,2022-09-27,1.112,1,v1.9 Legacy,True
+MERCH-0939,Metro Pantry #939,Groceries & Supermarkets,Small Business,South,2024-07-24,1.772,2,v3.2 Modern,True
+MERCH-0940,Atlas Bazaar #940,E-Commerce,Small Business,West,2021-03-07,2.565,2,v2.8 Standard,True
+MERCH-0941,Direct Mart,E-Commerce,Small Business,South,2025-04-03,2.597,3,v1.9 Legacy,False
+MERCH-0942,Apex Foods #942,Groceries & Supermarkets,Small Business,Northeast,2023-07-23,1.733,3,v1.9 Legacy,True
+MERCH-0943,Pulse Couture,Fashion & Apparel,Small Business,South,2023-11-03,2.658,2,v3.2 Modern,True
+MERCH-0944,Core Goods #944,E-Commerce,Small Business,Northeast,2025-07-30,2.546,2,v2.8 Standard,True
+MERCH-0945,Cloud Bazaar,E-Commerce,Small Business,Northeast,2021-10-18,2.33,2,v2.8 Standard,False
+MERCH-0946,Nova Apparel,Fashion & Apparel,Small Business,South,2021-08-17,2.654,3,v2.8 Standard,True
+MERCH-0947,Apex Market #947,E-Commerce,Small Business,Southwest,2024-02-09,2.46,3,v2.8 Standard,True
+MERCH-0948,Swift Market #948,Groceries & Supermarkets,Small Business,Southwest,2022-11-01,1.846,3,v1.9 Legacy,True
+MERCH-0949,Atlas Power,Utilities & Bill Pay,Small Business,South,2023-10-26,1.613,3,v2.8 Standard,True
+MERCH-0950,Elevate Grocers,Groceries & Supermarkets,Small Business,West,2022-07-14,1.725,3,v2.8 Standard,True
+MERCH-0951,Vertex Voyage,Travel & Hospitality,Enterprise,West,2022-12-27,2.434,1,v2.8 Standard,True
+MERCH-0952,Bright Trips #952,Travel & Hospitality,Mid-Market,Southwest,2022-03-05,2.769,1,v2.8 Standard,True
+MERCH-0953,Atlas Stream #953,Digital Subscriptions,Small Business,South,2024-02-09,2.663,2,v3.2 Modern,True
+MERCH-0954,Direct Mart #954,E-Commerce,Small Business,South,2024-01-29,2.455,2,v2.8 Standard,True
+MERCH-0955,Golden Med,Healthcare & Pharmacy,Small Business,West,2024-04-17,1.979,2,v1.9 Legacy,True
+MERCH-0956,Summit Kitchen,Food Delivery,Small Business,Southwest,2022-10-21,2.83,2,v2.8 Standard,True
+MERCH-0957,Lumen Thread,Fashion & Apparel,Small Business,West,2023-02-27,2.497,3,v2.8 Standard,True
+MERCH-0958,Direct Live,Entertainment & Gaming,Small Business,South,2022-07-14,2.504,3,v2.8 Standard,True
+MERCH-0959,Omni Market,E-Commerce,Mid-Market,Northeast,2023-12-20,2.146,2,v1.9 Legacy,True
+MERCH-0960,BluePeak Games,Entertainment & Gaming,Small Business,Northeast,2021-10-31,2.912,2,v1.9 Legacy,True
+MERCH-0961,Pacific Pantry #961,Groceries & Supermarkets,Small Business,Northeast,2021-05-10,1.741,2,v1.9 Legacy,True
+MERCH-0962,True Direct #962,E-Commerce,Small Business,Northeast,2022-10-09,2.394,2,v3.2 Modern,True
+MERCH-0963,Civic Market #963,E-Commerce,Small Business,Northeast,2024-03-05,2.491,2,v3.2 Modern,True
+MERCH-0964,Apex Games #964,Entertainment & Gaming,Small Business,West,2025-11-01,2.797,3,v1.9 Legacy,True
+MERCH-0965,Vanguard Kitchen #965,Food Delivery,Small Business,West,2022-02-08,2.874,2,v2.8 Standard,True
+MERCH-0966,Bright Eats #966,Food Delivery,Small Business,Northeast,2025-03-25,2.575,3,v1.9 Legacy,True
+MERCH-0967,Golden Care #967,Healthcare & Pharmacy,Small Business,West,2022-02-03,1.869,2,v3.2 Modern,True
+MERCH-0968,Civic Couture #968,Fashion & Apparel,Mid-Market,Northeast,2021-06-20,2.272,2,v3.2 Modern,True
+MERCH-0969,BluePeak Tickets,Entertainment & Gaming,Small Business,Northeast,2021-11-02,2.903,3,v2.8 Standard,True
+MERCH-0970,Pulse Wear #970,Fashion & Apparel,Small Business,South,2024-01-31,2.562,2,v2.8 Standard,True
+MERCH-0971,Silver Goods,E-Commerce,Small Business,South,2022-11-09,2.508,3,v3.2 Modern,True
+MERCH-0972,Apex Airways,Travel & Hospitality,Mid-Market,Northeast,2023-05-10,2.662,2,v3.2 Modern,True
+MERCH-0973,Metro Grocers #973,Groceries & Supermarkets,Enterprise,Northeast,2022-05-09,1.014,1,v3.2 Modern,True
+MERCH-0974,Horizon Stream #974,Digital Subscriptions,Mid-Market,Southwest,2024-04-23,2.449,1,v3.2 Modern,True
+MERCH-0975,Direct Wear #975,Fashion & Apparel,Small Business,Northeast,2023-08-24,2.88,2,v2.8 Standard,True
+MERCH-0976,NextGen Apparel #976,Fashion & Apparel,Small Business,Northeast,2025-08-01,2.783,2,v2.8 Standard,True
+MERCH-0977,Apex Systems #977,Electronics & Tech,Small Business,South,2023-06-02,2.674,3,v2.8 Standard,True
+MERCH-0978,Swift Pharma,Healthcare & Pharmacy,Small Business,West,2021-06-11,1.969,2,v2.8 Standard,True
+MERCH-0979,Atlas Arena,Entertainment & Gaming,Small Business,South,2024-12-04,2.883,3,v2.8 Standard,False
+MERCH-0980,Clear Trips,Travel & Hospitality,Small Business,West,2023-09-14,2.932,2,v2.8 Standard,True
+MERCH-0981,BluePeak Grid,Utilities & Bill Pay,Small Business,Northeast,2022-04-03,1.587,2,v2.8 Standard,True
+MERCH-0982,Swift Play,Entertainment & Gaming,Mid-Market,Midwest,2021-05-04,2.472,2,v3.2 Modern,True
+MERCH-0983,Beacon Kitchen,Food Delivery,Small Business,West,2022-06-15,2.81,2,v3.2 Modern,True
+MERCH-0984,Clear Express,Food Delivery,Small Business,South,2022-10-25,2.853,2,v1.9 Legacy,True
+MERCH-0985,Nova Live,Entertainment & Gaming,Small Business,Midwest,2021-11-09,2.722,3,v2.8 Standard,True
+MERCH-0986,Prime Play #986,Entertainment & Gaming,Mid-Market,Southwest,2023-03-14,2.591,2,v2.8 Standard,True
+MERCH-0987,Bright Pharma #987,Healthcare & Pharmacy,Small Business,South,2023-11-10,2.258,2,v2.8 Standard,True
+MERCH-0988,Atlas Stays,Travel & Hospitality,Small Business,Southwest,2021-06-01,2.777,3,v2.8 Standard,True
+MERCH-0989,Nova Airways #989,Travel & Hospitality,Small Business,West,2021-01-07,3.028,2,v3.2 Modern,True
+MERCH-0990,Summit Bazaar,E-Commerce,Small Business,West,2022-03-09,2.474,2,v2.8 Standard,True
+MERCH-0991,Core Eats #991,Food Delivery,Small Business,South,2025-03-18,2.794,3,v2.8 Standard,True
+MERCH-0992,True Foods #992,Groceries & Supermarkets,Mid-Market,South,2023-10-16,1.604,2,v2.8 Standard,True
+MERCH-0993,True Fresh #993,Groceries & Supermarkets,Small Business,Northeast,2023-05-17,1.578,2,v3.2 Modern,True
+MERCH-0994,Golden Health #994,Healthcare & Pharmacy,Small Business,Midwest,2022-02-06,2.22,2,v3.2 Modern,True
+MERCH-0995,Pulse Systems,Electronics & Tech,Small Business,South,2023-11-10,2.467,2,v2.8 Standard,True
+MERCH-0996,Core Market #996,E-Commerce,Small Business,South,2024-07-05,2.317,3,v2.8 Standard,True
+MERCH-0997,Elevate Market #997,Groceries & Supermarkets,Enterprise,Southwest,2022-03-22,1.134,1,v3.2 Modern,True
+MERCH-0998,Apex Table #998,Food Delivery,Small Business,West,2024-04-01,2.854,3,v3.2 Modern,True
+MERCH-0999,Urban Resorts #999,Travel & Hospitality,Small Business,Northeast,2021-08-12,2.877,3,v2.8 Standard,True
+MERCH-1000,Lumen Games,Entertainment & Gaming,Small Business,Midwest,2023-06-05,2.975,2,v2.8 Standard,True

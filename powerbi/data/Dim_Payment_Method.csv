@@ -1,0 +1,8 @@
+payment_method_id,method_code,method_name,rail_category,processing_fee_pct,fixed_fee_usd,supports_instant_settlement,requires_3ds_or_otp
+1,INSTANT_RAIL,Instant Rail (RTP/UPI),Real-Time Account,0.35,0.05,True,True
+2,CREDIT_CARD,Credit Card,Card Network,2.4,0.3,False,True
+3,DEBIT_CARD,Debit Card,Card Network,1.15,0.2,False,True
+4,DIGITAL_WALLET,Digital Wallet,Stored Value,1.65,0.15,True,False
+5,NET_BANKING,Net Banking,Bank Redirect,0.9,0.25,False,True
+6,BNPL,BNPL,Credit Line,3.4,0.3,False,False
+7,ACH_DIRECT,ACH Direct Debit,Batch Bank,0.5,0.2,False,False

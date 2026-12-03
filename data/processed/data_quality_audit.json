@@ -1,0 +1,33 @@
+{
+  "is_synthetic": true,
+  "transactions_audit": {
+    "raw_row_count": 151785,
+    "standardized_status_rows": 1469,
+    "standardized_channel_rows": 987,
+    "removed_exact_duplicates": 1200,
+    "removed_invalid_amount_rows": 180,
+    "removed_out_of_window_timestamps": 85,
+    "removed_reference_id_duplicates": 320,
+    "imputed_missing_channel": 520,
+    "imputed_missing_device_type": 610,
+    "imputed_missing_failure_reason": 420,
+    "clean_row_count": 150000
+  },
+  "refunds_audit": {
+    "raw_refund_count": 5483,
+    "removed_duplicate_refunds": 60,
+    "removed_orphan_refunds": 0,
+    "fixed_inverted_refund_timestamps": 95,
+    "capped_excess_refund_amounts": 0,
+    "clean_refund_count": 5423
+  },
+  "table_counts": {
+    "payment_methods": 7,
+    "customers": 10000,
+    "merchants": 1000,
+    "transactions": 150000,
+    "payment_attempts": 189102,
+    "refunds": 5423,
+    "transaction_status_history": 435238
+  }
+}
