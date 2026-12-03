@@ -41,8 +41,8 @@ STATUS_COLORS = {
 
 @st.cache_data(ttl="1h", show_spinner="Loading PayPulse synthetic warehouse (150k transactions)...")
 def get_core_data() -> Dict[str, pd.DataFrame]:
-    """Load all cleaned tables and pre-join the enriched analytical frame."""
-    tables = load_processed_tables()
+    """Load cleaned tables needed by the dashboard and pre-join the enriched frame."""
+    tables = load_processed_tables(include_history=False)
     enriched = build_enriched_transactions(tables)
     return {
         "enriched": enriched,
@@ -51,7 +51,6 @@ def get_core_data() -> Dict[str, pd.DataFrame]:
         "payment_methods": tables["payment_methods"],
         "payment_attempts": tables["payment_attempts"],
         "refunds": tables["refunds"],
-        "status_history": tables["transaction_status_history"],
     }
 
 

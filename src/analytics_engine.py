@@ -19,8 +19,8 @@ import pandas as pd
 from src.config import PROCESSED_DATA_DIR
 
 
-def load_processed_tables() -> Dict[str, pd.DataFrame]:
-    """Load all 7 cleaned PayPulse tables from Parquet (fallback CSV)."""
+def load_processed_tables(include_history: bool = True) -> Dict[str, pd.DataFrame]:
+    """Load cleaned PayPulse tables from Parquet (fallback CSV)."""
     names = [
         "payment_methods",
         "customers",
@@ -28,8 +28,9 @@ def load_processed_tables() -> Dict[str, pd.DataFrame]:
         "transactions",
         "payment_attempts",
         "refunds",
-        "transaction_status_history",
     ]
+    if include_history:
+        names.append("transaction_status_history")
     tables: Dict[str, pd.DataFrame] = {}
     for name in names:
         pq = PROCESSED_DATA_DIR / f"{name}.parquet"

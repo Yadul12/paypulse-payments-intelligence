@@ -1,0 +1,44 @@
+# PayPulse – Vercel Container Function Runtime (Streamlit 1.68 + Plotly)
+FROM python:3.12-slim
+
+ENV PYTHONDONTWRITEBYTECODE=1 \
+    PYTHONUNBUFFERED=1 \
+    PIP_NO_CACHE_DIR=1 \
+    STREAMLIT_BROWSER_GATHER_USAGE_STATS=false \
+    STREAMLIT_SERVER_HEADLESS=true \
+    STREAMLIT_SERVER_ENABLE_CORS=false \
+    STREAMLIT_SERVER_ENABLE_XSRF_PROTECTION=false
+
+WORKDIR /app
+
+# Install slim production dashboard dependencies
+COPY requirements-web.txt ./
+RUN pip install --upgrade pip && pip install -r requirements-web.txt
+
+# Copy Streamlit application, theme, analytics modules, and processed warehouse tables
+COPY .streamlit/ ./.streamlit/
+COPY app_pages/ ./app_pages/
+COPY src/ ./src/
+COPY streamlit_app.py app_utils.py ./
+COPY data/processed/payment_methods.csv \
+     data/processed/customers.csv \
+     data/processed/merchants.csv \
+     data/processed/transactions.csv \
+     data/processed/payment_attempts.csv \
+     data/processed/refunds.csv \
+     data/processed/data_quality_audit.json \
+     ./data/processed/
+
+# Pre-compile processed CSVs into compact Parquet inside the image for <1.5s cold start
+RUN python -c "\
+from pathlib import Path; import pandas as pd; \
+d = Path('data/processed'); \
+for p in sorted(d.glob('*.csv')): \
+    pd.read_csv(p, low_memory=False).to_parquet(p.with_suffix('.parquet'), index=False); \
+    p.unlink(); \
+print('Parquet cache built:', [x.name for x in sorted(d.glob('*.parquet'))])"
+
+EXPOSE 80
+
+# Vercel Container Functions route HTTP + WebSockets to $PORT (default 80)
+CMD ["sh", "-c", "exec streamlit run streamlit_app.py --server.port=${PORT:-80} --server.address=0.0.0.0 --server.headless=true --server.enableCORS=false --server.enableXsrfProtection=false"]
