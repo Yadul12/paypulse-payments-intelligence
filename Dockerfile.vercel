@@ -30,13 +30,7 @@ COPY data/processed/payment_methods.csv \
      ./data/processed/
 
 # Pre-compile processed CSVs into compact Parquet inside the image for <1.5s cold start
-RUN python -c "\
-from pathlib import Path; import pandas as pd; \
-d = Path('data/processed'); \
-for p in sorted(d.glob('*.csv')): \
-    pd.read_csv(p, low_memory=False).to_parquet(p.with_suffix('.parquet'), index=False); \
-    p.unlink(); \
-print('Parquet cache built:', [x.name for x in sorted(d.glob('*.parquet'))])"
+RUN python -c "from pathlib import Path; import pandas as pd; d = Path('data/processed'); [((pd.read_csv(p, low_memory=False).to_parquet(p.with_suffix('.parquet'), index=False)), p.unlink()) for p in sorted(d.glob('*.csv'))]; print('Parquet cache:', [x.name for x in sorted(d.glob('*.parquet'))])"
 
 EXPOSE 80
 
