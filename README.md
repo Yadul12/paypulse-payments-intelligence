@@ -1,5 +1,9 @@
 # PayPulse – Digital Payments & Transaction Intelligence Platform
 
+[![Live Static Workbench (GitHub Pages)](https://img.shields.io/badge/Static_Workbench-GitHub_Pages-06B6D4?style=flat-square&logo=github)](https://yadul12.github.io/paypulse-payments-intelligence/)
+
+> **Permanent Static Workbench (GitHub Pages):** https://yadul12.github.io/paypulse-payments-intelligence/ *(Pre-computed static HTML/Chart.js/JSON snapshot built via `build_static_site.py` & GitHub Actions — zero backend required)*
+
 **PayPulse** is an end-to-end fintech payments analytics platform built with **PostgreSQL 16**, **Python (Pandas / NumPy / SciPy / Statsmodels / Plotly)**, **Jupyter Notebook**, **Advanced Excel (30,718 live formulas)**, **Power BI (Star Schema & DAX)**, and **Streamlit (9-page interactive BI dashboard)**.
 
 > **Synthetic Dataset & Governance Notice**: All records in PayPulse are **100% synthetically generated** (`seed=42`, covering 12 complete calendar months from `2025-12-01` through `2026-11-30`). Statistical anomaly flags (IQR, Z-score, rolling baselines, velocity bursts, and repeated failure streaks) surface **unusual patterns for analyst triage** and must **never** be interpreted as confirmed fraud cases.

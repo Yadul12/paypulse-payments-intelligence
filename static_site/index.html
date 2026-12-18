@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PayPulse — Digital Payments &amp; Transaction Intelligence Workbench</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./assets/css/workbench.css" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="brand-block">
+        <span class="brand-eyebrow">Digital Payments &amp; Gateway Operations • Static Analytical Workbench</span>
+        <h1 class="brand-title">PayPulse — Transaction Performance, Recovery &amp; Anomaly Triage Workbench</h1>
+        <p class="brand-subtitle">150,000 cleaned transactions across 7 payment rails, 5 checkout channels &amp; 1,000 merchants (PostgreSQL &amp; Python verified)</p>
+      </div>
+      <div class="header-meta">
+        <span class="pill pill-accent" id="pill-window">Window: 2025-12 to 2026-11</span>
+        <span class="pill" id="pill-built">Snapshot Built: —</span>
+        <span class="pill pill-warn">Synthetic Demonstration Data</span>
+        <button class="btn" id="btn-glossary" type="button">Metric Definitions</button>
+        <div class="dropdown" id="export-dropdown">
+          <button class="btn btn-primary" id="btn-export-toggle" type="button">Export Reports ▾</button>
+          <div class="dropdown-menu">
+            <button class="dropdown-item" data-export="kpi-csv" type="button">Filtered KPI Summary (CSV)</button>
+            <button class="dropdown-item" data-export="merchant-csv" type="button">Merchant Scorecard — 1,000 Rows (CSV)</button>
+            <button class="dropdown-item" data-export="anomaly-csv" type="button">Anomaly Triage Queue (CSV)</button>
+            <button class="dropdown-item" data-export="exec-md" type="button">Executive Insights Report (Markdown)</button>
+            <button class="dropdown-item" data-export="dict-md" type="button">Data Dictionary &amp; Rules (Markdown)</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <div class="provenance-bar">
+    <div class="provenance-inner">
+      <div><strong>Data Provenance:</strong> Static analytical snapshot (no live server/PostgreSQL runtime required). Synthetic demonstration dataset (<code>seed=42</code>). Anomaly flags represent <strong>analyst-triage signals, NOT confirmed fraud</strong>.</div>
+      <div><a href="https://github.com/Yadul12/paypulse-payments-intelligence" target="_blank" rel="noopener">GitHub Repository ↗</a></div>
+    </div>
+  </div>
+
+  <main class="container">
+    <!-- Persistent Global Filter Bar -->
+    <section class="filter-bar" aria-label="Payments Filters">
+      <div class="filter-group">
+        <label for="flt-start-month">Month From</label>
+        <select id="flt-start-month" class="filter-select"></select>
+      </div>
+      <div class="filter-group">
+        <label for="flt-end-month">Month To</label>
+        <select id="flt-end-month" class="filter-select"></select>
+      </div>
+      <div class="filter-group">
+        <label for="flt-category">Merchant Category</label>
+        <select id="flt-category" class="filter-select"></select>
+      </div>
+      <div class="filter-group">
+        <label for="flt-rail">Payment Rail</label>
+        <select id="flt-rail" class="filter-select"></select>
+      </div>
+      <div class="filter-group">
+        <label for="flt-channel">Checkout Channel</label>
+        <select id="flt-channel" class="filter-select"></select>
+      </div>
+      <div class="filter-status">
+        <span class="slice-badge" id="active-slice-badge">150,000 txns</span>
+        <button class="btn" id="btn-reset-filters" type="button">Reset Filters</button>
+      </div>
+    </section>
+
+    <!-- Dynamic KPI Strip -->
+    <section class="kpi-grid" id="kpi-strip"></section>
+
+    <!-- Navigation Tabs -->
+    <nav class="tab-bar" role="tablist" aria-label="Workbench Sections">
+      <button class="tab-btn active" data-tab="overview" role="tab">A. Executive Payments Overview</button>
+      <button class="tab-btn" data-tab="performance" role="tab">B. Payment Performance</button>
+      <button class="tab-btn" data-tab="failures" role="tab">C. Failure &amp; Recovery Analysis</button>
+      <button class="tab-btn" data-tab="merchants" role="tab">D. Merchant Intelligence</button>
+      <button class="tab-btn" data-tab="anomalies" role="tab">E. Anomaly Monitoring (Triage)</button>
+      <button class="tab-btn" data-tab="insights" role="tab">F. Business Insights &amp; Governance</button>
+    </nav>
+
+    <!-- TAB A: Executive Payments Overview -->
+    <section class="tab-panel active" id="panel-overview">
+      <div class="grid-2">
+        <article class="card">
+          <div class="card-header">
+            <div>
+              <h2 class="card-title">Monthly Attempted TPV, Settled Value &amp; Success Rate</h2>
+              <p class="card-subtitle">Click any month bar to isolate that calendar month across the KPI strip</p>
+            </div>
+          </div>
+          <div class="chart-wrap"><canvas id="chart-ov-monthly"></canvas></div>
+        </article>
+        <article class="card">
+          <div class="card-header">
+            <div>
+              <h2 class="card-title">Payment Rail Volume &amp; Failure Rate</h2>
+              <p class="card-subtitle">Click any payment rail to drill down (Net Banking &amp; BNPL vs Digital Wallet)</p>
+            </div>
+          </div>
+          <div class="chart-wrap"><canvas id="chart-ov-rails"></canvas></div>
+        </article>
+      </div>
+
+      <div class="grid-2">
+        <article class="card">
+          <div class="card-header">
+            <div>
+              <h2 class="card-title">Merchant Vertical TPV &amp; Authorization Efficiency</h2>
+              <p class="card-subtitle">10 commercial verticals sorted by total attempted TPV</p>
+            </div>
+          </div>
+          <div class="chart-wrap short"><canvas id="chart-ov-categories"></canvas></div>
+        </article>
+        <article class="card">
+          <div class="card-header">
+            <div>
+              <h2 class="card-title">Checkout Channel Mix &amp; Success Rate</h2>
+              <p class="card-subtitle">Mobile iOS/Android, Web Checkout, POS Terminal &amp; API Recurring</p>
+            </div>
+          </div>
+          <div class="chart-wrap short"><canvas id="chart-ov-channels"></canvas></div>
+        </article>
+      </div>
+    </section>
+
+    <!-- TAB B: Payment Performance -->
+    <section class="tab-panel" id="panel-performance">
+      <div class="grid-2">
+        <article class="card">
+          <div class="card-header">
+            <div>
+              <h2 class="card-title">Bimodal Hourly Failure Profile (00h–23h)</h2>
+              <p class="card-subtitle">01–03h bank maintenance rate spike (21.4%) vs 19–22h evening rush dollar leakage</p>
+            </div>
+          </div>
+          <div class="chart-wrap"><canvas id="chart-perf-hourly"></canvas></div>
+        </article>
+        <article class="card">
+          <div class="card-header">
+            <div>
+              <h2 class="card-title">Gateway SDK Version Penalty (v1.9 Legacy vs v3.2 Modern)</h2>
+              <p class="card-subtitle">12.5 percentage-point failure rate gap across SDK generations</p>
+            </div>
+          </div>
+          <div class="chart-wrap"><canvas id="chart-perf-sdk"></canvas></div>
+        </article>
+      </div>
+
+      <div class="grid-2">
+        <article class="card">
+          <div class="card-header">
+            <div>
+              <h2 class="card-title">Transaction Ticket Size Distribution &amp; Failure Rate</h2>
+              <p class="card-subtitle">High-ticket ($1,000+) friction vs routine retail checkouts</p>
+            </div>
+          </div>
+          <div class="chart-wrap short"><canvas id="chart-perf-tickets"></canvas></div>
+        </article>
+        <article class="card">
+          <div class="card-header">
+            <div>
+              <h2 class="card-title">Customer Segment TPV &amp; Average Ticket</h2>
+              <p class="card-subtitle">SMB Business &amp; Premium segments drive 37.2% of platform TPV</p>
+            </div>
+          </div>
+          <div class="chart-wrap short"><canvas id="chart-perf-segments"></canvas></div>
+        </article>
+      </div>
+
+      <article class="card">
+        <div class="card-header">
+          <div>
+            <h2 class="card-title">Payment Rail Performance Scorecard</h2>
+            <p class="card-subtitle">Responds to active global filters (month, vertical, rail, channel)</p>
+          </div>
+          <div class="table-toolbar">
+            <input type="search" class="table-search" id="search-rail-table" placeholder="Search rails..." />
+            <button class="btn" data-table-csv="rails" type="button">Download CSV</button>
+          </div>
+        </div>
+        <div class="table-scroll" id="table-rails"></div>
+      </article>
+    </section>
+
+    <!-- TAB C: Failure & Recovery Analysis -->
+    <section class="tab-panel" id="panel-failures">
+      <div class="grid-2">
+        <article class="card">
+          <div class="card-header">
+            <div>
+              <h2 class="card-title">Decline &amp; Failure Reasons (Volume vs. Lost Demand)</h2>
+              <p class="card-subtitle">38.9% of failures stem from recoverable technical timeouts, network &amp; maintenance faults</p>
+            </div>
+          </div>
+          <div class="chart-wrap"><canvas id="chart-fail-reasons"></canvas></div>
+        </article>
+        <article class="card">
+          <div class="card-header">
+            <div>
+              <h2 class="card-title">Multi-Attempt Retry &amp; Recovery Funnel</h2>
+              <p class="card-subtitle">58.2% of multi-attempt transactions (2+ tries) recover to SUCCESS, rescuing $2.90M</p>
+            </div>
+          </div>
+          <div class="chart-wrap"><canvas id="chart-fail-retries"></canvas></div>
+        </article>
+      </div>
+
+      <div class="grid-2">
+        <article class="card">
+          <div class="card-header">
+            <div>
+              <h2 class="card-title">Refund Exposure by Merchant Vertical</h2>
+              <p class="card-subtitle">Fashion &amp; Apparel (7.22%) and Travel &amp; Hospitality (6.48%) lead refund volume</p>
+            </div>
+          </div>
+          <div class="chart-wrap short"><canvas id="chart-fail-refunds"></canvas></div>
+        </article>
+        <article class="card">
+          <div class="card-header">
+            <div>
+              <h2 class="card-title">Refund Settlement Turnaround SLA &amp; Reversal Rails</h2>
+              <p class="card-subtitle">23.7% of processed refunds exceed 48-hour SLA; reversals peak on Net Banking</p>
+            </div>
+          </div>
+          <div class="chart-wrap short"><canvas id="chart-fail-sla"></canvas></div>
+        </article>
+      </div>
+
+      <article class="card">
+        <div class="card-header">
+          <div>
+            <h2 class="card-title">Failure Reason &amp; Operational Remediation Breakdown</h2>
+          </div>
+          <button class="btn" data-table-csv="failures" type="button">Download CSV</button>
+        </div>
+        <div class="table-scroll" id="table-failures"></div>
+      </article>
+    </section>
+
+    <!-- TAB D: Merchant Intelligence -->
+    <section class="tab-panel" id="panel-merchants">
+      <div class="grid-2">
+        <article class="card">
+          <div class="card-header">
+            <div>
+              <h2 class="card-title">Merchant Pareto TPV Concentration Curve (1,000 Merchants)</h2>
+              <p class="card-subtitle">Top 5% (50 Enterprise accounts) drive 58.4% of TPV; Top 10% drive 71.5%</p>
+            </div>
+          </div>
+          <div class="chart-wrap"><canvas id="chart-merch-pareto"></canvas></div>
+        </article>
+        <article class="card">
+          <div class="card-header">
+            <div>
+              <h2 class="card-title">Merchant Tier &amp; Gateway Version Reliability</h2>
+              <p class="card-subtitle">Enterprise vs Mid-Market vs Small Business volume and authorization success</p>
+            </div>
+          </div>
+          <div class="chart-wrap"><canvas id="chart-merch-tiers"></canvas></div>
+        </article>
+      </div>
+
+      <article class="card">
+        <div class="card-header">
+          <div>
+            <h2 class="card-title">Interactive Merchant Intelligence Scorecard (All 1,000 Merchants)</h2>
+            <p class="card-subtitle">Search by merchant name, ID, category, tier, or SDK version; click column headers to sort</p>
+          </div>
+          <div class="table-toolbar">
+            <input type="search" class="table-search" id="search-merchant-table" placeholder="Search merchant, category, SDK..." />
+            <button class="btn" data-table-csv="merchants" type="button">Download CSV</button>
+          </div>
+        </div>
+        <div class="table-scroll" id="table-merchants"></div>
+      </article>
+    </section>
+
+    <!-- TAB E: Anomaly Monitoring -->
+    <section class="tab-panel" id="panel-anomalies">
+      <div class="callout callout-triage">
+        <strong>Governance Notice — Analyst-Triage Signals (NOT Confirmed Fraud):</strong> All flags below are computed using transparent, interpretable statistical rules (category IQR + Z-score, personal spend Z-score, 3-hour rolling velocity bursts ≥8 txns, 1-hour repeated failure streaks ≥4 FAILED, and 14-day rolling failure Z &gt; 2.5). Unusual patterns may reflect legitimate B2B bulk orders, UX retry loops, or upstream outages and require analyst triage.
+      </div>
+
+      <div class="grid-2">
+        <article class="card">
+          <div class="card-header">
+            <div>
+              <h2 class="card-title">365-Day Daily Failure Rate vs. 14-Day Rolling Baseline</h2>
+              <p class="card-subtitle">Isolates Sept 14–15, 2026 ApexGate degradation (&gt;7 SD spike, 26.4% failure rate)</p>
+            </div>
+          </div>
+          <div class="chart-wrap"><canvas id="chart-anom-daily"></canvas></div>
+        </article>
+        <article class="card">
+          <div class="card-header">
+            <div>
+              <h2 class="card-title">Explainable Triage Rule Breakdown</h2>
+              <p class="card-subtitle">Counts of flagged transactions across interpretable statistical detectors</p>
+            </div>
+          </div>
+          <div class="chart-wrap"><canvas id="chart-anom-rules"></canvas></div>
+        </article>
+      </div>
+
+      <div class="grid-2">
+        <article class="card">
+          <div class="card-header">
+            <div>
+              <h2 class="card-title">Top 3-Hour Velocity Burst Accounts (≥8 Txns / 3h)</h2>
+              <p class="card-subtitle">Anonymized customer IDs only — no PII exposed</p>
+            </div>
+          </div>
+          <div class="table-scroll" id="table-anom-velocity"></div>
+        </article>
+        <article class="card">
+          <div class="card-header">
+            <div>
+              <h2 class="card-title">Top 1-Hour Repeated Failure Streaks (≥4 FAILED / 1h)</h2>
+              <p class="card-subtitle">Accounts exhibiting rapid decline streaks for step-up OTP/cooldown triage</p>
+            </div>
+          </div>
+          <div class="table-scroll" id="table-anom-failures"></div>
+        </article>
+      </div>
+
+      <article class="card">
+        <div class="card-header">
+          <div>
+            <h2 class="card-title">Explainable Transaction Triage Queue (Top 250 Multi-Signal &amp; High-Z Records)</h2>
+            <p class="card-subtitle">Search by rule reason, category, payment rail, or status</p>
+          </div>
+          <div class="table-toolbar">
+            <input type="search" class="table-search" id="search-anomaly-table" placeholder="Search anomaly reason, category..." />
+            <button class="btn" data-table-csv="anomalies" type="button">Download CSV</button>
+          </div>
+        </div>
+        <div class="table-scroll" id="table-anomalies"></div>
+      </article>
+    </section>
+
+    <!-- TAB F: Business Insights & Governance -->
+    <section class="tab-panel" id="panel-insights">
+      <div class="callout callout-warn">
+        <strong>Synthetic Data &amp; Causal Interpretation Notice:</strong> All figures derive from PayPulse's 100% synthetic payments dataset (<code>seed=42</code>, <code>2025-12-01</code> to <code>2026-11-30</code>). Observed operational gaps (e.g., SDK v1.9 vs v3.2, Net Banking vs Digital Wallet) prioritize engineering experiments and should be verified via phased A/B rollout tests.
+      </div>
+
+      <div class="table-toolbar">
+        <input type="search" class="table-search" id="search-insights" placeholder="Search 14 insights by keyword (e.g., ApexGate, BNPL, SDK, Retry)..." style="min-width: 320px;" />
+        <button class="btn" data-export="exec-md" type="button">Download Executive Report (.md)</button>
+      </div>
+
+      <div class="insight-grid" id="insights-grid"></div>
+
+      <article class="card">
+        <div class="card-header">
+          <div>
+            <h2 class="card-title">Prioritized 90-Day Payment Success Improvement Roadmap</h2>
+          </div>
+        </div>
+        <div class="table-scroll" id="table-roadmap"></div>
+      </article>
+
+      <article class="card">
+        <div class="card-header">
+          <div>
+            <h2 class="card-title">ETL Data Quality Audit &amp; Architecture Visuals</h2>
+            <p class="card-subtitle">151,785 raw records cleaned to 150,000 valid transactions + 57 SQL queries verified</p>
+          </div>
+        </div>
+        <div id="dq-summary-box"></div>
+        <div class="figure-grid" id="figures-gallery"></div>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div><strong>PayPulse</strong> — Digital Payments &amp; Transaction Intelligence • Static Snapshot Architecture (GitHub Pages)</div>
+    <div id="footer-meta">Window 2025-12 to 2026-11 • 100% Synthetic Dataset</div>
+  </footer>
+
+  <div class="modal-backdrop" id="modal-backdrop" role="dialog" aria-modal="true">
+    <div class="modal-box">
+      <div class="modal-header">
+        <h3 class="card-title" id="modal-title">Metric Definitions</h3>
+        <button class="modal-close" id="modal-close" type="button" aria-label="Close">✕</button>
+      </div>
+      <div id="modal-body"></div>
+    </div>
+  </div>
+
+  <script src="./assets/js/workbench.js"></script>
+</body>
+</html>
