@@ -32,11 +32,11 @@ jobs:
       - name: Install minimal static-build & test dependencies
         run: |
           python -m pip install --upgrade pip
-          pip install --no-cache-dir pandas numpy pyarrow openpyxl python-dotenv psycopg-binary pytest
+          pip install --no-cache-dir pandas numpy pyarrow openpyxl python-dotenv "psycopg[binary]" pytest
 
       - name: Run offline verification tests
         run: |
-          pytest -v tests/test_paypulse_suite.py tests/test_static_site.py -k "not postgresql and not sql_match and not 57_sql and not duplicate_detection and not interpretable_anomaly"
+          python -m pytest -v tests/test_paypulse_suite.py tests/test_static_site.py -k "not postgresql and not sql_match and not 57_sql and not duplicate_detection and not interpretable_anomaly"
 
       - name: Build static workbench in docs/
         run: python build_static_site.py
